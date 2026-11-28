@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-28T07:16:16+00:00",
+  "updated_at": "2026-11-28T19:48:32+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -145,6 +145,19 @@
       "author": "Panagiota Dionyssopoulou, Stiliani Asvesta",
       "fetched_at": "2026-10-24T14:12:33+00:00",
       "doi": "10.15556/ijiim.01.01.001"
+    },
+    {
+      "id": "https://doi.org/10.15407/ufm.27.04.698",
+      "title": "Mn-Based Antiferromagnetic Thin Films: Diffusion-Controlled Ordering, Thermal Stability, and Exchange Coupling in Multilayer Systems",
+      "url": "https://doi.org/10.15407/ufm.27.04.698",
+      "summary": "This review examines the role of thin-film antiferromagnetic (AFM) materials and AFM/FM compositions in the development of modern antiferromagnetic-spintronics technologies. Information regarding the crystalline and electronic structures, as well as the magnetic ordering of L 1 0 - and L 1 2 -type Mn– Me intermetallic phases, is systematized. The specific features of forming Mn-containing AFM films via magnetron sputtering and molecular-beam epitaxy are described, along with the influence of various deposition parameters on microstructure and magnetic properties. The problems related to diffusion, phase metastability, and microstructure control in thin films of Mn-based (Mn–Pd, Mn–Pt, Mn–Ir) systems are analysed from the perspectives of lattice symmetry, magnetic configuration, and phase stability. The properties of bulk materials and thin films are compared. Mechanisms of exchange bias in Mn-based AFM/FM-multilayer structures are examined, and the roles of interfaces, the degree of AFM-layer ordering, and defects are analysed. Key challenges and prospects regarding the integration of Mn-based AFM films into spintronic devices are summarized. Promising directions for future research, such as the control of spin–orbit torques, spin pumping, the spin Hall effect, and the spin Seebeck effect, are being formulated.",
+      "source": "Progress in Physics of Metals",
+      "category": "research",
+      "date": "2027-11-01",
+      "author": "T.I. Verbytska and Yu.M. Makogon",
+      "fetched_at": "2026-11-28T19:48:31+00:00",
+      "doi": "https://doi.org/10.15407/ufm.27.04.698",
+      "open_access": true
     },
     {
       "id": "https://doi.org/10.15120/gsi-2026-00822",
@@ -6128,23 +6141,11 @@
       "fetched_at": "2026-11-01T12:59:50+00:00",
       "doi": "https://doi.org/10.1186/s43593-026-00145-w",
       "open_access": true
-    },
-    {
-      "id": "https://arxiv.org/abs/2610.42150v1",
-      "title": "Secret-shared teleportation of a two-qudit gate with a deferred recipient",
-      "url": "https://arxiv.org/abs/2610.42150v1",
-      "summary": "An unknown quantum operation, like an unknown quantum state, cannot be perfectly copied or stored for later use. A specific gate can be embedded in an entangled resource and teleported, but its destination is fixed when the resource is created. Here we show that the capability to apply a two-qudit entangling gate can instead be secret-shared among many parties: the shares are distributed in advance, and a later key release lets exactly one of them, chosen after distribution, exercise it. A provider encrypts half of a Bell pair held with a user into $n$ shares, one per candidate node. The selected node, given the key qudits, completes an exact non-local $\\mathtt{CSUM}^{k}$ gate with the user's data, in every measurement branch and for any qudit dimension, with the power $k$ chosen by the user alone. Any coalition of fewer than $n$ candidate nodes, or the key register alone, holds no information, unselected nodes cannot tell whether a selection occurred, and the key cannot decrypt twice. For two candidates the registers form a $((3,5))$ threshold scheme. Encoder and decoder are explicit $O(n)$ circuits. The construction supports jointly authorized and anonymous gate application, advancing distributed quantum computing and quantum network capabilities.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-10-30",
-      "author": "Tanay Roy",
-      "fetched_at": "2026-11-02T05:28:17+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
     }
   ],
   "refresh": {
-    "sources_succeeded": 2,
+    "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 0
+    "new_items": 1
   }
 }
