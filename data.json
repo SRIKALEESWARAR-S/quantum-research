@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-04T07:40:34+00:00",
+  "updated_at": "2026-12-04T20:35:51+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -418,6 +418,150 @@
       "fetched_at": "2026-11-20T23:52:26+00:00",
       "doi": "https://doi.org/10.26524/cm238",
       "open_access": true
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06317v1",
+      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+      "url": "https://arxiv.org/abs/2612.06317v1",
+      "summary": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quantum eraser of the electron position recorded in the phonons and restore the electron mobility, highlighting the quantum nature of the polaron physics. Extending this protocol to half filling, we observe a nonequilibrium crossover between Mott and CDW orders. Mid-circuit phonon-number measurements then melt the CDW correlations. Our work establishes measurement-controlled quantum simulation as a versatile route to harness entanglement and decoherence in many-body fermion-boson systems.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Chan Bin Bark, Yoonil Koo, Kwang Jun Ahn, Youngsun Han et al.",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06309v1",
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "url": "https://arxiv.org/abs/2612.06309v1",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in all our tests and thus does not forget its initial condition; \\textit{i.e.} it lacks the echo-state property that a reservoir requires. We introduce a tapered truncation, which damps the kept singular values that are close to the largest discarded one, and find that, with a suitable taper exponent, it restores the echo-state property for chains of up to 64 qubits. At a fixed number of features, the memory capacity of the TNRC grows with the width of the chain, its number of qubits, as that of a delay line grows with its length. At 64 qubits, it exceeds that of an echo state network with as many nodes as the TNRC has features. Meanwhile, the state remains nearly pure, and the entanglement across each bond, which cannot exceed $\\logχ$, stays far below this bound. Together, these results indicate that the memory is provided by the width of the chain and requires little entanglement. The bond dimension still matters: both the memory capacity and the information processing capacity grow with $χ$, although the latter remains below that of the echo state network.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Ryo Sakai, Kohei Suzuki",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06305v1",
+      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "url": "https://arxiv.org/abs/2612.06305v1",
+      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator. On Google's Quantum Virtual Machine, whose true noise is known, the model trained on many circuits of 10 qubits predicts held-out counts better than every single-circuit model in every comparison, and its mean total-variation distance to the true distributions is 7--16 times smaller than theirs. The Fisher information shows which circuit families identifiability requires. With families designed from this analysis, the data determine every direction of the model but one, apart from redundancies that change no prediction. A control model trained on circuits whose outputs factorize into one- and two-qubit patches leaves the coherent errors of the $CZ$ gates almost undetermined and predicts wide entangling circuits worse, whereas the full training set, with shallow circuits that entangle all qubits, determines these errors. At 16 qubits, the multi-circuit model again wins every comparison with the single-circuit models and recovers the coherent errors of the $CZ$ gates 4--9 times more accurately than they do, but it underestimates readout errors and idle relaxation.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Ryo Sakai, Yu Yamashiro",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06300v1",
+      "title": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
+      "url": "https://arxiv.org/abs/2612.06300v1",
+      "summary": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Randomized measurement protocols offer an experimentally accessible route to probing quantum correlations and entanglement measures. Here, we take a complementary perspective and investigate what classical information-theoretic properties of randomized measurement records reveal about the underlying quantum state. We focus on the Shannon entropy of randomized Pauli measurement outcomes, termed the randomized measurement entropy (RME), which is directly linked to the compressibility of the data. We show that the RME of ground states signals phase transitions in transverse-field Ising and Heisenberg XXZ Hamiltonians. We derive lower bounds relating the RME to the entanglement within a quantum state and show that, for pure states, the RME can also certify entanglement. To study the RME directly from measurement records, we propose two data-driven approaches: a proxy based on lossless data compression and an estimator based on generative neural networks, which we connect through arithmetic coding. Finally, we study the classical Fisher information of the randomized measurement records as a complementary diagnostic of phase transitions. Together, these results connect the compressibility of classical measurement records to quantum entanglement, opening new avenues for probing quantum many-body phenomena directly from randomized measurement data.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Zahra Farahmand, Nicola Togni, Anna Dawid, Juan Carrasquilla",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06299v1",
+      "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
+      "url": "https://arxiv.org/abs/2612.06299v1",
+      "summary": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "S Abel, M Spannowsky, S Williams",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06288v1",
+      "title": "Universality of Entanglement Purification",
+      "url": "https://arxiv.org/abs/2612.06288v1",
+      "summary": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed, identical copies of noisy input state is almost never justified in reality. The potential heterogeneity among the multiple input states poses a natural and important question: can EPPs guarantee that the successful output state always has no lower fidelity than all input states, i.e. can EPPs be universal? Despite the importance, only partial no-go results were known for EPPs of 2-qubit Bell states. Here, we completely examine all pure entangled target states defined on an arbitrary number of qudits of arbitrary local dimension, under arbitrary noise but with fidelity above an arbitrarily high threshold. We rule out nontrivial separable (SEP) universal EPPs under multiple natural operational settings characterized by different levels of available information and catalysis. Exceptions exist only when the target state has a rank-deficient one-party reduced state and the best input is known, or when a mixed catalyst only needs marginal preservation on success. We further generalize to $n$-to-$k$ EPPs and the effective successful output fidelity is given by the $k$-th root of the joint fidelity of the $k$ outputs, and $k>1$ eliminates the nontrivial exceptions for one-output EPPs. In contrast, for arbitrary pure target state and $n\\ge 2,k\\ge 1$, there always exist completely positive partial transpose-preserving (PPT) universal EPPs, as long as the input states have sufficiently high fidelity.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Allen Zang, Xinan Chen, Eric Chitambar, Martin Suchara et al.",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06286v1",
+      "title": "Local ground-state stability under distant perturbations and weak errors in long-range quantum systems",
+      "url": "https://arxiv.org/abs/2612.06286v1",
+      "summary": "We study how local ground-state measurements respond to distant perturbations and weak errors acting throughout a quantum spin system. For frustration-free Hamiltonians with sufficiently fast power-law decay, we prove polynomial stability under quantitative invertibility, local energy control and boundary control. For positive interactions sharing a product ground state with a uniform on-site excitation gap, we obtain bounds independent of the strength and support size of strictly supported distant perturbations. These bounds hold for decay exponent $α>2D$ in dimension $D$, at arbitrary fixed background coupling, and extend to finite-depth local unitary circuit images. If the total pair coupling per site is uniformly smaller than the on-site gap in the product representation, we obtain improved distance and error exponents, including linear dependence on the weak-error strength. Matching examples show that these exponents are optimal within this class. All bounds are uniform in volume and also apply to states whose energy is close to the perturbed ground-state energy. Neither a perturbed spectral gap nor a gapped interpolation is required. Applications include polarized long-range ferromagnets and entangled cluster ground states.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Ángela Capel, Tim Möbus, Kai Schmidt-Brauns",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06277v1",
+      "title": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
+      "url": "https://arxiv.org/abs/2612.06277v1",
+      "summary": "In Si/SiGe spin-qubit heterostructures, interface traps can shift operating voltages, generate hysteresis, and may contribute to charge noise. However, established trap-spectroscopy techniques are difficult to apply directly to undoped accumulation-mode heterostructures at cryogenic temperatures. Here, we introduce an in situ method for determining the energy-dependent interface-trap density in Si/SiGe spin-qubit structures based on measuring shifts in the quantum-well turn-on voltage after cooling under different gate biases. We validate our protocol both in simulation and by measuring the difference in interface defect density of a Si/SiGe field-effect transistor before and after annealing.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Habitamu Y. Walelign, Lokendra S. Dhami, John M. Nichol",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06260v1",
+      "title": "Sampling from Pauli Representations of Quantum States",
+      "url": "https://arxiv.org/abs/2612.06260v1",
+      "summary": "Sampling the results of quantum-mechanical experiments comes naturally to quantum computers and is believed to be hard for classical computers, making it a popular route toward quantum advantage. This raises the question of when a simplified classical representation of the quantum state can still produce accurate samples. Here we present an autoregressive algorithm that samples from the Pauli expectation values of a quantum state, with locally normalized probabilities that remain valid for approximate states. In particular, we prove that accurate representations of reduced states yield globally accurate samples, without needing a globally accurate state, whenever the conditional mutual information (CMI) between measurement outcomes decays quickly. Using Patchwork Pauli Propagation to evolve such reduced states, we simulate and sample quantum states from three prominent works. First, we sample from warm-started QAOA circuits of depth 6 on random 3-regular graphs with up to 100000 qubits. Second, on near-symmetric Max-SAT problems proposed for an exponential speedup with one-layer QAOA, we find the planted solution in a time linear in the number of gates and with asymptotically a constant factor more samples than the noiseless QAOA. Finally, we simulate a recent sample-based Krylov quantum diagonalization experiment, generating millions of samples per second and reaching the exact ground-state energy with fewer samples than the quantum device.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Michele Minervini, Josh Goldman, Mark M. Wilde, Zoë Holmes et al.",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06245v1",
+      "title": "Interpretability in Quantum Machine Learning",
+      "url": "https://arxiv.org/abs/2612.06245v1",
+      "summary": "Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where both the input and the output are encoded as binary strings. Under a gauge invariance assumption on the distribution of trained unitaries, we show that the bias and variance of Fourier sampling probabilities across independent training runs are governed by the Hilbert space dimension of the feature register and the indecisiveness of the classifier. We then devise and efficient numerical test to check for consistency with the gauge invariance assumption and apply it to several models trained with the Red Cedar quantum machine learning framework on gene expression data using up to 14 qubits. The models satisfy interpretability alongside prediction, thereby expanding the potential uses of quantum computers in data-driven discovery.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Michael Montgomery, Sonika Johri",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06224v1",
+      "title": "General theory and precision limits of quasi-Hermitian quantum sensors",
+      "url": "https://arxiv.org/abs/2612.06224v1",
+      "summary": "Quasi-Hermitian Hamiltonians, which are self-adjoint with respect to a positive-definite metric, have been proposed for quantum sensing. In this work, we show that two laboratory realizations compatible with a given quasi-Hermitian Hamiltonian and metric operator can differ in estimation precision because their physical Hamiltonians may respond differently to changes in the unknown parameter being estimated. We demonstrate that the independent knowledge of how a suitable set of fixed laboratory observables is represented by operators in the quasi-Hermitian representation can resolve this ambiguity, instantiating the formalism with nonreciprocal two-level sensors. We then show that the sensitivity of the energy spectrum to the parameter to be estimated sets a lower bound on the optimized quantum Fisher information over laboratory realizations, in agreement with Hermitian Hamiltonian metrology, but no finite upper bound generally exists without further constraints on the laboratory realization. Comparing with Hermitian sensors at equal interrogation time, we find that a Hermitian reference sensor can attain at least the same precision when the local physical signal couples equally strongly in both the sensors.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Aritra Ghosh",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.06205v1",
+      "title": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
+      "url": "https://arxiv.org/abs/2612.06205v1",
+      "summary": "At thermal equilibrium, a bosonic mode coupled to a bath is in a mixed thermal state whose average photon number $n_{\\rm th}$ is determined by the bath temperature. Even at cryogenic temperatures, $n_{\\rm th}$ can be large for low-frequency modes, posing a fundamental challenge for many quantum sensing protocols that assume the sensor is initialized in a pure state and is not coupled to a thermal bath during sensing. In this work, we consider a family of quantum sensing protocols that address this challenge by using a single ancilla qubit initialized in its ground state. We report experimental demonstrations of these protocols, in which we sensed coherent displacements of a thermal bosonic mode in a superconducting microwave cavity coupled to a bath, with a transmon serving as the ancilla qubit. Our protocols are robust to the initial thermal state of the bosonic sensing mode and remained effective in experiment for $n_{\\rm th}$ up to approximately $1400$, corresponding to a noise temperature larger than $300$ K, while the bosonic mode was continuously coupled to a bath. We demonstrated three distinct displacement-sensing tasks; for each, our protocol achieves a substantial advantage over a conventional baseline protocol. First, for single-quadrature estimation, we achieved a sensitivity equivalent to that of ideal homodyne measurement that has access to $130$ times more sensing rounds. Second, for intensity estimation, we achieved a sensitivity equivalent to that of ideal heterodyne measurement that has access to $200$ times more sensing rounds. Finally, for single-shot intensity threshold detection, we achieved an accuracy equivalent to that of ideal heterodyne measurement but at a signal strength $5$ times weaker. Our work provides a path for quantum displacement sen",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-03",
+      "author": "Sridhar Prabhu, Saeed A. Khan, Mandar M. Sohoni, Ishaan Kannan et al.",
+      "fetched_at": "2026-12-04T20:35:51+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
     },
     {
       "id": "https://arxiv.org/abs/2612.04346v1",
@@ -5970,158 +6114,11 @@
       "author": "Arpon Basu, Siddhant Midha",
       "fetched_at": "2026-11-03T13:56:26+00:00",
       "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03596v1",
-      "title": "Spacetime Emergence in the Memory of a Learning Agent",
-      "url": "https://arxiv.org/abs/2611.03596v1",
-      "summary": "We show that the causal structure of spacetime can emerge within the memory of a learning agent performing a quantum information task. We train a model-based reinforcement-learning agent to maximize the quantum mutual information between localized quantum probes interacting with a quantum field in Minkowski spacetime, without directly providing it with information regarding the spacetime metric or causal structure. In learning to accomplish this task, the reinforcement-learning agent constructs an internal predictive model whose planner develops the characteristic null structure of spacetime, allowing us to reconstruct the causal structure of the Minkowski metric with high accuracy. Within this task, spacetime geometry is obtained from an agent's successful predictions and actions, providing a first step toward showing that spacetime concepts emerge from operational quantum experience.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Philip A. LeMaitre, T. Rick Perche",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03593v1",
-      "title": "Temperature-Independent Logarithmic Current Slope in Interdiffusion-Broadened Silicon pn Junction toward Low-Power Thermometry",
-      "url": "https://arxiv.org/abs/2611.03593v1",
-      "summary": "With the development of cryogenic technologies such as quantum computing, there is an increasing need for low-power cryogenic thermometers that minimize self-heating. Here, we report an anomalous temperature-independent logarithmic current slope, $d(\\ln J)/dV$, in heavily doped silicon p$^{+}$n$^{+}$ junctions with significant dopant interdiffusion and highlight the advantages of our device as a low-power, cryogenic thermometer. Electrical characterizations from 2 to 420 K reveal that, at low forward bias, $d(\\ln J)/dV$ remains nearly constant, which yields a voltage-temperature responsivity that is nearly independent of bias current. The observed transport cannot be fully understood with conventional diffusion or direct band-to-band tunneling. Instead, the results suggest the contribution of trap-assisted tunneling. These results establish interdiffusion-broadened silicon p$^{+}$n$^{+}$ junctions as a route to low-power temperature sensors while providing insight into carrier transport in heavily doped semiconductor junctions.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Sungjae Hong, Jeffrey A. Ivie, Tzu-Ming Lu, Christopher R. Allemang",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03581v1",
-      "title": "Single-pass stochastic cooling for electron microscopy",
-      "url": "https://arxiv.org/abs/2611.03581v1",
-      "summary": "Scientific applications of free electrons, such as in electron microscopes and particle accelerators, are limited by the brightness of available electron sources. Accelerators can use phase space cooling to surpass these source limitations, whereas electron microscopes can only rely on particle filtering to increase beam coherence at the cost of reduced brightness. We show that strong electron-light coupling in nanophotonic structures makes it possible to achieve single-pass stochastic cooling inside an electron microscope for a lossless improvement of longitudinal emittance. This approach is laser-free and compatible with normal CW operation of electron microscopes. We derive a fully quantum mechanical model of stochastic cooling valid in the strong coupling regime, finding an analytic asymptotic formula for the optimal cooled energy spread $σ_{E_f}\\simeq0.88(\\hbarω)^{2/3}σ_{E_0}^{1/3}$, with $\\hbar ω$ the cooling photon energy and $σ_{E_0}$ the initial energy spread. Numerical simulations confirm that the energy spread reduction is reflected in an increase in the purity of the electron's quantum state and a reduction of the longitudinal phase space area. Our work paves a path towards even brighter beams for electron microscopy, promising higher image quality, enhanced spectral resolution, and a route to reaching fundamental quantum limits on electron beam phase space area.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "River Robles, Peter Hommelhoff",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03558v1",
-      "title": "Quantum Private Information Retrieval on Forests",
-      "url": "https://arxiv.org/abs/2611.03558v1",
-      "summary": "We consider the problem of graph private information retrieval (PIR) in the quantum setting. We focus on a specific type of graphs, namely the forest graphs. A forest graph is a union of disjoint trees. We consider the quantum setting where all the servers share an entangled state. Each server is allowed to send only one qudit per retrieval round. We design a scheme for the forest graphs that achieves the rate of $\\frac{3}{N}$. The scheme uses a GHZ state as the initial entangled state between the servers prior to the scheme initiation. We compare our scheme with the only work done in the literature that considered the quantum setting of graph PIR. We show that our scheme is more efficient in this setting. We derive the quantum capacity for the case of $G=3K_2$, which is equal to $4/6$. $G=3K_2$ is a special case of the forest graph. We design a scheme that is specialized for this graph, achieving a rate equal to $4/6$ and provide the corresponding matching upper bound, establishing it as the capacity.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Mohamed Nomeir, Sennur Ulukus",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03544v1",
-      "title": "Unifying entanglement and nonclassicality via the Narcowich-Wigner spectrum",
-      "url": "https://arxiv.org/abs/2611.03544v1",
-      "summary": "Entanglement and nonclassicality are two fundamental features of quantum mechanics which serve as resources in quantum information processing tasks and are tightly connected by two-mode mixing. In this work, we show that the connection between entanglement and nonclassicality extends well beyond the two-mode mixing setting by considering the case of arbitrary multimode Gaussian evolutions. Using the Narcowich-Wigner spectrum as our main technical tool to quantify single-mode phase-space nonclassicality, we derive sufficient conditions for a single-mode state to generate NPT entanglement after a multimode Gaussian unitary evolution, which both tighten and generalize existing criteria. As an application, we obtain simple single-mode protocols for quantitatively testing the entanglement structure of multimode quantum states over arbitrary bipartitions. Our results identify the Narcowich-Wigner spectrum as a powerful tool for investigating fundamental properties of bosonic quantum states.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Massimo Frigerio, Zacharie Van Herstraeten, Hania Herbi, Jack Davis et al.",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03521v1",
-      "title": "Quantum tomography on Schwartz space",
-      "url": "https://arxiv.org/abs/2611.03521v1",
-      "summary": "In this work we show that standard results in quantum tomography, which are typically proven in the context of Hilbert spaces, can analogously be established in the theory of Schwartz spaces. In particular, we will see that quantum states are equivalently characterized by their Wigner function, the characteristic of their Wigner function, and the probability distributions for a family of linear combinations of position and momentum. Physically, the latter can be understood as the evolution of its probability distribution in position over time under, for example, free or harmonic evolution. The result is obtained with techniques that are more accessible to a physicist audience, and shows that, at least for tomography results, the full structure of Hilbert spaces is not necessary.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Tobias Thrien, Gabriele Carcassi, David Carfì, Christine A. Aidala",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03484v1",
-      "title": "On the Failure Probability of Quantum Leftover Hashing with Bad Seeds",
-      "url": "https://arxiv.org/abs/2611.03484v1",
-      "summary": "We study hashing against quantum adversaries, as used in cryptographic applications, and provide bounds on the probability of failure in practical settings where seeds might be reused and might be non-ideal. Randomness extraction and privacy amplification are key components of quantum cryptographic protocols, such as quantum randomness generation or key distribution, that allow the compression of partially secure raw data into shorter output with high security. To ensure the security of any cryptographic construction that integrates them, it is desirable to establish composable security. This can be done by using methods based on universal hashing and leveraging the general leftover hash lemma, which allows extraction of near-uniform random numbers from an imperfect entropy source by sampling from an almost two-universal family of hash functions using a seed. This approach is taken in many practical implementations, commonly using Toeplitz hashing. The lemma provides an upper bound $\\varepsilon$ on the distance of the output to uniform randomness, which holds on average over the choice of seeds. It makes no claim that any particular seed yields near-uniform random numbers. This poses a problem for practical applications where a seed is sampled once and reused for many rounds (blockwise hashing). Here, we study the subset of \\textit{bad} seeds yielding far-from-uniform outputs. We show that randomness extraction against quantum side information is guaranteed to produce $δ$-close-to-uniform random numbers except with failure probability $\\left(\\frac{\\varepsilon}δ\\right)^2$. This result is generalised to blockwise hashing providing a guarantee of the security of $k$ rounds except with failure probability $\\big(\\frac{(2k-1)\\varepsilon}δ\\big)^2$. Moreover, we extend the gene",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Asker Friis Bach, Isabel Moreno Babuglia, Jonatan Bohr Brask",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03469v1",
-      "title": "Exceptional Points and Optimized Encoding in Qubit Stabilizer Codes",
-      "url": "https://arxiv.org/abs/2611.03469v1",
-      "summary": "Continuous blind stabilizer measurements turn stabilizer codes into a Liouvillian spectral problem in which Hamiltonian terms compete with dissipative error channels. We show that this competition generically enables Liouvillian exceptional points, whose occurrence at weak error rates is constrained by the code distance. Exceptional points are detrimental in this regime of error correction as they maximize the decay rate of encoded coherences. We then optimize the encoding of the logical qubit using the eigenmodes of the Lindblad operator. This phase-optimized encoding cancels the linear short-time decay of logical qubit coherences. We apply this encoding to the [[5,1,3]] code and demonstrate that it outperforms naive encoding methods near the exceptional point, improves the fidelity of a logical $π$ rotation and remains effective in the presence of additional weak error channels.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Yves Rottstaedt, Andrei I. Pavlovm Alexander Shnirman, Yuval Gefen, Bernd Rosenow",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03460v1",
-      "title": "Surface charges and quantum reflection of hydrogen-isotope beams at grazing incidence",
-      "url": "https://arxiv.org/abs/2611.03460v1",
-      "summary": "Experiments with cryogenic beams of hydrogen isotopes (hydrogen (H), deuterium (D), and tritium (T)) can be used to study quantum reflection from solid dielectric mirrors. Most dielectric surfaces carry trapped electric charges whose field polarizes the incident atom. We study theoretically how such charges, distributed randomly, in clusters, with compensation over a finite length, or in order, change specular reflection and diffuse scattering of H, D, and T at grazing incidence on typical dielectric mirrors (SiO$_2$/Si and MgF$_2$), for longitudinal velocities of 100--300~m/s and normal velocities of 3--100~cm/s which might become available soon in grazing incidence experiments. Starting from the exact coupled-channel equations, we show that the specular wave feels only the laterally averaged polarization potential, which is fixed by the structure factor of the charges and, for uncorrelated charges, is an inverse-square tail $-C_2/z^2$. The exact solution replaces the linear threshold law $1-\\Rr\\propto\\vperp$ by the fractional power $\\vperp^{2ν}$, $ν=(1/4-ζ)^{1/2}$, with the coupling $ζ\\propto C_2$; for weak coupling, this appears as a logarithmic velocity dependence, and for $ζ>1/4$, the reflection coefficient oscillates log-periodically. At the surface charge density of $10^{12}$ cm$^{-2}$, absorption increases by up to 26\\% for SiO$_2$/Si and by a factor of two to three for MgF$_2$; the effect increases with atomic mass, saturates for compensated charges, and is accompanied by diffuse scattering below $10^{-3}$ of charge-induced loss. We also formulate the condition of complete absorption at the solid surface.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "A. Yu. Voronin, V. V. Nesvizhevsky",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://doi.org/10.1038/s41534-026-01379-9",
-      "title": "Unifying quantum smoothing theories with extended retrodiction",
-      "url": "https://doi.org/10.1038/s41534-026-01379-9",
-      "summary": "Estimating the state of an open quantum system monitored over time requires incorporating information from past measurements (filtering) and, for improved accuracy, also from future measurements (smoothing). While classical smoothing is well understood within a Bayesian framework, its quantum generalization has been challenging, leading to distinct and seemingly incompatible approaches. In this work, we demonstrate that quantum state smoothing hinges on a uniquely quantum feature: the fundamental dependence of retrodiction on prior correlations. We introduce auxiliary systems into the prior to represent specified correlations formed during preparation and evolution, and formulate quantum state smoothing as extended Bayesian retrodiction. This framework identifies previous approaches as different choices of the extended prior, and naturally extends it to other choices that have not been considered before. We also give an information-theoretic characterization of the choices of prior, in terms of the average entropy of the smoothed states. Our results establish quantum state smoothing as a fundamentally retrodictive process just like classical smoothing, with proper quantum features clearly identified.",
-      "source": "npj Quantum Information",
-      "category": "research",
-      "date": "2026-11-01",
-      "author": "Mingxuan Liu, Ge Bai, Valerio Scarani",
-      "fetched_at": "2026-11-02T15:22:03+00:00",
-      "doi": "https://doi.org/10.1038/s41534-026-01379-9",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/klq1-5rwp",
-      "title": "Accelerating noisy variational quantum algorithms with physics-informed denoising networks",
-      "url": "https://doi.org/10.1103/klq1-5rwp",
-      "summary": "Variational quantum algorithms are promising for near-term quantum computing, but are severely limited by hardware noise and the substantial circuit overhead required for error mitigation methods such as Zero-Noise Extrapolation (ZNE). We propose a Physics-Informed Denoising Network (PIDN) that reduces the cost of ZNE by learning a surrogate model of its optimization dynamics. By viewing the variational update as a trajectory in the parameter space, PIDN is trained to reproduce ZNE-mitigated expectation values and gradient directions while incorporating a physics-informed loss that preserves the gradient descent dynamics. Once trained, PIDN replaces repeated multi-noise evaluations with denoised expectation and gradient estimation directly from the current noisy observation and the historical trajectory, significantly reducing circuit executions. We benchmark the approach on the quantum approximate optimization algorithm for 3-regular graphs, Sherrington-Kirkpatrick, and transverse-field Ising models, as well as the variational quantum eigensolver for LiH, BeH$_2$ and H$_2$O. Across all tasks, PIDN attains performance comparable to ZNE, while reducing the number of circuit executions by a factor of approximately 4 to 6. Gradient cosine similarity with ZNE remains above 0.95 throughout training. Robustness analysis shows that PIDN fails only when ZNE itself becomes unreliable, and ablation studies confirm the necessity of the physics-informed loss for maintaining directional consistency. We further find that PIDN tracks optimization dynamics most accurately when the effective loss landscape retains strong low-frequency structure. These results establish PIDN as a scalable, resource-efficient strategy for noise-resilient variational optimization in the noisy intermediate-",
-      "source": "Physical Review Research",
-      "category": "research",
-      "date": "2026-11-01",
-      "author": "Jie Liu, Xin Wang",
-      "fetched_at": "2026-11-02T15:22:03+00:00",
-      "doi": "https://doi.org/10.1103/klq1-5rwp",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/9mjz-fddy",
-      "title": "Unconditional authentication in quantum key distribution via hybrid entangled physical unclonable functions",
-      "url": "https://doi.org/10.1103/9mjz-fddy",
-      "summary": "Quantum Key Distribution (QKD) enables Information-Theoretically Secure (ITS) key exchange, robust even against future quantum computing threats. However, a fundamental limitation of QKD is the requirement for an authenticated classical channel, which necessitates a pre-shared secret key. In this work, we address this challenge by adopting a Hybrid Entangled Physical Unclonable Function (PUF) protocol for authentication. We demonstrate that this PUF-based method generates an ITS initial key under minimal explicit hardware assumptions. This approach allows us to experimentally perform a fully ITS-authenticated entanglement-based QKD protocol that relies solely on such assumptions, effectively eliminating the need for pre-shared secrets. This represents a significant step towards the practical realization of quantum network protocols using lightweight, readily available hardware assumptions, without weakening security guarantees.",
-      "source": "Physical Review Research",
-      "category": "research",
-      "date": "2026-11-01",
-      "author": "Nicolas Laurent-Puig, Mina Doosti, Adriano Innocenzi, Eleni Diamanti",
-      "fetched_at": "2026-11-02T15:22:03+00:00",
-      "doi": "https://doi.org/10.1103/9mjz-fddy",
-      "open_access": true
     }
   ],
   "refresh": {
     "sources_succeeded": 2,
     "sources_total": 4,
-    "new_items": 0
+    "new_items": 12
   }
 }
