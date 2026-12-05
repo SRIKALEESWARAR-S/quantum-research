@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T07:04:16+00:00",
+  "updated_at": "2026-12-05T20:12:24+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -368,6 +368,19 @@
       "open_access": true
     },
     {
+      "id": "https://doi.org/10.1039/d6dd00524a",
+      "title": "CSP5: large-scale neural chemical shift prediction from 2.5 million experimental NMR spectra",
+      "url": "https://doi.org/10.1039/d6dd00524a",
+      "summary": "Treating peak assignment as a latent variable lets a shift predictor learn from millions of unassigned literature spectra, more than halving 1 H errors and improving structure verification.",
+      "source": "Digital Discovery",
+      "category": "research",
+      "date": "2027-01-01",
+      "author": "Jane Rowlands, Richard J. Lewis, Peter W. A. Howe, Jonathan M. Goodman",
+      "fetched_at": "2026-12-05T20:12:23+00:00",
+      "doi": "https://doi.org/10.1039/d6dd00524a",
+      "open_access": true
+    },
+    {
       "id": "https://doi.org/10.65908/gja.2026.8668.1078",
       "title": "Perspectives on Cryptographically Relevant Quantum Computing: Integer Factoring, Discrete Logarithm Problems",
       "url": "https://doi.org/10.65908/gja.2026.8668.1078",
@@ -418,6 +431,138 @@
       "fetched_at": "2026-11-20T23:52:26+00:00",
       "doi": "https://doi.org/10.26524/cm238",
       "open_access": true
+    },
+    {
+      "id": "https://www.haberler.com/teknoloji/anthropic-yatirimcisi-tallinn-yapay-zeka-20494485-haberi",
+      "title": "Anthropic yatırımcısı Tallinn , yapay zeka denetlenmezse yok oluş uyarısı yaptı",
+      "url": "https://www.haberler.com/teknoloji/anthropic-yatirimcisi-tallinn-yapay-zeka-20494485-haberi/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "haberler.com",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/terra-memoriae-via-transilvanica-id1090907.html",
+      "title": "Terra Memoriae - Via Transilvanica - Radio Romania International",
+      "url": "https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/terra-memoriae-via-transilvanica-id1090907.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "rri.ro",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://www.aljazeera.net/tech/2026/12/5/%D8%AE%D8%B5%D9%85-%D9%84%D9%83-%D9%88%D8%AD%D8%AF%D9%83-%D9%85%D8%A7-%D9%84%D8%A7-%D8%AA%D8%AE%D8%A8%D8%B1%D9%83-%D8%A8%D9%87-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%B9%D9%86",
+      "title": "خصم لك وحدك .. ما لا تخبرك به التطبيقات عن السعر الذي تراه",
+      "url": "https://www.aljazeera.net/tech/2026/12/5/%D8%AE%D8%B5%D9%85-%D9%84%D9%83-%D9%88%D8%AD%D8%AF%D9%83-%D9%85%D8%A7-%D9%84%D8%A7-%D8%AA%D8%AE%D8%A8%D8%B1%D9%83-%D8%A8%D9%87-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%B9%D9%86",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "aljazeera.net",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://www.esdiario.com/sostenibilidad/261205/204858/elena-faba-encarnacion-firma-habitual-esdiario-nominada-top-100-mujeres-lideres-espana.html",
+      "title": "Elena Faba de la Encarnación , firma habitual de EsDiario , nominada a las Top 100 Mujeres Líderes de España",
+      "url": "https://www.esdiario.com/sostenibilidad/261205/204858/elena-faba-encarnacion-firma-habitual-esdiario-nominada-top-100-mujeres-lideres-espana.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "esdiario.com",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://www.wfae.org/united-states-world/2026-12-05/for-some-patients-psychedelic-treatment-brings-new-troubles",
+      "title": "For some patients , psychedelic treatment brings new troubles",
+      "url": "https://www.wfae.org/united-states-world/2026-12-05/for-some-patients-psychedelic-treatment-brings-new-troubles",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "wfae.org",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://www.cna.com.tw/news/aopl/202612050189.aspx",
+      "title": "亞歷山大大帝埃及陵墓疑發現新線索 學界籲審慎以對 | 國際",
+      "url": "https://www.cna.com.tw/news/aopl/202612050189.aspx",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "cna.com.tw",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
+      "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
+      "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "vox.com",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://baijiahao.baidu.com/s?id=1883737577738103115",
+      "title": "CR450动车组完成设计定型 主要技术指标国际领先",
+      "url": "https://baijiahao.baidu.com/s?id=1883737577738103115",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "baijiahao.baidu.com",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://www.vava8.com/index.php?app=index&act=view&id=201347",
+      "title": "26万人一夜崩溃 八家大厂紧急通知换密码",
+      "url": "https://www.vava8.com/index.php?app=index&act=view&id=201347",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "vava8.com",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "http://www.bignewsnetwork.com/news/279485147/shriraam-salt-engineering-earns-forbes-india-dgems-2026-recognition-for-global-innovation",
+      "title": "Shriraam Salt Engineering Earns Forbes India DGEMS 2026 Recognition for Global Innovation",
+      "url": "http://www.bignewsnetwork.com/news/279485147/shriraam-salt-engineering-earns-forbes-india-dgems-2026-recognition-for-global-innovation",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "bignewsnetwork.com",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://baomoi.com/giao-duc-stem-dong-luc-doi-moi-sang-tao-trong-truong-pho-thong-c56681913.epi",
+      "title": "Giáo dục STEM : Động lực đổi mới sáng tạo trong trường phổ thông",
+      "url": "https://baomoi.com/giao-duc-stem-dong-luc-doi-moi-sang-tao-trong-truong-pho-thong-c56681913.epi",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "baomoi.com",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
+    },
+    {
+      "id": "https://www.kwbu.org/latest-from-npr/2026-12-05/a-zimbabwean-writer-won-a-prestigious-literary-award-then-came-the-ai-allegations",
+      "title": "A Zimbabwean writer won a prestigious literary award , then came the AI allegations",
+      "url": "https://www.kwbu.org/latest-from-npr/2026-12-05/a-zimbabwean-writer-won-a-prestigious-literary-award-then-came-the-ai-allegations",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "kwbu.org",
+      "category": "news",
+      "date": "2026-12-05",
+      "author": "",
+      "fetched_at": "2026-12-05T20:12:23+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.06317v1",
@@ -5948,177 +6093,11 @@
       "fetched_at": "2026-11-04T23:28:15+00:00",
       "doi": "https://doi.org/10.21468/scipostphyscore.9.4.073",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1088/1402-4896/aebcd3",
-      "title": "Enhanced quantum sensing mediated by a cavity in open systems",
-      "url": "https://doi.org/10.1088/1402-4896/aebcd3",
-      "summary": "Abstract We simulate the dynamics of systems with N = 1-20 qubits coupled to a cavity in order to assess their potential for quantum metrology of a parameter in the open systems limit. The qubits and the cavity are both allowed to have losses and the system is studied under various coupling strength regimes. The focus is primarily on the coupling between the qubits using the quantum Fisher information as the measured parameter. Some results on estimating the qubit-cavity detuning parameter are also presented. We investigate the scaling of the uncertainty in the estimate of the qubit-cavity coupling with the number of qubits and for different initial states of the qubits that act as the quantum probe. As initial probe states, we consider Dicke states with varying excitation numbers, the GHZ state, and separable X-polarized states. It is shown that in the strong coupling regime, i.e., when the coupling between the qubits and the cavity is greater than the decay parameters of both the qubits and the cavity, Dicke states with a large excitation number can achieve the Heisenberg limit, with the precision scaling improving as the excitation number increases. A particularly intriguing finding of our study is that in the weak coupling regime, as well as in situations where either the qubit or cavity decay parameters exceed the coupling, the separable X-polarized state is the best in terms of scaling and is even able to achieve the Heisenberg limit in these lossy regimes for the range of N considered.",
-      "source": "Physica Scripta",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Quinn Langfitt, Zain H. Saleem, Michael A. Perlin, Tian Zhong et al.",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1088/1402-4896/aebcd3",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.5802/ambp.441",
-      "title": "On the representations of a family of pointed Hopf algebras",
-      "url": "https://doi.org/10.5802/ambp.441",
-      "summary": "We study the representations of a family of pointed Hopf algebras 𝒜 λ , μ which arise as 2-parameter deformations of the Fomin–Kirillov algebra ℱ𝒦 3 . We classify the simple modules and their projective covers. We observe that our results are fundamentally different according to the shape of the Hopf cocycle involved in the deformation.",
-      "source": "Annales mathématiques Blaise Pascal",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Agustín García Iglesias, Alfio Antonio Rodriguez",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.5802/ambp.441",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/xxq6-d82l",
-      "title": "Quantum Metropolis Sampling via Weak Measurement",
-      "url": "https://doi.org/10.1103/xxq6-d82l",
-      "summary": "Gibbs sampling is a crucial computational technique used in physics, statistics, and many other scientific fields. For classical Hamiltonians, the most commonly used Gibbs sampler is the Metropolis algorithm, known for having the Gibbs state as its unique fixed point. For quantum Hamiltonians, designing provably correct Gibbs samplers has been more challenging. [TOV+11] introduced a novel method that uses quantum phase estimation (QPE) and the Marriot-Watrous rewinding technique to mimic the classical Metropolis algorithm for quantum Hamiltonians. The analysis of their algorithm relies upon the use of a boosted and shift-invariant version of QPE which may not exist [CKBG23]. Recent efforts to design quantum Gibbs samplers take a very different approach and are based on simulating Davies generators [CKBG23,CKG23,RWW23,DLL24]. Currently, these are the only provably correct Gibbs samplers for quantum Hamiltonians. We revisit the inspiration for the Metropolis-style algorithm of [TOV+11] and incorporate weak measurement to design a conceptually simple and provably correct quantum Gibbs sampler, with the Gibbs state as its approximate unique fixed point. Our method uses a Boosted QPE which takes the median of multiple runs of QPE, but we do not require the shift-invariant property. In addition, we do not use the Marriott-Watrous rewinding technique which simplifies the algorithm significantly.",
-      "source": "PRX Quantum",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Jiaqing Jiang, Sandy Irani",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1103/xxq6-d82l",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/xk9x-3741",
-      "title": "Optimal Quantum Purity Amplification: A Top-Down Approach to Error Suppression via Symmetry and Reversibility",
-      "url": "https://doi.org/10.1103/xk9x-3741",
-      "summary": "Quantum purity amplification (QPA) provides a novel approach to counteracting the pervasive noise that degrades quantum states. We present the optimal QPA protocol for general quantum systems and global noise, resolving a two-decade open problem. Under strong depolarization, our protocol achieves an exponential reduction in sample complexity over the best-known methods. We provide an efficient implementation of the protocol based on generalized quantum phase estimation. Additionally, we introduce SWAPNET, a sparse and shallow circuit that enables QPA for near-term experiments. Simulations in both digital and analog quantum settings, along with experiments on superconducting quantum processors, confirm the protocol's robustness and practical utility. Our findings suggest that QPA could improve the performance of quantum information processing tasks, particularly in the context of Noisy Intermediate-Scale Quantum (NISQ) devices, where reducing the effect of noise with limited resources is critical.",
-      "source": "PRX Quantum",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Zhaoyi Li, Honghao Fu, Takuya Isogawa, Caio Silva et al.",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1103/xk9x-3741",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.3390/sym18111834",
-      "title": "Symmetry in Thermal Fluid Sciences and Energy Applications",
-      "url": "https://doi.org/10.3390/sym18111834",
-      "summary": "Symmetry is a fundamental notion in thermal-fluid sciences and energy applications and an important tool for understanding the properties of complex systems. Thermal and fluid processes are applied in several modern energy use technologies, basically consisting of the complex multidimensional interaction of fluid mechanics and thermodynamics. A comprehensive analysis involves vector and scalar quantities in the flow field, where symmetry is highly considered in order to simplify geometric parameters. These requirements therefore are also applied to experimental techniques, and the interconnection between experimental analysis and numerical simulation of processes is an important field. Thus, there is a wide range of symmetry solutions for this research area, the results of which contribute to the development of science and fast information for decision-making in industry.",
-      "source": "Symmetry",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Nattan Roberto Caetano",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.3390/sym18111834",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1021/acs.jpclett.6c02838",
-      "title": "Computational Study of Entangled Two-Photon Absorption in Organic Dyes",
-      "url": "https://doi.org/10.1021/acs.jpclett.6c02838",
-      "summary": "Abstract Entangled two-photon absorption (ETPA) offers advantages for quantum spectroscopy, including linear scaling with photon flux and reduced photodamage, yet distinguishing it from competing one-photon processes remains experimentally challenging. We present a predictive framework based on time-dependent density functional theory (TD-DFT) that clarifies the mechanisms shaping ETPA spectra in organic chromophores. Using rhodamine 6G and zinc tetraphenylporphyrin, we show that nondegenerate photon pairs enhance ETPA intensity when one photon approaches resonance with a one-photon absorption (OPA) transition. We clarify that this enhancement is a near-resonant, sum-over-states effect shared with classical two-photon absorption rather than a quantum advantage; entanglement instead acts through the joint spectral amplitude as a correlation-induced weighting that redistributes intensity and reduces to classical TPA in the appropriate limit. Despite the typical TD-DFT blue shift (∼0.5 eV), the method predicts spectral trends over energy ranges beyond those accessible by spontaneous parametric down-conversion, guiding experimental design.",
-      "source": "The Journal of Physical Chemistry Letters",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "David R. Graupner, Matthias Kizmann, Hari Kumar Yadalam, Raju Bhai KC et al.",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1021/acs.jpclett.6c02838",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1038/s41534-026-01401-0",
-      "title": "Fault-tolerant quantum error correction for constant-excitation stabilizer codes under coherent noise",
-      "url": "https://doi.org/10.1038/s41534-026-01401-0",
-      "summary": "Abstract Collective coherent (CC) noise poses challenges for fault-tolerant error correction (FTEC), as it is not captured by conventional stochastic noise models. Constant-excitation (CE) codes are inherently immune to CC errors, but a fault-tolerant framework for operating these codes under circuit-level noise has not yet been established. Here, we develop an FTEC framework for CE CSS codes based on dual-rail concatenation. We show that conventional transversal CNOT gates violate the CE constraint and develop CE-preserving logical CNOT gates together with modified Shor- and Steane-type syndrome extraction schemes using zero-controlled NOT gates and CE-compatible ancilla states. We further develop an extended stabilizer simulation algorithm that tracks both stochastic and CC noise. Using this framework, we identify small distance-3 CE CSS codes demonstrate that the [[14, 1, 3]] code maintains robust performance under coherent noise. Our results establish a fault-tolerant framework for CE codes under circuit-level noise and demonstrate their potential for quantum processors affected by CC noise.",
-      "source": "npj Quantum Information",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Ching–Yi Lai, Pei-Hao Liou, Yingkai Ouyang",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1038/s41534-026-01401-0",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/t9fh-4bsq",
-      "title": "Quantum theory of electrically levitated nanoparticle-ion systems: Motional dynamics and sympathetic cooling",
-      "url": "https://doi.org/10.1103/t9fh-4bsq",
-      "summary": "We develop the theory describing the quantum coupled dynamics of the center-of-mass motion of a nanoparticle and an ensemble of ions co-trapped in a dual-frequency linear Paul trap. We first derive analytical expressions for the motional frequencies and classical trajectories of both nanoparticle and ions. We then derive a quantum master equation for the ion-nanoparticle system and quantify the sympathetic cooling of the nanoparticle motion enabled by its Coulomb coupling to a continuously Doppler-cooled ion. We predict that motional cooling down to sub-kelvin temperatures is achievable in state-of-the-art experiments even in the absence of motional feedback and in the presence of micromotion. We then extend our analysis to an ensemble of $N$ ions, predicting a linear increase of the cooling rate as a function of $N$ and motional cooling of the nanoparticle down to tenths of millikelvin in current experimental platforms. Our work establishes the theoretical toolbox needed to explore the ion-assisted preparation of non-Gaussian motional states of levitated nanoparticles.",
-      "source": "Physical Review Research",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Saurabh Gupta, Bernard Faulend, Dmitry S. Bykov, Tracy E. Northup et al.",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1103/t9fh-4bsq",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1038/s41467-026-77778-5",
-      "title": "No-go theorems for sublinear-depth group designs",
-      "url": "https://doi.org/10.1038/s41467-026-77778-5",
-      "summary": "Constructing ensembles of circuits which efficiently approximate the Haar measure over various groups is a fundamental problem in quantum information theory, with breakthrough recent results showing that for the unitary group this can be achieved with depths scaling logarithmically in the system size. Here we prove that, for groups G possessing an invariant state $${G}^{\\otimes k}\\left\\vert \\Psi \\right\\rangle=\\left\\vert \\Psi \\right\\rangle$$ satisfying certain conditions on its entanglement structure, no subset of G consisting of sublinear-depth one-dimensional circuits with constant-locality gates can form an approximate k-design over G. More generally, on a D-dimensional lattice of side-length n, our results imply that such group designs require depths scaling at least as n1/D. Among other examples, we show that there is a constant separation between the maximum depth and gate counts for which no circuit can approximate even the second moment of random matchgate circuits, and those required to implement the matchgate Haar distribution exactly. Finally, we relax the assumption of working with local gates, and prove the impossibility of obtaining approximate designs over G using any circuit comprised of a sublinear number of gates generated by Pauli strings. Significant effort has been spent to find low-depth constructions of random unitaries that appear Haar-random to a restricted observer, and earlier works showed logarithmic-depth approximate designs over the full unitary group using local random circuits. In this paper, the authors provide a general criterion ruling out shallow designs on a wide variety of groups.",
-      "source": "Nature Communications",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Maxwell West, Diego García-Martín, N. L. Diaz, M. Cerezo et al.",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1038/s41467-026-77778-5",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/plv9-bn9t",
-      "title": "Scalable generation of macroscopic Fock states exceeding 10,000 photons",
-      "url": "https://doi.org/10.1103/plv9-bn9t",
-      "summary": "The scalable preparation of bosonic quantum states with macroscopic excitations poses a fundamental challenge in quantum technologies, limited by control complexity and photon-loss rates that severely constrain prior theoretical and experimental efforts to merely dozens of excitations per mode. Here, based on the duality of the quantum state evolution in Fock state space and the optical wave-function propagation in a waveguide array, we introduce a Kerr-engineered multi-lens protocol in a single bosonic mode to deterministically generate Fock states exceeding $10,000$ photons. By optimizing phase and displacement operations across lens groups, our approach compensates for non-paraxial aberrations, achieving fidelities above $73\\%$ in numerical simulations for photon numbers up to $N=100,000$. Counterintuitively, the protocol's execution time scales as $N^{-1/2}$ with the target photon number $N$, exhibiting robustness against the photon loss. Our framework enables exploration of quantum-to-classical transitions of giant Fock states, paving the way for advanced quantum metrology with significant quantum gains, and error-corrected quantum information processing in high-dimensional Hilbert spaces.",
-      "source": "Physical Review Letters",
-      "category": "research",
-      "date": "2026-11-02",
-      "author": "Ming Li, Weizhou Cai, Ziyue Hua, Yifang Xu et al.",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1103/plv9-bn9t",
-      "open_access": true
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03639v1",
-      "title": "Quantum channel tomography: optimal bounds in the near-boundary regime",
-      "url": "https://arxiv.org/abs/2611.03639v1",
-      "summary": "Quantum channel tomography (also known as quantum process tomography) is a fundamental task in quantum information and quantum computing, aiming to learn the full description of an unknown quantum channel from black-box queries. For channels with input dimension $d_1$, output dimension $d_2$, and Kraus rank at most $r$, [CGO+26] identifies the dilation rate $τ=rd_2/d_1\\geq 1$ as a key parameter governing a Heisenberg-to-classical transition in query complexity. While the optimal bounds in the boundary regime ($τ=1$) and the away-from-boundary regime ($τ\\geq 1+Ω(1)$) are now known, the precise behavior in the near-boundary regime ($1<τ<1+o(1)$) has remained unresolved. In this paper, we close this gap, thereby fully settling the query complexity of quantum channel tomography. Specifically, we show that the query complexity is - $Ω(rd_1d_2/\\varepsilon^2)$ for diamond norm error $\\varepsilon$, matching the upper bound by [MB26, CGO+26], - $Θ(d_1^2/\\varepsilon+\\min\\{(τ-1)d_1^2,(τ-1)^2d_1^2d_2^2\\}/\\varepsilon^2)$ for Choi trace norm error $\\varepsilon$. Our results reveal two qualitatively different forms of the Heisenberg-to-classical transition. For diamond norm tomography, the Heisenberg scaling disappears suddenly as soon as $τ$ leaves the boundary regime. In contrast, Choi trace norm tomography exhibits a gradual transition from Heisenberg to classical scaling as $τ$ moves from the boundary regime to the away-from-boundary regime.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Kean Chen, Aadil Oufkir",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03630v1",
-      "title": "Mutual information to all orders from modular flow: a replica-free approach",
-      "url": "https://arxiv.org/abs/2611.03630v1",
-      "summary": "We derive an all-orders long-distance expansion of vacuum mutual information between two disjoint balls in generic $d$-dimensional CFTs. The derivation uses a novel radial sewing expansion of the joint vacuum density matrix, together with a modular response formula for relative entropy and the geometric modular flow of a single ball, without analytic continuation in replica number. The expansion coefficients are modular integrals of modular-flowed vacuum correlators. Our formula provides a systematic treatment of arbitrary multi-point sectors, and recovers known results on two-point sector derived from replica methods. The full two-point sector resums into a modular integral of the thermal partition function on $S^{d-1}$, with an effective temperature depending on ball configuration and modular time. We compute the expansion explicitly in CFTs. In two-dimensional Ising CFT, using analytic reductions and multidimensional numerical integration, we obtain the first ten radial orders in the long-distance expansion, which involve sphere correlators with up to twenty spin insertions. The truncated expansion agrees well with lattice data at finite separation, and approximately satisfies crossing symmetry. Analytic calculations also reproduce known expansion coefficients for 2d free compact boson at self-dual radius and its current sector, as well as for free scalars in higher dimensions.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Hewei Frederic Jia",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.03624v1",
-      "title": "Lee-Yang theorems for $q$-deformed oscillators and doubly-scaled SYK",
-      "url": "https://arxiv.org/abs/2611.03624v1",
-      "summary": "We show that the vacuum partition function of the $q$-deformed oscillator \\[ L_q(z):= \\langle0|e^{zT_q}|0\\rangle, \\qquad T_q := \\mathsf{a}_q + \\mathsf{a}_q^* \\] satisfies the Lee-Yang property, i.e., all zeros of $L_q$ lie on the imaginary line for all $q\\in[-1, 1)$, proving the conjectures of Okuyama'23. Using the connection between $q$-deformed oscillators and the Sachdev-Ye-Kitaev (SYK) Hamiltonian in the doubly-scaled regime, we show that the annealed SYK partition function satisfies the Lee-Yang property in the thermodynamic limit, that is, all of its Fisher zeros are on the imaginary axis. As a result, we show that the quenched SYK partition function admits a zero-free strip of constant width with high probability, rigorously complementing the large$-k$ replica calculations of Zlokapa and Kiani'26. We show the imaginary-rootedness of $L_q$ by expressing $\\varphi_q(z):= L_q(\\mathbf{i} z)$ as a locally uniform limit of ``$q$-deformed'' matching polynomials and then showing that those $q$-deformed polynomials are real-rooted. This establishes that $\\varphi_q$ is real-rooted, and in fact belongs to the \\emph{Laguerre-Pólya} class. The real-rootedness of the $q$-deformed polynomials yields novel log-concavity relations on the \\emph{$q$-deformed matching moments} \\[M_\\ell(q):= \\sum_{π\\in\\mathcal{P}_2(2\\ell)}q^{\\operatorname{cr}(π)}.\\] We show the real-rootedness of the $q$-deformed polynomials by using the Touchard--Riordan formula to derive a partial differential equation relating their $q$-derivatives to their $z$-derivatives, and then analyzing the resulting motion of their roots.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-02",
-      "author": "Arpon Basu, Siddhant Midha",
-      "fetched_at": "2026-11-03T13:56:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
     }
   ],
   "refresh": {
-    "sources_succeeded": 3,
+    "sources_succeeded": 4,
     "sources_total": 4,
-    "new_items": 0
+    "new_items": 13
   }
 }
