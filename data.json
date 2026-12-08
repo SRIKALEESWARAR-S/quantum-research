@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T07:27:33+00:00",
+  "updated_at": "2026-12-08T01:42:46+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -431,6 +431,138 @@
       "fetched_at": "2026-11-20T23:52:26+00:00",
       "doi": "https://doi.org/10.26524/cm238",
       "open_access": true
+    },
+    {
+      "id": "http://www.calcuttanews.net/news/279488219/9-in-10-indian-health-studies-link-air-pollution-to-adverse-health-outcomes-pacific-onehealth-launches-till-the-air-clears",
+      "title": "9 in 10 Indian health studies link air pollution to adverse health outcomes ; Pacific OneHealth launches Till the Air Clears",
+      "url": "http://www.calcuttanews.net/news/279488219/9-in-10-indian-health-studies-link-air-pollution-to-adverse-health-outcomes-pacific-onehealth-launches-till-the-air-clears",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "calcuttanews.net",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://www.sabah.com.tr/teknokulis/haberler/2026/12/07/bobregin-icindeki-gizli-hasari-ortaya-cikarabilecek-teknoloji-kan-akisini-3-boyutlu-goruntuledi",
+      "title": "Böbreğin içindeki gizli hasarı ortaya çıkarabilecek teknoloji ! Kan akışını 3 boyutlu görüntüledi",
+      "url": "https://www.sabah.com.tr/teknokulis/haberler/2026/12/07/bobregin-icindeki-gizli-hasari-ortaya-cikarabilecek-teknoloji-kan-akisini-3-boyutlu-goruntuledi",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "sabah.com.tr",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://www.koreatimes.com/article/11634222",
+      "title": "UC 대입 필수과목 대대적 손질 … AI 시대 교육 대전환",
+      "url": "https://www.koreatimes.com/article/11634222",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "koreatimes.com",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "http://news.cnnb.com.cn/system/2026/12/07/030841875.shtml",
+      "title": "美国国安局考虑限制AI辅助密码技术研究 - 新闻中心 - 中国宁波网",
+      "url": "http://news.cnnb.com.cn/system/2026/12/07/030841875.shtml",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "news.cnnb.com.cn",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://www.flightglobal.com/aerospace/2026/12/honeywell-aerospace-snaps-up-reaction-engines-assets",
+      "title": "Honeywell Aerospace snaps up Reaction Engine assets",
+      "url": "https://www.flightglobal.com/aerospace/2026/12/honeywell-aerospace-snaps-up-reaction-engines-assets/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "flightglobal.com",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://www.infomoney.com.br/consumo/ceia-de-natal-2026-veja-o-que-ficou-mais-caro-e-o-que-esta-mais-em-conta",
+      "title": "Ceia de Natal 2026 : veja o que ficou mais caro e o que está mais em conta",
+      "url": "https://www.infomoney.com.br/consumo/ceia-de-natal-2026-veja-o-que-ficou-mais-caro-e-o-que-esta-mais-em-conta/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "infomoney.com.br",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://nsk.rbc.ru/nsk/07/12/2026/6b1676b03fb188dc68cda7d0",
+      "title": "Нейросети проверили 1 млн медицинских снимков в Новосибирской области",
+      "url": "https://nsk.rbc.ru/nsk/07/12/2026/6b1676b03fb188dc68cda7d0",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "nsk.rbc.ru",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://news.wjct.org/tech/2026-12-07/a-california-lawmaker-wants-to-stop-ai-from-being-used-to-write-the-states-laws",
+      "title": "A California lawmaker wants to stop AI from being used to write the state laws",
+      "url": "https://news.wjct.org/tech/2026-12-07/a-california-lawmaker-wants-to-stop-ai-from-being-used-to-write-the-states-laws",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "news.wjct.org",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://www.cna.com.tw/news/afe/202612070233.aspx",
+      "title": "研調 ： 電視品牌第4季面板採購減幅擴大 12月價格持平 | 產經",
+      "url": "https://www.cna.com.tw/news/afe/202612070233.aspx",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "cna.com.tw",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://www.kenw.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "title": "NPR Music 26 best albums of 2026",
+      "url": "https://www.kenw.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "kenw.org",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://radio.wpsu.org/2026-12-07/a-california-lawmaker-wants-to-stop-ai-from-being-used-to-write-the-states-laws",
+      "title": "A California lawmaker wants to stop AI from being used to write the state laws",
+      "url": "https://radio.wpsu.org/2026-12-07/a-california-lawmaker-wants-to-stop-ai-from-being-used-to-write-the-states-laws",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "radio.wpsu.org",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
+    },
+    {
+      "id": "https://www.ukrinform.ua/rubric-society/4192490-socialna-dopomoga-bez-paperovih-posvidcen-ci-stane-cifrovizacia-novou-modellu-vzaemodii-derzavi-z-gromadanami.html",
+      "title": "Соціальна допомога без паперових посвідчень : чи стане цифровізація новою моделлю взаємодії держави з громадянами",
+      "url": "https://www.ukrinform.ua/rubric-society/4192490-socialna-dopomoga-bez-paperovih-posvidcen-ci-stane-cifrovizacia-novou-modellu-vzaemodii-derzavi-z-gromadanami.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "ukrinform.ua",
+      "category": "news",
+      "date": "2026-12-07",
+      "author": "",
+      "fetched_at": "2026-12-08T01:42:41+00:00"
     },
     {
       "id": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms",
@@ -5937,147 +6069,11 @@
       "fetched_at": "2026-11-05T19:46:16+00:00",
       "doi": "https://doi.org/10.1103/ttkl-xcgk",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1007/s12145-026-02276-7",
-      "title": "Synthesis and physicochemical characterization of ZnO-modified Fe₂O₃ nanoparticles with HCNFF-based prediction and AQAI-Net-based optimization for environmental applications",
-      "url": "https://doi.org/10.1007/s12145-026-02276-7",
-      "summary": "Abstract Nanotechnology has paved the way for the development of Fe₂O₃ nanoparticles modified by ZnO showing high adsorption capacity and enhanced catalytic activity, which have gained great interest for advanced environmental remediation and photocatalytic treatment of wastewater. The use of intelligent computational tools in the synthesis of nanomaterials further extends pollutant degradation abilities, structural strength and environmental adaptability in varying operational conditions. However, prediction and optimization methods are existing and have poor prediction accuracy, high computational complexity, low convergence stability and low environmental adaptability. To overcome the above constraints, this research presented a Hierarchical Cognitive Neuro Forecasting Framework (HCNFF) and Adaptive Quantum Automation Intelligence Network (AQAI-Net) to realize intelligent prediction of nanoparticles and automatic optimization of the environment. The HCNFF predicted the photocatalytic degradation efficiency and adsorption performance with the hierarchical feature reconstruction and adaptive neural forecasting and cognitive learning mechanisms. Simultaneously, AQAI-Net implemented quantum-inspired optimization, adaptive learning and automatic control regulation for optimization of synthesis parameters. Experimental results showed that the system performance was better with a maximum prediction accuracy of 98.88% and optimization accuracy of 98.91% respectively. The general proposed framework was found to be very useful to propose a scalable and reliable solution for the sustainable environmental nanotechnology applications.",
-      "source": "Earth Science Informatics",
-      "category": "research",
-      "date": "2026-11-03",
-      "author": "Pradeep Kumar Singh, Vinod Kumar Naidu Pamuluri, Navyasree Seelam, Vipulsinh Rajput et al.",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1007/s12145-026-02276-7",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1088/1674-1137/aebcf0",
-      "title": "Signatures of Novikov-Thorne accretion disks around rotating black holes in semiclassical gravity with trace anomaly",
-      "url": "https://doi.org/10.1088/1674-1137/aebcf0",
-      "summary": "Abstract Semiclassical gravity provides a promising framework to address the black hole singularity problem through quantum backreaction characterized by a coupling parameter, making it essential to thoroughly explore the accretion properties around such objects. In this paper, within the framework of semiclassical gravity with type-A trace anomaly, we investigate the thermal radiative signatures of Novikov-Thorne accretion disks around rotating black holes across diverse parameter spaces, focusing on the energy flux density, temperature profile, and thermal luminosity. Our findings demonstrate that the introduction of a positive coupling parameter suppresses disk emission, leading to lower peak values of both energy flux density and temperature, as well as lower peak values and corresponding peak frequencies in thermal luminosity compared to their Kerr counterparts in general relativity. In particular, this discrepancy becomes remarkably pronounced when the black hole possesses a high spin. Mechanistically, increasing the coupling parameter reinforces the effective gravitational field strength of the central compact object, which pushes the equatorial stable circular orbits outward and increases the specific energy of the orbiting matter, thereby reducing the radiative efficiency and weakening the overall disk emission. This suppression mechanism offers a potential astrophysical window to distinguish semiclassical gravity from general relativity and to place observational constraints on the coupling parameter via thermal disk spectra.",
-      "source": "Chinese Physics C",
-      "category": "research",
-      "date": "2026-11-03",
-      "author": "Yuxiang Zuo, Shiyang Hu, Dan Li, Chen Deng et al.",
-      "fetched_at": "2026-11-03T13:56:25+00:00",
-      "doi": "https://doi.org/10.1088/1674-1137/aebcf0",
-      "open_access": true
-    },
-    {
-      "id": "https://www.northernpublicradio.org/2026-11-02/this-woman-defied-lethal-cancer-can-mrna-vaccines-make-that-possible-for-others",
-      "title": "This woman defied lethal cancer . Can mRNA vaccines make that possible for others ?",
-      "url": "https://www.northernpublicradio.org/2026-11-02/this-woman-defied-lethal-cancer-can-mrna-vaccines-make-that-possible-for-others",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "northernpublicradio.org",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/11/03/tmt-newswire/pr-newswire/axa-betterme-weekend-concludes-successfully-attracting-over-11000-participants/2460412",
-      "title": "AXA BetterMe Weekend Concludes Successfully Attracting Over 11 , 000 Participants",
-      "url": "https://www.manilatimes.net/2026/11/03/tmt-newswire/pr-newswire/axa-betterme-weekend-concludes-successfully-attracting-over-11000-participants/2460412",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "manilatimes.net",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "https://www.salernonotizie.it/2026/11/03/vie-di-salerno-mappa-interattiva-per-scoprire-le-storie-dietro-i-nomi-di-strade-e-piazze",
-      "title": "Vie di Salerno , mappa interattiva per scoprire le storie dietro i nomi di strade e piazze",
-      "url": "https://www.salernonotizie.it/2026/11/03/vie-di-salerno-mappa-interattiva-per-scoprire-le-storie-dietro-i-nomi-di-strade-e-piazze/",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "salernonotizie.it",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1793611125129524.html",
-      "title": "增量资金接力入场 ， A股积极因素持续累积 ， 何时反弹 ？ 新京报",
-      "url": "https://www.bjnews.com.cn/detail/1793611125129524.html",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "bjnews.com.cn",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "https://www.stcatharinesstandard.ca/news/canada/in-the-news-today-u-s-midterms-today-carney-in-antigua-is-ai-stealing-youth-jobs/article_67947e99-c468-5e65-bebd-541d4208cbcc.html",
-      "title": "In the news today : U . S . midterms today , Carney in Antigua , is AI stealing youth jobs ?",
-      "url": "https://www.stcatharinesstandard.ca/news/canada/in-the-news-today-u-s-midterms-today-carney-in-antigua-is-ai-stealing-youth-jobs/article_67947e99-c468-5e65-bebd-541d4208cbcc.html",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "stcatharinesstandard.ca",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "https://www.lavozdegalicia.es/noticia/television/2026/11/03/disney-estudia-miles-despidos-plantea-reducir-20-costes-anuales/00031793693956391850298.htm",
-      "title": "Disney estudia miles de despidos y plantea reducir en un 20 % sus costes anuales",
-      "url": "https://www.lavozdegalicia.es/noticia/television/2026/11/03/disney-estudia-miles-despidos-plantea-reducir-20-costes-anuales/00031793693956391850298.htm",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "lavozdegalicia.es",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/11/03/tmt-newswire/globenewswire/ontex-expands-multi-liquid-protection-to-support-women-through-changing-life-stages/2460386",
-      "title": "Ontex expands multi - liquid protection to support women through changing life stages",
-      "url": "https://www.manilatimes.net/2026/11/03/tmt-newswire/globenewswire/ontex-expands-multi-liquid-protection-to-support-women-through-changing-life-stages/2460386",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "manilatimes.net",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "https://www.huffingtonpost.fr/sante/article/ce-qu-est-le-dpi-a-ce-test-illegal-en-france-auquel-marine-tondelier-a-eu-recours-clx1_278192.html",
-      "title": "Ce quest le DPI - A , ce test illégal en France auquel Marine Tondelier a eu recours",
-      "url": "https://www.huffingtonpost.fr/sante/article/ce-qu-est-le-dpi-a-ce-test-illegal-en-france-auquel-marine-tondelier-a-eu-recours-clx1_278192.html",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "huffingtonpost.fr",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "http://www.bangladeshsun.com/news/279409078/top-5-data-analytics-certifications-and-training-programs-to-advance-your-career-in-2027",
-      "title": "Top 5 Data Analytics Certifications and Training Programs to Advance Your Career in 2027",
-      "url": "http://www.bangladeshsun.com/news/279409078/top-5-data-analytics-certifications-and-training-programs-to-advance-your-career-in-2027",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "bangladeshsun.com",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
-    },
-    {
-      "id": "https://finance.eastmoney.com/a/202611033920380286.html",
-      "title": "中信证券策略会 ： 中国基本面韧性强劲 2027年行情宽度有望进一步拓展 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202611033920380286.html",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "finance.eastmoney.com",
-      "category": "news",
-      "date": "2026-11-03",
-      "author": "",
-      "fetched_at": "2026-11-03T23:05:48+00:00"
     }
   ],
   "refresh": {
     "sources_succeeded": 4,
     "sources_total": 4,
-    "new_items": 24
+    "new_items": 12
   }
 }
