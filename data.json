@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T05:37:15+00:00",
+  "updated_at": "2026-12-12T21:53:53+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -482,6 +482,19 @@
       "author": "Shuran Ma, Shuyang Sun, Dengyao Yu, Xue Cong et al.",
       "fetched_at": "2026-12-12T05:37:14+00:00",
       "doi": "https://doi.org/10.1039/d6sc06544a",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.1039/d6dd00873a",
+      "title": "Strongly correlated chemical test systems for quantum algorithms",
+      "url": "https://doi.org/10.1039/d6dd00873a",
+      "summary": "Chemically motivated strongly correlated systems reveal the importance of operator-pool design and adaptive subspace construction in quantum algorithms.",
+      "source": "Digital Discovery",
+      "category": "research",
+      "date": "2027-01-01",
+      "author": "S. Sundar, Vibin Abraham, Bo Peng, Ayush Asthana",
+      "fetched_at": "2026-12-12T21:53:52+00:00",
+      "doi": "https://doi.org/10.1039/d6dd00873a",
       "open_access": true
     },
     {
@@ -6032,24 +6045,11 @@
       "fetched_at": "2026-11-07T12:46:05+00:00",
       "doi": "https://doi.org/10.1103/f66n-c6sm",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/3p8v-fcb1",
-      "title": "Stabilizer-based quantum simulation of fermion dynamics with local qubit encodings",
-      "url": "https://doi.org/10.1103/3p8v-fcb1",
-      "summary": "Simulating the dynamical properties of large-scale many-fermion systems is a longstanding goal of quantum chemistry, material science and condensed matter. Local fermion-to-qubit encodings have opened a new path for practical fermionic simulations on digital quantum hardware where fermionic statistics are not enforced at the hardware level. In this paper, we explore these local encodings from the perspective of the corresponding time-evolution unitaries. Specifically, we propose a new framework for digital implementations of these qubit-encoded fermionic time-evolution unitaries based on \\emph{flow sets}, which are one-dimensional subsets of the directed fermionic interaction graph. We find that any local fermionic encoding, when restricted to a given flow set, adopts a simple structure that we can classify systematically. For each categorized flow-set form, we propose a low-depth qubit quantum circuit that implements the time evolution unitary using the stabilizer formalism. As an application of our construction, we introduce novel flow-based decompositions for known two-dimensional encodings, leading to efficient circuit decompositions of time-evolution unitaries. We generally observe a space-time trade-off, where mappings with larger qubit-to-fermion ratios yield shallower time-evolution quantum circuits.",
-      "source": "Physical Review Research",
-      "category": "research",
-      "date": "2026-11-06",
-      "author": "Anthony Gandon, Samuele Piccinelli, Max Rossmannek, Francesco Tacchino et al.",
-      "fetched_at": "2026-11-07T12:46:05+00:00",
-      "doi": "https://doi.org/10.1103/3p8v-fcb1",
-      "open_access": true
     }
   ],
   "refresh": {
     "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 2
+    "new_items": 1
   }
 }
