@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-11T09:04:17+00:00",
+  "updated_at": "2026-12-12T05:37:15+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -170,6 +170,19 @@
       "author": "Atul Shukla, Anchal Srivastava, Mritunjai Mishra, Sunil Mishra et al.",
       "fetched_at": "2026-12-10T13:58:58+00:00",
       "doi": "https://doi.org/10.22075/ppam.2026.40899.1215",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.22075/ppam.2026.41075.1221",
+      "title": "Photocurrent Performance of Copper (II) 2, 9, 16, 23-tetra-tert-butyl Phthalocyanine/Carbon Nanotube Active Layer Deposited on Silicon/Silicon Dioxide (Si/SiO2) Substrate",
+      "url": "https://doi.org/10.22075/ppam.2026.41075.1221",
+      "summary": "",
+      "source": "Progress in Physics of Applied Materials",
+      "category": "research",
+      "date": "2027-05-01",
+      "author": "Baneen Abduljawad, Hikmat Adnan Banimuslem",
+      "fetched_at": "2026-12-12T05:37:14+00:00",
+      "doi": "https://doi.org/10.22075/ppam.2026.41075.1221",
       "open_access": true
     },
     {
@@ -456,6 +469,19 @@
       "author": "Ramandeep Kaur, Shaina Dhamija, Garima Bhutani, Amit kumar et al.",
       "fetched_at": "2026-12-10T13:58:58+00:00",
       "doi": "https://doi.org/10.1039/d6cp02740g",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.1039/d6sc06544a",
+      "title": "Pressure-driven activation of semi-core p-orbitals in Rb and Cs via crystal-field splitting",
+      "url": "https://doi.org/10.1039/d6sc06544a",
+      "summary": "High-pressure unconventional oxidation states are attributed to exceptional charge transfer, which is itself induced by the differential pressure response of atomic orbital energy levels. The high oxidation states observed in heavy alkali metals (Cs, Ba, and Ra) exemplify this behavior, as their semi-core p-states surpass the valence orbital levels of oxidants, e.g., the 2p-orbital of F, at high pressure. However, semi-core p-electron activation in lighter alkali metals, such as Rb, is hindered because these orbitals lie at intrinsically lower energies due to the smaller atomic radii, making a pressure-induced upshift challenging. We demonstrate that crystal-field splitting of alkali-metal semi-core p-orbitals selectively elevates a portion of these states, substantially lowering the pressure threshold for their chemical activation. Here, our computations reveal that the semi-core 4p-electrons of Rb form weak metallic bonds with F in P21/c-RbBF5 at around 250 GPa, a pressure accessible in modern high-pressure experiments. Extending to Cs-B-F systems, the crystal-field splitting drives 5p participation in Cs-F bond formation in CsBF5. These findings unveil a new paradigm for semi-core or inner-shell chemistry, providing a unifying framework for semi-core electron activation and bonding. Crucially, they establish that semi-core electrons of light main-group elements, including Rb, are accessible at experimentally feasible pressures.",
+      "source": "Chemical Science",
+      "category": "research",
+      "date": "2027-01-01",
+      "author": "Shuran Ma, Shuyang Sun, Dengyao Yu, Xue Cong et al.",
+      "fetched_at": "2026-12-12T05:37:14+00:00",
+      "doi": "https://doi.org/10.1039/d6sc06544a",
       "open_access": true
     },
     {
@@ -6019,37 +6045,11 @@
       "fetched_at": "2026-11-07T12:46:05+00:00",
       "doi": "https://doi.org/10.1103/3p8v-fcb1",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/ggy5-dr4w",
-      "title": "Quantgraph: A receding-horizon quantum graph solver",
-      "url": "https://doi.org/10.1103/ggy5-dr4w",
-      "summary": "Dynamic programming is a cornerstone of graph-based optimization. While effective, it scales unfavorably with problem size. In this work, we present QuantGraph, a two-stage quantum-enhanced framework that casts local and global graph-optimization problems as quantum searches over discrete trajectory spaces. The solver is designed to operate efficiently by first finding a sequence of locally optimal transitions in the graph (local stage), without considering full trajectories. The accumulated cost of these transitions acts as a threshold that prunes the search space (up to 60% reduction for certain examples). The subsequent global stage, based on this threshold, refines the solution. Both stages utilize variants of the Grover-adaptive-search algorithm. To achieve scalability and robustness, we draw on principles from control theory and embed QuantGraph's global stage within a receding-horizon model-predictive-control scheme. This classical layer stabilizes and guides the quantum search, improving precision and reducing computational burden. In practice, the resulting closed-loop system exhibits robust behavior and lower overall complexity. Notably, for a fixed query budget, QuantGraph attains a 2x increase in control-discretization precision while still benefiting from Grover-search's inherent quadratic speedup compared to classical methods.",
-      "source": "Physical Review Applied",
-      "category": "research",
-      "date": "2026-11-06",
-      "author": "Pranav Vaidhyanathan, Aristotelis Papatheodorou, David R. M. Arvidsson-Shukur, Mark T. Mitchison et al.",
-      "fetched_at": "2026-11-07T12:46:05+00:00",
-      "doi": "https://doi.org/10.1103/ggy5-dr4w",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/fbgm-33d1",
-      "title": "Optimizing quantum state transformation under locality constraint",
-      "url": "https://doi.org/10.1103/fbgm-33d1",
-      "summary": "In this paper, we present a general numerical framework for both deterministic and probabilistic quantum state transformations, under locality constraints. For a given arbitrary bipartite initial state and a desired bipartite target state, we construct an optimized local quantum channel that transforms the initial state into the target state with high fidelity. To achieve this goal, local quantum channels are parametrized on a complex Stiefel manifold and optimized using gradient-based methods. We demonstrate that this approach significantly enhances entanglement distillation for weakly entangled states via two complementary strategies: optimized local state transformation and probabilistic local transformation. These results establish our method as a powerful and versatile tool for a broad class of quantum information processing tasks.",
-      "source": "Physical Review A",
-      "category": "research",
-      "date": "2026-11-06",
-      "author": "Sasan Sarbishegi, Maryam Sadat Mirkamali",
-      "fetched_at": "2026-11-07T12:46:05+00:00",
-      "doi": "https://doi.org/10.1103/fbgm-33d1",
-      "open_access": true
     }
   ],
   "refresh": {
-    "sources_succeeded": 4,
+    "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 24
+    "new_items": 2
   }
 }
