@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-13T12:51:10+00:00",
+  "updated_at": "2026-12-14T07:35:10+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -183,6 +183,19 @@
       "author": "Baneen Abduljawad, Hikmat Adnan Banimuslem",
       "fetched_at": "2026-12-12T05:37:14+00:00",
       "doi": "https://doi.org/10.22075/ppam.2026.41075.1221",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.56053/11.1.97",
+      "title": "Structural properties of CdSe nanocrystals in CdSe/Se multilayer",
+      "url": "https://doi.org/10.56053/11.1.97",
+      "summary": "CdSe/Se multilayer thin films were prepared using sequential thermal evaporation technique by varying the thickness of selenium sublayers. Identifying the prominent peaks observed in the XRD spectra of the top layer CdSe which corresponds to the (100) plane with wurtzite structure, the average size of the crystallites was calculated for the CdSe nanocrystals. Experimentally measured band gaps are larger than bulk band gap of CdSe. This confirms the presence of spin-orbit splitting of energy levels. Size of the crystallites was then calculated with the theoretical prediction of the effective mass approximation model (i.e., Brus model). It resulted in that the diameters of crystallites were much smaller than the Bohr exciton diameter (11.2 nm) of CdSe. Thus, the structural and optical properties of CdSe/Se multilayer thin films reveal the effect of quantum confinement of CdSe crystallites in Se matrix for various sublayer thicknesses. Confinement effect is more pronounced while sublayer thickness of selenium increases.",
+      "source": "Experimental and Theoretical NANOTECHNOLOGY",
+      "category": "research",
+      "date": "2027-01-15",
+      "author": "L. Romero",
+      "fetched_at": "2026-12-14T07:34:43+00:00",
+      "doi": "https://doi.org/10.56053/11.1.97",
       "open_access": true
     },
     {
@@ -495,6 +508,32 @@
       "author": "S. Sundar, Vibin Abraham, Bo Peng, Ayush Asthana",
       "fetched_at": "2026-12-12T21:53:52+00:00",
       "doi": "https://doi.org/10.1039/d6dd00873a",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.1039/d6dd00258g",
+      "title": "Feynman–Kac-flow: inference steering of conditional flow matching to an energy-tilted posterior",
+      "url": "https://doi.org/10.1039/d6dd00258g",
+      "summary": "Conditional Flow Matching (CFM) represents a fast and high-quality approach to generative modelling, but methods for steering CFM during inference toward energy- or reward-tilted distributions remain underdeveloped. For diffusion models, Feynman-Kac (FK) steering provides a flexible particle-based framework for such inference-time control. In this work, we derive FK steering for CFM and show how stochastic inference can be incorporated while preserving the underlying probability path. We evaluate our approach on a set of synthetic tasks, including the generation of tilted distributions in a high-dimensional space, which is a particularly challenging case for steering approaches. We then apply Feynman-Kac steered CFM to the problem of generating transition states of chemical reactions consistent with the stereochemistry of the given reactant and product, leading to geometric constraints of the viable reaction pathways connecting reactants and products. We further apply FK to steer a pretrained model towards low forces on the semiempirical g-xTB potential energy surface. FK steering improves transition state generation from reactant and product SMILES alone without retraining while also highlighting ambiguity in assigning stereodescriptors to transition states. Code to reproduce this study is available open-source at https://github.com/heid-lab/fkflow.",
+      "source": "Digital Discovery",
+      "category": "research",
+      "date": "2027-01-01",
+      "author": "Konstantin Mark, Leonard Galustian, Maximilian P.-P. Kovar, Esther Heid",
+      "fetched_at": "2026-12-14T07:34:43+00:00",
+      "doi": "https://doi.org/10.1039/d6dd00258g",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.1039/d6dd00747c",
+      "title": "Quantum resource assay for the grid-based simulation of the photodynamics of pyrazine",
+      "url": "https://doi.org/10.1039/d6dd00747c",
+      "summary": "We develop an end-to-end quantum framework for simulating absorption spectra and vibronic dynamics of pyrazine, with explicit estimates of qubit and circuit-depth requirements for both low- and full dimensional models.",
+      "source": "Digital Discovery",
+      "category": "research",
+      "date": "2027-01-01",
+      "author": "Xiaoning Feng, Hans Hon Sang Chan, David P. Tew",
+      "fetched_at": "2026-12-14T07:34:43+00:00",
+      "doi": "https://doi.org/10.1039/d6dd00747c",
       "open_access": true
     },
     {
@@ -6006,50 +6045,11 @@
       "fetched_at": "2026-11-07T12:46:05+00:00",
       "doi": "https://doi.org/10.20935/acadquant8601",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/xrfl-drcm",
-      "title": "Conserved quantities enable the quantum Mpemba effect in weakly open systems",
-      "url": "https://doi.org/10.1103/xrfl-drcm",
-      "summary": "Observation of the quantum Mpemba effect has spurred much interest in its enabling conditions and its relation to the classical counterpart. Here, we consider weakly open many-body quantum systems initialized in different thermal states and examine when the initially farther state relaxes to the (non-equilibrium) steady state faster. We claim that the number of conserved quantities in the unitary part plays a crucial role: the Mpemba effect is possible only when the Hamiltonian commutes with other extensive operators or is integrable. The reason lies in the dynamical evolution happening in spaces of different dimensions. When energy is the only approximately conserved quantity, dissipation pushes the dynamics within a single-parameter manifold of different thermal states. In contrast, for Hamiltonians with several conserved quantities, the dynamics drift in the multi-dimensional space of generalized Gibbs ensembles, whose distance to the steady state is less trivial. We provide numerical results for large system sizes using tensor networks and free-fermion techniques, thereby supporting our claim.",
-      "source": "Physical Review Letters",
-      "category": "research",
-      "date": "2026-11-06",
-      "author": "Iris Ulčakar, Rustem Sharipov, Gianluca Lagnese, Zala Lenarčič",
-      "fetched_at": "2026-11-07T12:46:05+00:00",
-      "doi": "https://doi.org/10.1103/xrfl-drcm",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/2mtv-8hwm",
-      "title": "Interplay of orbital degeneracy and vacancies in stabilizing collinear magnetic order in Cr 1 + δ Te 2",
-      "url": "https://doi.org/10.1103/2mtv-8hwm",
-      "summary": "Cr$_{1+δ}$Te$_2$, a two-dimensional van der Waals ferromagnet, displays a contested magnetic structure, poised between collinear and non-collinear spin configurations. In this work, we investigate the magnetic structure of Cr$_{1.33}$Te$_2$ at the microscopic level by combining single-crystal neutron diffraction, X-ray absorption spectroscopy, and first-principles calculations. Neutron diffraction measurements reveal a distinct collinear spin alignment, whereas spectroscopic analyses reveal inherent structural vacancies at both Cr and Te sites. These vacancies lead to local symmetry breaking that elevates the orbital degeneracy of the Cr 3$d$ states, as demonstrated by our first-principles analysis. The resulting modification of magnetocrystalline anisotropy emerges as the key mechanism stabilising the collinear magnetic ground state over the non-collinear one in the presence of vacancies. Our findings uncover a vacancy-driven route to control spin anisotropy and magnetic ordering in layered ferromagnets, offering new insights into the design of tunable 2D magnetic materials.",
-      "source": "Physical review. B./Physical review. B",
-      "category": "research",
-      "date": "2026-11-06",
-      "author": "Prasanta Chowdhury, Jyotirmoy Sau, Sourav Chowdhury, Dr Matthias Gutmann et al.",
-      "fetched_at": "2026-11-07T12:46:05+00:00",
-      "doi": "https://doi.org/10.1103/2mtv-8hwm",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/f66n-c6sm",
-      "title": "Robust valley splitting against interface atomic disorder towards scalable silicon quantum computing: Computational design",
-      "url": "https://doi.org/10.1103/f66n-c6sm",
-      "summary": "Regardless of various material design strategies, experimentally achieving substantial and controllable valley splitting in Si/SiGe quantum wells remains a central challenge for ensuring high gate uniformity. This difficulty arises from unavoidable atomic-scale disorder at the interface, caused by alloy randomness, which suppresses valley splitting and, more critically, induces large variations. Here, we demonstrate that CMOS-compatible uniaxial strain can substantially enhance valley splitting, rendering it immune to interface disorder. Atomistic pseudopotential calculations show that uniaxial strain linearly restores the valley splitting suppressed by interfacial disorder, with a large enhancement rate, while keeping disorder-induced variations within a narrow distribution. We reveal that uniaxial strain introduces a new coupling channel between bulk valleys in adjacent Brillouin zones through a small momentum transfer, which markedly reduces the susceptibility of valley splitting to interfacial disorder. These findings establish a viable route to improve gate uniformity in silicon-based spin qubits, paving the way for scalable quantum processors.",
-      "source": "Physical review. B./Physical review. B",
-      "category": "research",
-      "date": "2026-11-06",
-      "author": "Yang Liu, Gang Wang, Shan Guan, Jun-Wei Luo et al.",
-      "fetched_at": "2026-11-07T12:46:05+00:00",
-      "doi": "https://doi.org/10.1103/f66n-c6sm",
-      "open_access": true
     }
   ],
   "refresh": {
     "sources_succeeded": 2,
     "sources_total": 4,
-    "new_items": 0
+    "new_items": 3
   }
 }
