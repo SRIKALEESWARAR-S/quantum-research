@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T05:47:26+00:00",
+  "updated_at": "2026-12-16T16:57:16+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -183,6 +183,19 @@
       "author": "Baneen Abduljawad, Hikmat Adnan Banimuslem",
       "fetched_at": "2026-12-12T05:37:14+00:00",
       "doi": "https://doi.org/10.22075/ppam.2026.41075.1221",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.37275/bsm.v11i1.1697",
+      "title": "Transcriptomic Network Pharmacology, DFT, and Blood-Brain Barrier Docking of Piper retrofractum Alkaloids Against Cholinergic, Amyloidogenic, and Ferroptosis Targets in Alzheimer's Disease",
+      "url": "https://doi.org/10.37275/bsm.v11i1.1697",
+      "summary": "Background: Alzheimer's disease (AD) involves cholinergic deficit (acetylcholinesterase [AChE], butyrylcholinesterase [BChE]), amyloid and tau pathology (beta-secretase 1 [BACE1], glycogen synthase kinase-3β [GSK-3β]), and iron-dependent ferroptosis (acyl-CoA synthetase long-chain family member 4 [ACSL4], glutathione peroxidase 4 [GPX4]). Objective: This study predicted the binding of 15 piperidine and alkamide alkaloids from Piper retrofractum to these six targets, with donepezil and galantamine as references. Methods: AD transcriptomes (GSE48350, GSE5281) were combined with a 35-target STRING v12.0 network and Enrichr enrichment. Blood-brain barrier (BBB) and central nervous system multiparameter optimization (CNS MPO) profiling, B3LYP/6-311++G(d,p) density functional theory (DFT), quantitative structure-activity relationship (QSAR) modeling, and docking of 17 ligands to six receptors followed. Results: The network was denser than random graphs (Z = 29.8, empirical P < 0.001), with IL1B (k = 29), IL6 (k = 28), and MAPT (k = 27) as hubs. KEGG Ferroptosis (odds ratio = 215.62) and Alzheimer disease pathways were enriched (both Padj = 1.38 × 10−15). Twelve alkaloids (80.0%) were predicted to be BBB-permeant (TPSA 29.1–77.5 Å2; CNS MPO up to 5.95). A three-descriptor QSAR model (EHOMO, dipole moment, XLogP3; R² = 0.863, Q²LOO = 0.767) accounted for most of the variance in mean predicted ΔGbind. Chabamide (−10.53 kcal/mol), dehydropipernonaline (−10.48; −11.4 at AChE to −9.8 at GPX4), and pipernonaline (−10.35) had more favorable mean predicted energies than donepezil (−9.05) and galantamine (−8.40). Donepezil remained the stronger predicted AChE binder. Conclusion: Several P. retrofractum alkaloids had favorable predicted binding to all six targets. These predictions requ",
+      "source": "Bioscientia Medicina Journal of Biomedicine and Translational Research",
+      "category": "research",
+      "date": "2027-01-30",
+      "author": "Inez Shafa Damhudi, Patricia Wulandari, Indri Yani Septiana",
+      "fetched_at": "2026-12-16T16:57:12+00:00",
+      "doi": "https://doi.org/10.37275/bsm.v11i1.1697",
       "open_access": true
     },
     {
@@ -5996,24 +6009,11 @@
       "fetched_at": "2026-11-10T14:40:16+00:00",
       "doi": "https://doi.org/10.1007/s40687-026-00663-6",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1038/s41377-026-02432-0",
-      "title": "Generation of spatiotemporal optical coil with controllable transverse intensity chirality",
-      "url": "https://doi.org/10.1038/s41377-026-02432-0",
-      "summary": "Chirality is a fundamental asymmetry in nature. In optics, control of chirality is evolving from spatial properties like polarization to the temporal chirality of local fields. Conventional approaches, however, encode chirality in abstract degrees of freedom such as phase or polarization, limiting direct and efficient coupling with matter on ultrafast timescales. We introduce and experimentally demonstrate a paradigm of intensity-driven optical chirality, where handedness is physically inscribed into the trajectory of spatiotemporal energy flow. Through the engineered non-collinear collision of Spatiotemporal Optical Vortices, the spatiotemporal optical coil is generated. The coil's chirality manifests as a physical torsion of its volumetric energy flow, a property distinct from chirality hidden in phase or polarization. By employing femtosecond tomography and phase-resolved reconstruction, we map the complete three-dimensional spatiotemporal intensity field, directly observing the evolution of singularity lines. This approach reveals programmable scaling relations between the coil's topology and interaction geometry, extending the concept of chirality to the energy-flow level. The introduced volumetric chiral density directly correlates with the optical forces and torques exerted on chiral particles, providing an intensity-manifested degree of freedom for topological photonics and enabling novel schemes for ultrafast chiral-selective excitation and high-dimensional information encoding.",
-      "source": "Light Science & Applications",
-      "category": "research",
-      "date": "2026-11-09",
-      "author": "Dana JiaShaner, Xingyuan Zhang, Huiming Wang, Zhirong Tao et al.",
-      "fetched_at": "2026-11-10T14:40:16+00:00",
-      "doi": "https://doi.org/10.1038/s41377-026-02432-0",
-      "open_access": true
     }
   ],
   "refresh": {
     "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 12
+    "new_items": 1
   }
 }
