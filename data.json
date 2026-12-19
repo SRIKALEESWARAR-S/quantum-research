@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T21:47:12+00:00",
+  "updated_at": "2026-12-19T04:42:42+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -639,6 +639,127 @@
       "fetched_at": "2026-11-20T23:52:26+00:00",
       "doi": "https://doi.org/10.26524/cm238",
       "open_access": true
+    },
+    {
+      "id": "https://beijing.qianlong.com/2026/1219/8765113.shtml",
+      "title": "首都优质教育资源向雄安新区辐射 ， 2027年京雄干部教师轮岗实训将升级",
+      "url": "https://beijing.qianlong.com/2026/1219/8765113.shtml",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "beijing.qianlong.com",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://kashmirreader.com/2026/12/19/can-ai-help-us-hear-the-rivers",
+      "title": "Can AI Help Us Hear The Rivers ?",
+      "url": "https://kashmirreader.com/2026/12/19/can-ai-help-us-hear-the-rivers/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "kashmirreader.com",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
+      "title": "La ola de ciberataques pilla al Gobierno con una Ley de Ciberseguridad que lleva dos años en un cajón y un expediente abierto por la Comisión Europea",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "elmundo.es",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://petronoticias.com.br/a-uniao-euroasiatica-aprova-um-novo-radiofarmaco-da-rosatom-capaz-de-combater-o-cancer-no-sistema-nervoso-e-hormonal",
+      "title": "A UNIÃO EUROASIÁTICA APROVA UM NOVO RADIOFÁRMACO DA ROSATOM CAPAZ DE COMBATER O CÂNCER NOS SISTEMAS NERVOSO E HORMONAL",
+      "url": "https://petronoticias.com.br/a-uniao-euroasiatica-aprova-um-novo-radiofarmaco-da-rosatom-capaz-de-combater-o-cancer-no-sistema-nervoso-e-hormonal/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "petronoticias.com.br",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://www.gala.de/stars/news/weihnachten--diese-geschenke-sind-ein-no-go-24740956.html",
+      "title": "Weihnachten : Diese Geschenke sind ein No - Go",
+      "url": "https://www.gala.de/stars/news/weihnachten--diese-geschenke-sind-ein-no-go-24740956.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "gala.de",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://wsvn.com/news/local/florida/noaa-proposes-higher-shark-limits",
+      "title": "Fishermen say sharks are stealing their catch . Is killing sharks the answer ? - WSVN 7News | Miami News , Weather , Sports",
+      "url": "https://wsvn.com/news/local/florida/noaa-proposes-higher-shark-limits/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "wsvn.com",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://elciudadanoweb.com/sumatoria-lanzo-obligacion-negociable-sostenible-de-hasta-1-000-millones-para-financiar-proyectos-de-impacto",
+      "title": "Sumatoria lanzó Obligación Negociable sostenible de hasta $1 . 000 millones para financiar proyectos de impacto",
+      "url": "https://elciudadanoweb.com/sumatoria-lanzo-obligacion-negociable-sostenible-de-hasta-1-000-millones-para-financiar-proyectos-de-impacto/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "elciudadanoweb.com",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://www.setn.com/news/1958196",
+      "title": "佛光大學國際化再傳捷報 ！ 攜手波茲南理工大學開啟學術合作新篇章 | 生活 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1958196",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "setn.com",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://finance.eastmoney.com/a/202612193959688262.html",
+      "title": "资本市场 数智建设 纵深推进 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612193959688262.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "finance.eastmoney.com",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://baijiahao.baidu.com/s?id=1884908564642752035",
+      "title": "无问芯穹发布 EvoInf 开源社区 以 Agent 驱动 国模×国擎×国芯 协同进化",
+      "url": "https://baijiahao.baidu.com/s?id=1884908564642752035",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "baijiahao.baidu.com",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
+    },
+    {
+      "id": "https://www.ettoday.net/news/20261219/3291387.htm",
+      "title": "今晨國際頭條 ／ 川普威脅從南韓撤軍 黃仁勳曾向拜登遊說中國政策",
+      "url": "https://www.ettoday.net/news/20261219/3291387.htm",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "ettoday.net",
+      "category": "news",
+      "date": "2026-12-19",
+      "author": "",
+      "fetched_at": "2026-12-19T04:42:16+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.29440v1",
@@ -5854,136 +5975,11 @@
       "fetched_at": "2026-11-13T19:27:30+00:00",
       "doi": "https://doi.org/10.1073/pnas.2613021123",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/9z1f-7lct",
-      "title": "Observation of an anomaly in the statistics of Kibble-Zurek defects",
-      "url": "https://doi.org/10.1103/9z1f-7lct",
-      "summary": "The Kibble-Zurek mechanism quantifies defect formation during adiabatic passage across a continuous phase transition, providing key insights into universality in quantum many-body systems. We explore counting statistics of defects in adiabatic passage experiments on long 1D Rydberg atom chains. The experiments reveal an anomaly in the defect number distribution at long ramp times, challenging the hypothesis of defect formation through independent domain mergers. Numerical simulations confirm the anomaly and suggest its link to non-critical coarsening dynamics, which we suppress in prepare-and-hold experiments. Our results highlight the ability of quantum simulators to uncover unexpected correlated quantum phenomena.",
-      "source": "Physical review. B./Physical review. B",
-      "category": "research",
-      "date": "2026-11-12",
-      "author": "J. Balewski, Alexey Khudorozhkov, Siva Darbha, Omar A. Ashour et al.",
-      "fetched_at": "2026-11-13T19:27:30+00:00",
-      "doi": "https://doi.org/10.1103/9z1f-7lct",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1038/s41567-026-03499-7",
-      "title": "Optimal learning of quantum channels in diamond distance",
-      "url": "https://doi.org/10.1038/s41567-026-03499-7",
-      "summary": "Abstract The evolution of quantum states can be described by quantum channels. The task of estimating an unknown quantum channel, known as process tomography, is a central problem in quantum information theory. A long-standing open question is how many uses of an unknown channel are required to learn it to a precision quantified by the standard metric for distinguishing quantum processes, known as the diamond distance. Here we address this by establishing the query complexity of channel tomography with optimal dependence on the dimensions of the input and output spaces and the channel’s Kraus rank at any fixed constant accuracy in diamond distance. We design an algorithm that establishes an upper bound and prove a matching lower bound for learning a channel to the given accuracy. Our algorithm follows the strategy of performing optimal tomography on the Choi-state representation of the process, and we show that channel tomography can be reduced to the well-studied problem of pure-state tomography. As channels subsume states, unitaries and measurements as special cases, our protocol provides a unified framework for tomography of these tasks.",
-      "source": "Nature Physics",
-      "category": "research",
-      "date": "2026-11-12",
-      "author": "Antonio Anna Mele, Lennart Bittel",
-      "fetched_at": "2026-11-13T19:27:30+00:00",
-      "doi": "https://doi.org/10.1038/s41567-026-03499-7",
-      "open_access": true
-    },
-    {
-      "id": "http://news.fjsen.com/2026-11/11/content_32281582.htm",
-      "title": "实施更加公平普惠 、 精准有力的社会政策 国家发展改革委新闻发布会聚焦保障和改善民生 - 即时新闻",
-      "url": "http://news.fjsen.com/2026-11/11/content_32281582.htm",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "news.fjsen.com",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
-    },
-    {
-      "id": "http://vov.vn/chinh-tri/thu-tuong-le-minh-hung-du-le-ky-niem-70-nam-thanh-lap-dai-hoc-kinh-te-quoc-dan-post1349135.vov",
-      "title": "Thủ tướng Lê Minh Hưng dự lễ kỷ niệm 70 năm thành lập Đại học Kinh tế Quốc dân",
-      "url": "http://vov.vn/chinh-tri/thu-tuong-le-minh-hung-du-le-ky-niem-70-nam-thanh-lap-dai-hoc-kinh-te-quoc-dan-post1349135.vov",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "vov.vn",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
-    },
-    {
-      "id": "https://asianews.network/sense-of-moral-betrayal-high-profile-charity-scandal-threatens-donor-trust-in-thailand",
-      "title": "Sense of moral betrayal : High - profile charity scandal threatens donor trust in Thailand – Asia News Network",
-      "url": "https://asianews.network/sense-of-moral-betrayal-high-profile-charity-scandal-threatens-donor-trust-in-thailand/",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "asianews.network",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
-    },
-    {
-      "id": "http://www.baotounews.com.cn/445807/445799/2026/11/45541975.html",
-      "title": "弘扬 三个精神 礼赞最美劳动者 | 屈美香 ： 每一个孩子都值得被用心浇灌",
-      "url": "http://www.baotounews.com.cn/445807/445799/2026/11/45541975.html",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "baotounews.com.cn",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
-    },
-    {
-      "id": "https://asianews.network/nvidias-ceo-probe-and-singapore-ties-will-future-chip-orders-suffer",
-      "title": "Nvidia CEO probe and Singapore ties : Will future chip orders suffer ? – Asia News Network",
-      "url": "https://asianews.network/nvidias-ceo-probe-and-singapore-ties-will-future-chip-orders-suffer/",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "asianews.network",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
-    },
-    {
-      "id": "https://thethaovanhoa.vn/kien-tao-he-sinh-thai-giao-duc-nghe-thuat-viet-nam-trong-ky-nguyen-so-ky-1-chuyen-tu-tu-duy-mon-hoc-sang-he-sinh-thai-20261111054444069.htm",
-      "title": "Kiến tạo hệ sinh thái giáo dục nghệ thuật Việt Nam trong kỷ nguyên số ( kỳ 1 ): Chuyển từ tư duy môn học sang hệ sinh thái",
-      "url": "https://thethaovanhoa.vn/kien-tao-he-sinh-thai-giao-duc-nghe-thuat-viet-nam-trong-ky-nguyen-so-ky-1-chuyen-tu-tu-duy-mon-hoc-sang-he-sinh-thai-20261111054444069.htm",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "thethaovanhoa.vn",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
-    },
-    {
-      "id": "http://news.fjsen.com/2026-11/11/content_32281567.htm",
-      "title": "第九届进博会丨开放共赢创未来 第九届中国国际进口博览会观察 - 即时新闻",
-      "url": "http://news.fjsen.com/2026-11/11/content_32281567.htm",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "news.fjsen.com",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
-    },
-    {
-      "id": "https://tech.gmw.cn/2026-11/11/content_39095791.htm",
-      "title": "中国 两次发射 方案亮相 全球载人登月进入多路线并行时代 _ 光明网",
-      "url": "https://tech.gmw.cn/2026-11/11/content_39095791.htm",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "tech.gmw.cn",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
-    },
-    {
-      "id": "http://www.newstomato.com/ReadNews.aspx?no=1319925",
-      "title": "( 기고 ) 태양광 인버터 국산화 , 이제는 선언을 넘어 제도로 완성해야 한다",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1319925",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "newstomato.com",
-      "category": "news",
-      "date": "2026-11-11",
-      "author": "",
-      "fetched_at": "2026-11-11T05:40:09+00:00"
     }
   ],
   "refresh": {
     "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 0
+    "new_items": 11
   }
 }
