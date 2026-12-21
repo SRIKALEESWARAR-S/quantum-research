@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T04:56:56+00:00",
+  "updated_at": "2026-12-21T14:45:22+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -183,6 +183,19 @@
       "author": "Baneen Abduljawad, Hikmat Adnan Banimuslem",
       "fetched_at": "2026-12-12T05:37:14+00:00",
       "doi": "https://doi.org/10.22075/ppam.2026.41075.1221",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.11591/csit.v8i1.p120-133",
+      "title": "Wireless sensor networks and internet of things for crop monitoring in precision agriculture: from bibliometric analysis to a short survey",
+      "url": "https://doi.org/10.11591/csit.v8i1.p120-133",
+      "summary": "This study combined bibliometric analysis with a targeted thematic survey of wireless sensor networks (WSNs) and internet of things (IoT) technologies for crop monitoring in precision agriculture. A corpus of 542 Scopus records published during 2015–2024 was analyzed alongside 49 sources selected for technical synthesis. Publication output increased from six records in 2015 to 212 in 2024; 61.8% of the corpus appeared in 2023–2024. Source-title harmonization and Scopus author identifiers supported productivity counts. Analysis of 495 records with author keywords showed an increase in machine-learning terminology from 8.3% in 2015–2019 to 19.6% in 2023–2024. The survey covered agricultural practices, network architectures and energy solutions, intelligent processing, and data platforms. Individual studies reported disease-classification accuracies above 99%, but heterogeneous datasets, hardware, and evaluation conditions prevented direct performance ranking. Interoperability, energy autonomy, data quality, infrastructure costs, and farmer interaction remained deployment concerns. The combined analysis identified priorities for independent field validation, comparable hardware benchmarks, interoperable data exchange, and usable decision support. Single-database coverage and metadata-assisted thematic selection limited the scope of the conclusions.",
+      "source": "Computer Science and Information Technologies",
+      "category": "research",
+      "date": "2027-03-01",
+      "author": "Koliko Delamou, Arnaud Ahouandjinou, Manhougbé Probus A. F. Kiki, Adoté François-Xavier Ametepe",
+      "fetched_at": "2026-12-21T14:45:19+00:00",
+      "doi": "https://doi.org/10.11591/csit.v8i1.p120-133",
       "open_access": true
     },
     {
@@ -1167,6 +1180,150 @@
       "date": "2026-12-18",
       "author": "Aviv Glezer Moshe, Guido Menichetti, Marco Riccardi, Giuseppe Colletta et al.",
       "fetched_at": "2026-12-21T04:56:56+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31354v1",
+      "title": "Bypassing slow metastable relaxation by shaping quantum fluctuations",
+      "url": "https://arxiv.org/abs/2612.31354v1",
+      "summary": "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation. We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without changing the switching rates. In the unbalanced open Dicke model, the basins of competing phases alternate in the two-dimensional unstable plane of the fully inverted configuration. This geometry makes phase selection sensitive to the shape of the fluctuations without shifting the mean initial configuration. At a tuned counter-rotating coupling, the inverted preparation relaxes on the fast time scale, whereas the initially closer atomic ground-state preparation remains limited by slow switching, realizing a strong Mpemba effect. Squeezing the initial cavity vacuum also eliminates slow relaxation at fixed system parameters. Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial photon number required for a small correction of the slow-mode amplitude scales quadratically with the correction for quantum states but linearly for classical states.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Kilian Seibold, Sayak Ray",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31349v1",
+      "title": "An exponential gap in fixed-block estimates of quantum capacity",
+      "url": "https://arxiv.org/abs/2612.31349v1",
+      "summary": "The quantum capacity of a noisy channel is the largest rate at which it can reliably transmit quantum states. Computing this rate generally requires optimizing the coherent information over blocks of channel uses. In some families no fixed block length suffices even to detect positive capacity. Here we show that a single use can locate the transmission threshold exactly while giving an exponentially poor estimate of the rate. We consider a qubit erasure channel in which a partial measurement leaks information to the environment whenever the qubit survives. As the erasure probability approaches one half from below, the capacity vanishes quadratically in the distance to threshold. At every fixed block length the maximum coherent information per use stays positive but vanishes exponentially in the inverse distance. For one member of this family, even the optimal two-use input gives less than $10^{-14}$ of capacity. A mixture of the vacuum and a single excitation spread over 1,805 sites gives more than 85 per cent. Removing coherence between the sites preserves all one-site states but makes the coherent information negative.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Yuyao Jian",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31347v1",
+      "title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",
+      "url": "https://arxiv.org/abs/2612.31347v1",
+      "summary": "Background ionizing radiation is a concern for solid state quantum computing technology due to observations of errors correlated over many superconducting qubits fabricated on the same substrate. The effect of ionizing radiation has not been studied for spin qubits based on semiconductor quantum dots. We perform experiments that show a systematic shift of the loading voltages of a pair of Si/SiGe quantum dot charge sensors when exposed to a source of gamma radiation approximately 1000 times higher than background. The shift is interpreted as originating from the filling of traps near the sensors as bursts of carriers are generated by Compton scattering of gamma rays. Many discrete jumps occur during the shifts, and we find that these jumps are highly correlated between the two sensors, which are separated by 420 nm. After shifting saturates on a timescale of 10 hours, these jumps largely cease. We develop a numerical approach that combines Monte Carlo simulations for charge transport (Geant4/G4CMP) with an electrostatic model of the distribution of correlated jump amplitudes. Our results indicate that the traps inducing the jumps are likely several microns away from the sensors and that multiple traps are filled for each jump. This work lays the groundwork for future research aimed at understanding charge-induced radiation effects in spin qubits.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "J. J. Lou, R. M. Oszwaldowski, A. R. Mills, E. Acuna et al.",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31343v1",
+      "title": "Flexible quantum error correction in silicon",
+      "url": "https://arxiv.org/abs/2612.31343v1",
+      "summary": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile. Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with multi-qubit measurements that leave the encoded information intact. This requires both many qubits and the ability to realize the specific interactions each code demands. Cryogenically controlled silicon spin qubits can be manufactured and integrated at scale, but their dense wiring requirements steer system designs toward quasi-one-dimensional arrays, raising concerns about whether the requisite interactions are achievable. Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor whose native swap operation dynamically reconfigures connectivity. We additionally show that leakage can be effectively mitigated and, once detected, converted into more easily corrected erasure errors. We use repetition codes to suppress logical errors to fewer than one per million rounds of syndrome extraction, consistent with an error model parameterized with local characterization data. Finally, complementary stability experiments reveal rare, spatially localized but time-correlated errors that the model does not capture. These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward understanding their system-level performance.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "IBM Silicon Spin Qubit Team, Michael Abraham, Edwin Acuna, Moonmoon Akmal et al.",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31332v1",
+      "title": "Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures",
+      "url": "https://arxiv.org/abs/2612.31332v1",
+      "summary": "hBN is a promising surface for hosting single emitters, particularly for quantum sensing applications. Here, we show that it is possible to isolate single graphene quantum dots, quantum emitters with high fluorescence quantum yield and dipole moment, at the surface of hexagonal Boron Nitride. Their optical properties are investigated both at room and cryogenic temperatures. Linewidths close to the resolution of our setup (hundreds of $μ$eV) are reported. A statistical study of hundreds of individual objects shows that the local environment of graphene quantum dots on the surface of hBN is highly diverse and that this diversity evolves with temperature. Finally, the observation of a modification in the vibronic coupling of graphene quantum dots at specific surface sites paves the way to engineering their optical properties by controlling hBN defects.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Suman Sarkar, Hugo Levy-Falk, Océane Capelle, Daniel Medina-Lopez et al.",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31330v1",
+      "title": "Computational complexity of sample-based quantum diagonalization",
+      "url": "https://arxiv.org/abs/2612.31330v1",
+      "summary": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer. One such algorithm, sample-based Krylov quantum diagonalization (SKQD), admits a convergence guarantee under conditions similar to those for quantum phase estimation, with the additional requirement that the ground state be approximately sparse in a known product basis. This sparsity condition raises the question of whether such methods can outperform classical algorithms for approximating ground states. Here we construct a family of local Hamiltonians for which estimating the ground-state energy to a specified inverse-polynomial accuracy is at least as hard as integer factoring, and show that SKQD achieves that accuracy in polynomial time. More generally, we show that finding a polynomially sized set of configurations on which classical diagonalization certifies low energy is solvable by SKQD and complete for $\\mathsf{FNP} \\cap \\mathsf{FBQP}$, the class of search problems solvable on a quantum computer and verifiable on a classical one. Thus SKQD achieves the full computational power of sample-based methods and can realize any instance of classically verifiable quantum advantage. These hard instances illustrate problem features that can lead to SKQD outperforming classical solvers. We characterize corresponding parameter regimes in which our improved convergence bounds guarantee inverse-polynomial accuracy for SKQD but only constant accuracy for a classical analogue of SKQD, the truncated power method.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Joel Rajakumar, Su-un Lee, Riccardo Molteni, Leo Zhou et al.",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31320v1",
+      "title": "Two Resource Thresholds for Entanglement in Collective Atomic Dark States",
+      "url": "https://arxiv.org/abs/2612.31320v1",
+      "summary": "We study entanglement generated by monitoring collective emission from $N$ two-level atoms, of which $m$ are individually addressable. The entanglement of formation between the addressed and remaining atoms vanishes uniformly over the allowed dark subspace when $m=o(\\sqrt{N})$. For $m/\\sqrt{N}\\to c\\in(0,2]$, a half-excited Dicke input attains the supremum over that subspace, given asymptotically by the entropy of a Poisson law of mean $c^2/4$. With the remaining atoms initially in their ground state, transverse quantum Fisher information characterizes when ideal no-click filtering yields vanishing entanglement. Sublinear input depth gives vanishing entanglement, while a linear-depth Dicke cluster yields finite entanglement with nonzero probability. A fidelity witness certifies entanglement with imperfect photon detection.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Yuyao Jian",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31319v1",
+      "title": "Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States",
+      "url": "https://arxiv.org/abs/2612.31319v1",
+      "summary": "This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cramér--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the quantum metric while its imaginary part is related to the Berry curvature. These ideas are illustrated by a spin-\\(\\tfrac12\\) particle in a magnetic field. Finally, we discuss the relation between the quantum geometric tensor, the Fubini--Study metric, and Kähler geometry. Our aim is to provide a self-contained account that connects the mathematical structures of quantum information geometry with their physical meaning in measurement and state distinguishability.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "V. Lenzotti, R. Fioresi",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31282v1",
+      "title": "Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices",
+      "url": "https://arxiv.org/abs/2612.31282v1",
+      "summary": "As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconducting materials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si) substrates have gained significant traction due to the relatively high superconducting transition temperature of Nb and the vast knowledge of Si processing that can be leveraged from the microelectronics industry. However, the Nb/Si buried interfaces are susceptible to interdiffusion, leading to the formation of niobium silicides whose impact on superconducting quantum device performance remains underexplored. Here, we utilize multimodal materials characterization to investigate the evolution of the Nb/Si interface under controlled thermal treatments. Most prominently, scanning transmission electron microscopy and X-ray diffraction reveal a bilayer silicide region that thickens with annealing and ultimately develops NbSi2 crystallites. Despite these substantial interfacial transformations, coplanar waveguide resonators exhibit negligible changes in power-independent microwave loss and only modest increases in two-level system loss at the most extreme annealing conditions. Overall, these results demonstrate that interfacial silicide formation does not constitute a dominant source of microwave loss in Nb superconducting devices, thus informing the development of fabrication strategies that incorporate elevated-temperature processing without compromising quantum coherence.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Dominic P. Goronzy, Mitchell J. Walker, Peter G. Lim, André Vallières et al.",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31274v1",
+      "title": "Primitive Gates for $Σ(36\\times 3)$ on a Heterogeneous Qudit Architecture",
+      "url": "https://arxiv.org/abs/2612.31274v1",
+      "summary": "We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $Σ(36\\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). As native gates we take SNAP and displacement gates on each bosonic mode and, as the entangling gate, a joint SNAP gate on two modes. The multiplication gate needs this gate on two $d=27$ modes, which has not been demonstrated. We compile every piece into layers of these gates, with fidelities evaluated on 120 Fock levels. One Trotter step of a single plaquette then requires 2437 layers when the total infidelity of the compiled pieces is at most $10^{-3}$. These numbers set targets for hardware. With the fastest measured SNAP gates one Trotter step takes milliseconds, and a total error of 1\\% per step requires a hardware error per layer of about $4\\times10^{-6}$. For photon loss alone in the register that is acted on, this means a cavity lifetime of about 5~s at a layer time of $1.55~μ$s, which assumes a simulated fast SNAP gate, and about 20~s if the idle registers lose photons at the same rate.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Denis Bitnaya, Henry Lamm, Edison M. Murairi",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31234v1",
+      "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
+      "url": "https://arxiv.org/abs/2612.31234v1",
+      "summary": "We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $β=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\\in\\{-1,+1\\}$. (ii) Completeness holds even on regular graphs of fixed degree with $J_e=-1$ on every edge and influence of magnitude at least $0.98$. (iii) On cubic graphs with $J_e=-1$, we establish a computational phase transition that coincides with the Gibbs uniqueness transition on the infinite cubic tree. For $β\\leβ_c=\\frac{1}{2}\\log 3$, a deterministic polynomial-time algorithm determines the sign of a single influence for every fixed promise gap. For each $β>β_c$, the problem is Promise-PostBPP-complete for some fixed gap under randomized reductions. Our reduction encodes postselection on a possibly exponentially rare event in an unconditional two-spin correlation. In (ii), one Gibbs sample suffices even with total variation error $0.1$. Efficient classical sampling would thus imply $\\mathsf{PostBPP}=\\mathsf{BPP}$, and efficient quantum sampling would imply $\\mathsf{PostBPP}\\subseteq\\mathsf{BQP}$.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Ryu Hayakawa",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31227v1",
+      "title": "Virtually transparent: a quantum computing framework for tunnelling of the third kind",
+      "url": "https://arxiv.org/abs/2612.31227v1",
+      "summary": "Tunnelling of the third kind, that is barrier penetration by conversion to a virtual freely-propagating species, is a relativistic field-theoretic effect with no equivalent in single-particle quantum mechanics. We present a quantum-computing framework for simulating this phenomenon non-perturbatively for a scalar Yukawa theory, which we implement using tensor-networks. As it is a process that is controlled by one interaction vertex on each side of the wall, it suggests a new kind of factorised Padé approximant, with one factor per side. The measured non-perturbative transmission is captured by this factorised Pade approximant with striking accuracy. As it is a higher-order effect, it establishes the possibility of precision physics on such platforms.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-18",
+      "author": "Steven Abel, Michael Spannowsky, Simon Williams",
+      "fetched_at": "2026-12-21T14:45:22+00:00",
       "note": "Preprint; not necessarily peer reviewed."
     },
     {
@@ -5794,171 +5951,11 @@
       "fetched_at": "2026-11-14T13:18:13+00:00",
       "doi": "https://doi.org/10.1140/epjqt/s40507-026-00594-9",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1103/zbxp-fp54",
-      "title": "One-sided witnesses for the quantumness of gravitational dynamics",
-      "url": "https://doi.org/10.1103/zbxp-fp54",
-      "summary": "Quantum information concepts and quantum technologies have opened the prospect of probing the quantum nature of gravity in table-top experiments. Most proposals rely on detecting gravitationally mediated entanglement, which requires measurements on both interacting systems. Here we propose an alternative test based on witnessing quantum memory effects in the dynamics of a single system. We show how the quantum memory concept allows the non-classicality of the interaction between two systems to be certified through local measurements on only one of them. We then develop a novel quantum memory witness, making the approach applicable to gravitationally coupled harmonic oscillators. This witness requires no assumptions about the dynamics, such as Gaussianity. Our results show that the quantumness of gravitational dynamics can be certified with access to only one subsystem, opening the door to asymmetric implementations that can offer conceptual and experimental advantages to probing the quantum nature of the gravitational interaction.",
-      "source": "Physical Review Research",
-      "category": "research",
-      "date": "2026-11-13",
-      "author": "Konstantin Beyer, M. S. Kim, Igor Pikovski",
-      "fetched_at": "2026-11-14T13:18:13+00:00",
-      "doi": "https://doi.org/10.1103/zbxp-fp54",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1142/s0219887827500332",
-      "title": "Loop Quantum Gravity Black Holes Surrounded by Quintessence",
-      "url": "https://doi.org/10.1142/s0219887827500332",
-      "summary": "Quantum gravity corrections act on the near-horizon geometry of a black hole (BH), while dark energy acts on its asymptotic region, and how the two imprints combine is still poorly understood. We study a static, spherically symmetric BH of Loop Quantum Gravity (LQG) surrounded by a quintessence field. The metric function carries the LQG parameters [Formula: see text] and the quintessence parameters [Formula: see text], and for suitable values it has three horizons, a structure found neither in pure LQG BHs nor in classical quintessence BHs. We analyze null and timelike geodesics, photon spheres and the shadow seen by a static observer placed between the event and the cosmological horizons. Sixth-order WKB quasinormal modes (QNMs) of scalar and electromagnetic fields confirm stability over the ranges examined. The quantum term behaves as a short-range repulsive correction: it shrinks the photon sphere and the shadow, raises the QNM oscillation frequency and lowers the light deflection. Quintessence works the other way on the photon sphere, the ringing frequency and the bending. With the Gauss-Bonnet method we obtain a weak deflection angle valid for [Formula: see text], which we check against direct numerical integration, and in which quintessence dominates at large impact parameters and the LQG terms at small ones.",
-      "source": "International Journal of Geometric Methods in Modern Physics",
-      "category": "research",
-      "date": "2026-11-13",
-      "author": "Ahmad Al‐Badawi, Faizuddin Ahmed, İzzet Sakallı",
-      "fetched_at": "2026-11-14T13:18:13+00:00",
-      "doi": "https://doi.org/10.1142/s0219887827500332",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1177/15578666261499737",
-      "title": "A Synthetic Benchmark for Topology-Aware Modeling of Multispecific Antibody Function",
-      "url": "https://doi.org/10.1177/15578666261499737",
-      "summary": "Multispecific antibodies (msAbs) offer transformative therapeutic potential by engaging multiple epitopes simultaneously, yet their efficacy is an emergent property governed by complex molecular architectures. Rational design is often bottlenecked by the inability to predict how subtle changes in domain topology influence functional outcomes, a challenge exacerbated by the scarcity of comprehensive experimental data. Here, we introduce Synapse, a biologically inspired synthetic benchmark for topology-aware modeling of msAbs. First, we present a generative method that combines nonlinear per-domain sequence-to-score landscapes with connectivity-dependent synthetic readouts. Second, we propose a graph neural network architecture that explicitly encodes these topological constraints, distinguishing between format configurations that appear identical to the evaluated connectivity-agnostic multilayer perceptron. We demonstrate that this model learns topology-dependent structure-function relationships on synthetic landscapes and evaluate a transfer learning workflow as infrastructure for adaptation to biological datasets. We showcase our framework with a trispecific T cell engager-inspired synthetic topology-dependent optimization task and a constrained ranking of common light chain candidates against a composite objective. This work provides a controlled benchmarking environment for developing and evaluating topology-aware computational tools for msAb modeling. All experiments use synthetic data; no biological validation is performed.",
-      "source": "Journal of Computational Biology",
-      "category": "research",
-      "date": "2026-11-13",
-      "author": "Joshua Southern, Changpeng Lu, Santrupti Nerli, Samuel Stanton et al.",
-      "fetched_at": "2026-11-14T13:18:13+00:00",
-      "doi": "https://doi.org/10.1177/15578666261499737",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1038/s41535-026-00952-x",
-      "title": "Electron-phonon coupling and electronic transport at the moiré scale in twisted bilayer graphene",
-      "url": "https://doi.org/10.1038/s41535-026-00952-x",
-      "summary": "Abstract First-principles calculations can accurately describe electron-phonon (e-ph) interactions and electronic transport in a wide range of materials, but are currently limited to unit cells with up to ~100 atoms due to computational cost. Here, we develop an atomistic electronic potential with Holstein- and Peierls-like terms for modeling e-ph interactions and phonon-limited electronic transport that enables the study of moiré systems with thousands of atoms per unit cell. This method can accurately reproduce first-principles e-ph coupling and resistivity in graphene and large-angle twisted bilayer graphene (TBG). Using this approach, we study TBG over a range of twist angles down to 1.6 ∘ (5044-atom unit cell), and report the evolution of e-ph interactions and phonon-limited resistivity with twist angle. The predicted resistivity increases by two orders of magnitude between 13.2 ∘ and 1.6 ∘ , driven by the progressive reduction of the electronic energy scale. Our calculations can predict key experimental trends in 2.0 ∘ and 1.6 ∘ TBG, including the resistivity and its dependence on temperature and band filling. Our work establishes a scalable approach for quantitative studies of e-ph interactions and transport in moiré materials and other systems with previously inaccessible length scales.",
-      "source": "npj Quantum Materials",
-      "category": "research",
-      "date": "2026-11-13",
-      "author": "David Abramovitch, Marco Bernardi",
-      "fetched_at": "2026-11-14T13:18:13+00:00",
-      "doi": "https://doi.org/10.1038/s41535-026-00952-x",
-      "open_access": true
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18552v1",
-      "title": "Real-time simulation of scattering in $φ^4$ theory: localized excitation, scalable wave packet preparation, and peak-generating artifacts",
-      "url": "https://arxiv.org/abs/2611.18552v1",
-      "summary": "Probing real-time dynamics is essential for understanding non-perturbative scattering and interactions in quantum field theory. A common challenge in real-time simulation is preparing accurate asymptotic incoming states. Through efficiently solvable eigenvalue problems, we jointly optimize a superposition of single particle momentum eigenstates and a single site interpolating operator to maximize preparation fidelity from the interacting vacuum. This leads to a localized excitation in the interacting theory analogous to a position eigenstate. Weighted sums of the resulting interpolating operator over lattice sites prepare wave packets of arbitrary spatial extent. To ensure that this construction produces the correct continuum limit, relative phases among single particle momentum eigenstates in this superposition are calibrated using a relation derived from Lorentz symmetry. Analyzing single particle wave packet propagation through the position space profile reveals oscillatory Airy distortions, which originate from interference between saddle point contributions at different momenta that share the same lattice group velocity. These oscillations systematically weaken when approaching the continuum limit, and reliable regimes are identified as a function of simulation time and wave packet momentum profile. Two-particle scattering simulations in interacting scalar field theory are also implemented, revealing artificial inelasticity arising from coarse local field digitization or deviation from the Nyquist-Shannon sampling point. With these artifacts under control, present simulations provide emerging evidence for physical inelastic processes in $φ^4$ theory. The constructions introduced in this work may provide new understanding of state preparation for the quantum simulat",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "Boyu Gao, Natalie Klco",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18521v1",
-      "title": "Fibonacci Non-Abelian Quantum Hall States with Pair Structure - a classification of chiral 2-cluster many-body wave-functions",
-      "url": "https://arxiv.org/abs/2611.18521v1",
-      "summary": "Fibonacci anyons support universal topological quantum computation. They have been proposed to emerge in fractional quantum Hall (FQH) systems, such as the filling-fraction $ν=\\tfrac{2}{3}$ state described by an effective $SU(3)_2$ Chern-Simons theory, and the $ν=\\tfrac{2}{5}$ state with a $3$-cluster structure (an $n$-cluster structure means that $n$-electron bound states form a Laughlin-type wave function of the form $(z^{(n)}_i-z^{(n)}_j)^m$). In this work, we systematically classify FQH wave functions $P(z_1,\\ldots,z_N)$ in the $N\\rightarrow\\infty$ limit, through a generalized pattern of zeros (gPOZ) approach, where the wave function is determined by the leading order of zero along with the accompanying leading polynomial that develops as successive number of $z_i$'s are brought together. Within this approach, we obtain a $(ν,h,c)$-classification of wave functions with a $2$-cluster (pair) structure. Among these wave functions, those with $(h,c) = (\\tfrac12,\\tfrac12)$, $(\\tfrac32,\\tfrac{7}{10})$, $(3,\\tfrac45)$ correspond to gapped FQH states with filling fraction $ν$ and edge-state chiral central charge $c+1$, while others with $c<0$ may be gapless. We find that even a $2$-cluster structure can give rise to Fibonacci statistics, for $(ν,h,c) = (\\tfrac14,\\tfrac32,\\tfrac{7}{10})$, corresponding to the $(5,4)$ minimal model, and for $(ν,h,c) = (\\tfrac17,3,\\tfrac45)$, corresponding to the $(6,5)$ minimal model. We further construct an ideal $4$-body Hamiltonian whose ground state is the $(\\tfrac14,\\tfrac32,\\tfrac{7}{10})$ state.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "Abigail Timmel, Xiao-Gang Wen",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18510v1",
-      "title": "Complex fluid flow dynamics by bright scattershot boson sampling",
-      "url": "https://arxiv.org/abs/2611.18510v1",
-      "summary": "Boson sampling machines have become a fruitful tool for establishing new concepts, which connect fundamental physics with computer science applications. Here, we exploit the intrinsically high-dimensional correlations generated by the measurement outcomes of a multiphoton boson sampling machine and demonstrate how a reconfigurable architecture can be programmed to autonomously model the time evolution of nonlinear dynamical systems that describe complex fluid flows. By extending on the original scattershot boson sampling (SBS) scheme to include higher photon number components -- a scheme which we label bright scattershot boson sampling (BSBS) --- this scheme overcomes scaling issues inherent to SBS-based schemes by utilizing all randomly generated input photon number distributions. We illustrate the capability of this scheme for two complex fluid-flow models: an eight-dimensional Lorenz-type model of two-dimensional thermally driven convection and a 16-dimensional model of global atmospheric circulation. Using a digital twin of the BSBS architecture based on multiphoton statistics, we show that the photonic approach accurately reproduces the temporal dynamics of both systems while being resilient to photon losses of up to 50 per cent. We also verified that the BSBS case outperforms a comparable run with coherent light. Moreover, its prediction horizon exceeds that of a classical reservoir-computing model with the same query complexity. These results highlight the potential of near-term photonic quantum computing for addressing relevant real-world tasks on noisy intermediate-scale devices.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "Robert Schade, Shailendra K. Rathor, Tim J. Bartley, Benjamin Brecht et al.",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18504v1",
-      "title": "Agentic AI for Discovering Fault-Tolerant Quantum Circuits",
-      "url": "https://arxiv.org/abs/2611.18504v1",
-      "summary": "Scaling quantum computing toward practical quantum advantage is currently limited by the efficiency of circuits that operate on information encoded by quantum error-correcting codes. The full stack of quantum computing encompasses several tasks: preparation of logical code states, implementation of logical gates, logical routines on encoded qubits, etc. Yet, these circuits are largely designed by hand for individual cases, with some recent works incorporating machine learning for certain aspects. We formulate this problem as agentic evolutionary program synthesis, wherein a large language model, leveraging its pretraining knowledge and tool-use proficiency, and guided by a circuit verifier, evolves a program that defines a Clifford circuit for a wide range of curated tasks such as logical state preparation, logical gate design, and logical routines such as code-switching, code growth, etc. Our approach consistently finds fault-tolerant circuits for all of these tasks, each verified by an exhaustive check over faults.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "Aritra Lahiri, Florian Marquardt",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18503v1",
-      "title": "Solution of the Qubit Marginal Problem from Fermionic Representability",
-      "url": "https://arxiv.org/abs/2611.18503v1",
-      "summary": "Whether local reduced states are compatible with a global quantum state---the quantum marginal problem---is central to quantum information and simulation. Here we present a solution to the ensemble marginal problem for qubits based on the representability theory of fermions. Encoding each qubit as one fermion in two orbitals, we prove that the representable qubit marginals form an exposed face of the set of $N$-representable fermionic reduced density matrices, selected by the vanishing of every site-occupation variance. Complete hierarchies of fermionic representability conditions therefore transfer exactly to qubits. Applications to frustrated Heisenberg and transverse-field Ising rings show that the $(2,3)$-positivity conditions are exact at the Majumdar--Ghosh point and accurate to about 0.5% at criticality. Because the conditions hold for any quantum state, they also provide a framework for mitigating measurement errors on qubit-based quantum devices.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "David A. Mazziotti",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18489v1",
-      "title": "Dissipation as a Resource for Entanglement via High-Spin Mediator Purification",
-      "url": "https://arxiv.org/abs/2611.18489v1",
-      "summary": "We study entanglement generation between two spin qubits mediated by a single, thermally mixed, high-spin ($S=5/2$) magnetic impurity, using the Lindblad master equation to compare coherent and dissipative control of the mediator. We show that no coherent drive, however strong or resonant, can purify the mediator beyond its thermal value --- a direct consequence of unitary evolution exactly preserving state purity --- while a dissipative channel purifies it up to the limit set by the optical pumping cycle itself, $\\mathrm{Tr}[ρ_M^2]\\approx0.8$. Modeling this channel with rates fixed by the measured optical pumping of a single Mn spin, we find that the entanglement it enables is not monotonic in the pump strength: it peaks at a finite rate and then decreases, since the same channel leaks decoherence to the qubits through the coupling that mediates their entanglement. At the experimental pumping rate, a single $80$ns pulse purifies the mediator, the resulting polarization persists for a timescale three orders of magnitude longer than the entangling dynamics, and the first-recurrence negativity rises from $0.18$ to $0.64$ at $12$K, remaining above $0.6$ up to $30$K. These results establish dissipation, not as noise to be suppressed, but as the very resource that makes robust entanglement generation possible.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "Ellen Martins Fernandes, Fabricio Macedo de Souza",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18476v1",
-      "title": "Beyond Blossom: Accelerating MWPM Decoding for Surface Codes With Local Predecoding and Architecture-Aware Optimizations",
-      "url": "https://arxiv.org/abs/2611.18476v1",
-      "summary": "Minimum-weight perfect matching (MWPM) is widely used to decode surface codes, but its computational cost increases with code distance. We present Beyond Blossom, a state-of-the-art CPU-based MWPM decoder for surface codes. It combines algorithmic optimization through local predecoding, architecture-aware optimization, and pipeline-wide parallelism to reduce matching workload and execution overhead while preserving MWPM optimality. Across rotated surface codes with distances 9-33 and circuit-level physical error rates of 0.05%-0.3%, on a single CPU core, Beyond Blossom achieves a 4.23$\\times$ geometric-mean speedup and up to 5.58$\\times$ speedup over Sparse Blossom in PyMatching. At distance 33 and a physical error rate of 0.1%, with 8 CPU cores, decoding a block of 33 measurement rounds takes 21.40 $μ$s on average, equivalent to 0.65 $μ$s per round.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "Jiayu Fu, Zirong Shen, Lin Gan, Yiming Zhang et al.",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18457v1",
-      "title": "Symmetry-Controlled Quantum State Transfer in Poly-bi-[8]-annulenylene: From Heisenberg to Hubbard Dynamics",
-      "url": "https://arxiv.org/abs/2611.18457v1",
-      "summary": "We investigate quantum state transfer in the poly-bi-[8]-annulenylene lattice using isotropic Heisenberg and Hubbard models. For a 16-site lattice, reflection symmetry separates the single-excitation Hamiltonian into independent triplet and singlet sectors, allowing analytical determination of the energy spectra. Although perfect state transfer is forbidden for positive couplings, appropriately chosen coupling ratios enable pretty-good transfer with arbitrarily high fidelity. Remarkably, the triplet transfer probability is independent of the interchain rung coupling, while singlet transfer can be selectively enhanced or suppressed, enabling symmetry-selective quantum transport without time-dependent control. Extending the analysis to the Hubbard model, we show that the Heisenberg transfer dynamics emerge in the strong-interaction limit, while finite interactions delay all high-fidelity transfer peaks of a symmetry sector by the same fraction of their transfer time, set by the spectrum, and reduce the peak fidelity, even at the corrected time, by an amount that grows with the transfer time. These findings are relevant to future quantum-network architectures, where symmetry-controlled state transfer could provide a building block for connecting quantum memories and emitter-based interfaces within quantum nodes. Overall, our results demonstrate how molecular network geometry and symmetry can be exploited to engineer and control quantum-state transport in interacting spin systems, providing a theoretical framework for quantum information transfer in molecular-inspired quantum architectures.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "Adnan Jaljuli, Pablo Serra, Ammar Ali, Sabre Kais",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.18448v1",
-      "title": "Learning observable propagation with sparse local moments",
-      "url": "https://arxiv.org/abs/2611.18448v1",
-      "summary": "We propose a unified framework for predicting local moment dynamics in high-dimensional many-body systems from short-time trajectories. Thanks to the locality of the dynamics, we construct the transition moment matrices by projecting the Markov operator onto low-order connected-cluster basis functions supported near the target observable. Exploiting the spatial decay of time-lagged correlations, {these matrices} can be approximated in sparse-plus-low-rank form using trajectory samples, with computational cost scaling linearly in the system dimension and the number of trajectories. The learning error can be further reduced by correcting the memory effect induced by the Galerkin projection. We numerically demonstrate the effectiveness of the framework in extrapolating the dynamics of various many-body systems, including Langevin and Glauber dynamics for classical systems as well as Lindblad dynamics for open quantum systems. In addition, for a class of single-site Glauber dynamics, we establish error bounds for sparse-plus-low-rank compression and uniform-in-time bounds for connected-cluster approximation and observable propagation with compressed transition moment matrices.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-13",
-      "author": "Yuehaw Khoo, Bowen Li, Yuguan Wang, Siyao Yang",
-      "fetched_at": "2026-11-16T05:51:22+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
     }
   ],
   "refresh": {
     "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 12
+    "new_items": 13
   }
 }
