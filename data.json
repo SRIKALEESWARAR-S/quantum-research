@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T13:28:25+00:00",
+  "updated_at": "2026-12-23T22:45:09+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -665,6 +665,138 @@
       "fetched_at": "2026-11-20T23:52:26+00:00",
       "doi": "https://doi.org/10.22266/ijies2026.1231.13",
       "open_access": true
+    },
+    {
+      "id": "https://www.1055thedove.com/news/5-ai-recruiting/UVYPW22QAY3UTNKVEVPNBCMMOM",
+      "title": "5 AI recruiting trends reshaping hiring in 2027 , and what HR leaders need to know now",
+      "url": "https://www.1055thedove.com/news/5-ai-recruiting/UVYPW22QAY3UTNKVEVPNBCMMOM/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "1055thedove.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://es.gizmodo.com/inteligencia-artificial-fraude-bancario-ciberseguridad-deepfakes-2000279364",
+      "title": "La inteligencia artificial pone en jaque la seguridad de los bancos",
+      "url": "https://es.gizmodo.com/inteligencia-artificial-fraude-bancario-ciberseguridad-deepfakes-2000279364",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "es.gizmodo.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.thesudburystar.com/press-releases/newsfile/perseverance-metals-provides-corporate-update",
+      "title": "Perseverance Metals Provides Corporate Update",
+      "url": "https://www.thesudburystar.com/press-releases/newsfile/perseverance-metals-provides-corporate-update/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "thesudburystar.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.wpxi.com/news/5-ai-recruiting/UVYPW22QAY3UTNKVEVPNBCMMOM",
+      "title": "5 AI recruiting trends reshaping hiring in 2027 , and what HR leaders need to know now",
+      "url": "https://www.wpxi.com/news/5-ai-recruiting/UVYPW22QAY3UTNKVEVPNBCMMOM/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "wpxi.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.kmbc.com/article/financial-institutions-issue-new-guidance-on-ai-agents/74783995",
+      "title": "Financial institutions issue new guidance on AI agents",
+      "url": "https://www.kmbc.com/article/financial-institutions-issue-new-guidance-on-ai-agents/74783995",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "kmbc.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://noticiassin.com/mundo/mundo-general/2026/12/23/spacex-detecta-uso-no-autorizado-de-starlink-por-drones-ucranianos-2195083",
+      "title": "SpaceX detecta uso no autorizado de Starlink por drones ucranianos",
+      "url": "https://noticiassin.com/mundo/mundo-general/2026/12/23/spacex-detecta-uso-no-autorizado-de-starlink-por-drones-ucranianos-2195083/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "noticiassin.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.biospectrumindia.com/views/17/29082/india-biotech-from-building-at-scale-to-owning-the-science.html",
+      "title": "India Biotech : From Building at Scale to Owning the Science",
+      "url": "https://www.biospectrumindia.com/views/17/29082/india-biotech-from-building-at-scale-to-owning-the-science.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "biospectrumindia.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.wlz-online.de/panorama/junge-menschen-haben-fobo-arbeitsforscher-macht-sich-sorgen-zr-94653431.html",
+      "title": "Junge Menschen haben „ FOBO : Arbeitsforscher macht sich Sorgen",
+      "url": "https://www.wlz-online.de/panorama/junge-menschen-haben-fobo-arbeitsforscher-macht-sich-sorgen-zr-94653431.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "wlz-online.de",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/23/most-young-africans-eyeing-emigration-plan-to-return-home-3",
+      "title": "Most young Africans eyeing emigration plan to return home – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/23/most-young-africans-eyeing-emigration-plan-to-return-home-3/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "ghanamma.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.jamestownsun.com/news/north-dakota/grand-forks-man-inspires-naturalists-to-participate-in-annual-audubon-christmas-bird-count",
+      "title": "Grand Forks man inspires naturalists to participate in annual Audubon Christmas Bird Count - InForum | Fargo , Moorhead and West Fargo news , weather and sports",
+      "url": "https://www.jamestownsun.com/news/north-dakota/grand-forks-man-inspires-naturalists-to-participate-in-annual-audubon-christmas-bird-count",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "jamestownsun.com",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.elmostrador.cl/agenda-pais/agenda-sustentable/2026/12/23/fuegos-artificiales-versus-drones-cual-es-su-verdadero-impacto-ambiental",
+      "title": "Fuegos artificiales versus drones : ¿ cuál contamina más ?",
+      "url": "https://www.elmostrador.cl/agenda-pais/agenda-sustentable/2026/12/23/fuegos-artificiales-versus-drones-cual-es-su-verdadero-impacto-ambiental/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "elmostrador.cl",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
+    },
+    {
+      "id": "https://www.albayan.ae/technology/science-technology/1573951",
+      "title": "أشعة تفوق سطوع الشمس تريليون مرة .. الصين تكشف عن جهاز خارق",
+      "url": "https://www.albayan.ae/technology/science-technology/1573951",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "albayan.ae",
+      "category": "news",
+      "date": "2026-12-23",
+      "author": "",
+      "fetched_at": "2026-12-23T22:45:03+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.37750v1",
@@ -5783,158 +5915,10 @@
       "fetched_at": "2026-11-17T15:46:49+00:00",
       "doi": "https://doi.org/10.1007/s11128-026-05410-y",
       "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1088/2058-9565/aec28f",
-      "title": "Partition function estimation with a quantum coin toss",
-      "url": "https://doi.org/10.1088/2058-9565/aec28f",
-      "summary": "Abstract Estimating quantum partition functions is a critical task in a variety of fields. However, the problem is classically intractable in general due to the exponential scaling of the Hamiltonian dimension N in the number of particles. This paper introduces a quantum algorithm for estimating the partition function $Z_\\beta$ of a generic Hamiltonian $H$ up to multiplicative error based on a quantum coin toss. The coin is defined by the probability of applying the quantum imaginary-time evolution propagator $f_\\beta[H]=e^{-\\beta H/{2}}$ at inverse temperature $\\beta$ to the maximally mixed state, realized by a block-encoding of $f_\\beta[H]$ into a unitary quantum circuit followed by a post-selection measurement. Our algorithm does not use costly subroutines such as quantum phase estimation or amplitude amplification; and the binary nature of the coin allows us to invoke tools from Bernoulli-process analysis to prove a runtime scaling as $\\mathcal{O}(N/{Z_\\beta})$, quadratically better than previous general-purpose algorithms using similar quantum resources. Moreover, since the coin is defined by a single observable, the method lends itself well to quantum error mitigation. We test the resulting coin-estimation protocol in practice with a proof-of-concept 9-qubit experiment using variationally compiled block-encodings. Our findings offer an interesting alternative for quantum partition function estimation relevant to early-fault quantum hardware.",
-      "source": "Quantum Science and Technology",
-      "category": "research",
-      "date": "2026-11-16",
-      "author": "Thais de Lima Silva, Lucas Borges, Leandro Aolita",
-      "fetched_at": "2026-11-17T15:46:49+00:00",
-      "doi": "https://doi.org/10.1088/2058-9565/aec28f",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1140/epjp/s13360-026-08557-w",
-      "title": "Deriving Tsallis entropy from q-deformed Hamiltonian within a statistical mechanics framework",
-      "url": "https://doi.org/10.1140/epjp/s13360-026-08557-w",
-      "summary": "",
-      "source": "The European Physical Journal Plus",
-      "category": "research",
-      "date": "2026-11-16",
-      "author": "Paradon Krisut, Sikarin Yoo-Kong",
-      "fetched_at": "2026-11-17T15:46:49+00:00",
-      "doi": "https://doi.org/10.1140/epjp/s13360-026-08557-w",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1038/s41467-026-79021-7",
-      "title": "A near-quantum-limited diamond maser amplifier operating at millikelvin temperatures",
-      "url": "https://doi.org/10.1038/s41467-026-79021-7",
-      "summary": "Abstract Current microwave quantum technologies require the amplification of weak signals with minimal added noise at millikelvin temperatures. To date, this stringent requirement has been met exclusively by superconducting technologies, such as Josephson or kinetic-inductance parametric amplifiers. A fundamentally distinct alternative approach could be offered by masers, the microwave counterpart of lasers, which were predicted as early as the 1950s to achieve quantum-limited noise performance under ideal conditions. However, their dependence on cryogenic operation historically limited further advancement. Here we demonstrate the first-ever non-superconducting, near-quantum-limited maser amplifier operating at millikelvin temperatures utilising nitrogen impurity spins (P1 centres) in diamond. Population inversion is achieved via microwave pumping, exploiting a four-spin cross-relaxation mechanism. We realise a maximum power gain exceeding 30 dB, an added noise of approximately 2.55 quanta above the standard quantum limit, and a maximum 1 dB output compression point of −63 dBm at 6.595 GHz. The ability to operate in strong static magnetic fields of arbitrary orientation may offer a complementary, non-superconducting route for applications such as semiconducting spin-qubit readout, magnetic-resonance spectroscopy, and dark-matter axion searches.",
-      "source": "Nature Communications",
-      "category": "research",
-      "date": "2026-11-16",
-      "author": "Morihiro Ohta, Ching-Ping Lee, Vincent P. M. Sietses, Ivan Kostylev et al.",
-      "fetched_at": "2026-11-17T15:46:49+00:00",
-      "doi": "https://doi.org/10.1038/s41467-026-79021-7",
-      "open_access": true
-    },
-    {
-      "id": "https://doi.org/10.1007/s11128-026-05402-y",
-      "title": "Characterizing hidden non-n-locality in n-local star network",
-      "url": "https://doi.org/10.1007/s11128-026-05402-y",
-      "summary": "",
-      "source": "Quantum Information Processing",
-      "category": "research",
-      "date": "2026-11-16",
-      "author": "Kaushiki Mukherjee, Biswajit Paul",
-      "fetched_at": "2026-11-17T15:46:49+00:00",
-      "doi": "https://doi.org/10.1007/s11128-026-05402-y",
-      "open_access": true
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.21609v1",
-      "title": "Double quantum dots as dynamical impurities in one-dimensional transport",
-      "url": "https://arxiv.org/abs/2611.21609v1",
-      "summary": "We study single-electron scattering in a tight-binding chain capacitively coupled to double quantum dots, which act as dynamical two-level-system impurities with electrically tunable level splittings. For a single impurity, we solve the scattering problem exactly and show Feshbach-like perfect elastic reflection, whose resonant condition distinguishes the initial two-level state. For several impurities in a strongly reflecting chain, transmission peaks at an intermediate mean level splitting. At small splittings, energy exchange with the impurities can weaken constructive interference between backscattered paths, consistent with the initial rise in transmission. As excitation channels close, virtual transitions can enhance reflection and drive transmission below its purely elastic value $T_0$. At larger splittings, these virtual processes weaken and transmission approaches $T_0$. We discuss how gate-controlled transmission measurements in quantum-dot arrays could test these predictions.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-16",
-      "author": "Yang-Zhi Chou",
-      "fetched_at": "2026-11-17T15:46:53+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.21578v1",
-      "title": "Resolving and Suppressing Temporally Correlated Noise in Quantum Error Correction",
-      "url": "https://arxiv.org/abs/2611.21578v1",
-      "summary": "Scaling fault-tolerant quantum error correction (QEC) requires suppressing errors in both space and time, yet standard logical memory experiments primarily probe spatial faults. Here, we use a 105-qubit Willow superconducting quantum processor to realize and scale the surface code stability experiment, which is alternatively sensitive to temporal error chains. Scaling from patch sizes of $3 \\times 3$ to $7 \\times 7$, we realize a timelike block suppression factor of $μ_T = 1.47 \\pm 0.25$, demonstrating the ability to maintain temporal error suppression as the number of qubits increases. By extending the stability experiment for many cycles, we uncover a sum-of-exponentials behavior in error suppression caused by a temporally correlated error: data-qubit heating to the third excited state $|3\\rangle$. We fully capture this effect with a parameter-free, device-level leakage model incorporating higher-state transport during syndrome extraction cycles. To suppress this error, we develop and realize a walking stability circuit, reaching a logical error probability floor of $\\le 3.20\\times 10^{-8}$ at 60 cycles---two orders of magnitude below the standard construction---and limited by ionizing radiation error bursts. Finally, by adaptively terminating syndrome extraction based on decoder confidence in an offline analysis, we reduce spacetime logical error by 38% and time overhead by 34% compared to the optimal fixed-cycle strategy.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-16",
-      "author": "Alec Eickbusch, Nick Noll, Michael Newman, Matt McEwen et al.",
-      "fetched_at": "2026-11-17T15:46:53+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.21567v1",
-      "title": "Peak state transfer in trees and the cost of distance",
-      "url": "https://arxiv.org/abs/2611.21567v1",
-      "summary": "There is peak state transfer between vertices $u$ and $v$ in a graph $G$ if there exists a time $t$ for which $|(\\mathrm{e}^{\\mathrm i t M})_{u,v}|$ saturates the triangle inequality imposed by its spectral decomposition and $M$ is either the adjacency or Laplacian matrix. We show that peak state transfer at distance $d$ requires $\\frac{d^3}{24}(1 + o(1))$ edges in the adjacency case, $Ω(d^2)$ edges in the Laplacian case, and that the leading coefficient in the former is tight. We find a family of graphs with Laplacian peak state transfer at distance $d$ and $Θ(d^5)$ edges, showing that peak state transfer is achievable in a polynomial graph size. In contrast, Laplacian perfect state transfer costs at least $Ω(2^{d/2})$ edges when the distance partition of vertices around one vertex is almost equitable. Finally, we show that Laplacian peak state transfer in trees requires $Ω(d!)$ edges, and we characterize all trees of diameter $\\leq 4$ admitting Laplacian peak state transfer, thus answering a pair of questions posed by Coutinho, Guo, and Schmeits.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-16",
-      "author": "Andrew Osborne, Andrew A. Houck",
-      "fetched_at": "2026-11-17T15:46:53+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.21560v1",
-      "title": "Optimal Quantum Sensing Algorithms for Discrete-Frequency Spectroscopy",
-      "url": "https://arxiv.org/abs/2611.21560v1",
-      "summary": "Spectroscopy is a versatile tool that drives scientific discovery and underpins modern technologies. Quantum sensing offers promising opportunities to advance spectroscopy through enhanced sensitivity and spectral and spatial resolution. However, existing approaches largely focus on improving general measurement capabilities, often overlooking the structure of specific sensing tasks and leaving potential performance gains untapped. Here, we develop an algorithmic approach to quantum sensing tailored to various spectroscopic tasks, providing new avenues for improvement. Specifically, we consider general time-varying signals supported on a known set of $N$ candidate frequencies, a setting we call discrete-frequency spectroscopy. We formulate three types of practically motivated sensing tasks---Detection, Search, and Learning---that require progressively more spectral information. For all tasks, we design optimal quantum sensing algorithms achieving a $\\sqrt{N}$ speedup over conventional frequency-scanning approaches. Optimal Detection and Search need only a single-qubit sensor under $π$-pulse control, whereas optimal Learning provably requires coherent processing with a quantum computer. End-to-end numerical simulations incorporating various experimental imperfections predict up to two-orders-of-magnitude speedup in Detection. As an example, we analyze the feasibility of our Detection and Search algorithms for real-world molecular screening based on state-of-the-art nitrogen-vacancy centers. We also show how quantum-computing-enhanced Learning enables wireless communication in a weak-signal regime where conventional methods fail. Our results establish a practical route toward realizing quantum advantages via designing task-specific sensing algorithms.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-16",
-      "author": "Yu-Jie Liu, Richard R. Allen, Ruohan Shen, Bingtian Ye et al.",
-      "fetched_at": "2026-11-17T15:46:53+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.21552v1",
-      "title": "Benchmarking memory and nonlinear processing capacity of quantum recurrent neural networks for time series prediction",
-      "url": "https://arxiv.org/abs/2611.21552v1",
-      "summary": "Quantum machine learning has emerged as a promising approach to time series prediction. While quantum reservoir computing has been widely explored for this setting, variational quantum models tailored to sequential data remain comparatively understudied, largely because they are difficult to train. In this work, we present a rigorous benchmark of variational quantum recurrent neural networks (QRNNs) on time series prediction tasks, focusing on two key capabilities: memory and nonlinear processing. We introduce a task-driven methodology that quantifies model capacity, enabling an intuitive and fair comparison across architectures, including classical recurrent baselines. We evaluate the proposed framework on two generic benchmark tasks and on a synthetic dataset describing a chaotic system. Overall, the quantum models achieve performance comparable to their classical counterparts, but classical models scale better with the memory size within the range studied. Notably, one QRNN variant shows higher average capacity on the task designed to jointly probe memory and nonlinear capacity. Moreover, our results show that quantum models offer better capacity when we are able to find a good parameter initialization. However, the increasing sensitivity to initialization leads to a lower probability of finding good solutions as the model size increases. These results provide a principled starting point for designing richer quantum recurrent architectures and for assessing where they may offer practical benefits.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-16",
-      "author": "José Daniel Viqueira, Andrés Gómez, David Mera",
-      "fetched_at": "2026-11-17T15:46:53+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.21546v1",
-      "title": "The speed limit of gravitational entanglement and the cost of noise",
-      "url": "https://arxiv.org/abs/2611.21546v1",
-      "summary": "Is gravity quantum? A proposed test lets two small masses, each in a superposition of two places, become entangled through their mutual gravity. Gravity is weak, so the masses must stay coherent for seconds while random forces disturb them. Here we ask how fast gravity can entangle two masses, and what noise costs. Without noise we find the maximum rate exactly: it falls as the inverse cube of the separation, and two positions per mass achieve it. Above a noise level set by the masses and their separation, gravity's leading pull can be imitated by classical signals, and every strategy is limited to a rate falling at least as the inverse fourth power. Exact, continuous error correction shields the masses from noise but hides them from each other: the best rate falls as the inverse seventh power, and six positions on a hexagon come within 10% of it at large separation.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-16",
-      "author": "Ekta Panwar, Anubhav Chaturvedi",
-      "fetched_at": "2026-11-17T15:46:53+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.21528v1",
-      "title": "Post-Quantum Migration of Wi-Fi Key Establishment: A Hybrid ML-KEM Design for OWE and FILS, Validated on OWE with hostapd",
-      "url": "https://arxiv.org/abs/2611.21528v1",
-      "summary": "The key agreements that protect a Wi-Fi connection rely on Diffie-Hellman, which a sufficiently capable quantum computer would break; an adversary can therefore record an association today and decrypt its traffic years later. Key establishment is thus the part of IEEE 802.11 that has to be migrated first. This work targets the two protocols that perform that agreement inside the frames used to set up the link: Opportunistic Wireless Encryption (OWE), which encrypts otherwise open networks, and Fast Initial Link Setup (FILS), designed for fast connection in dense and mobile deployments. We propose replacing their Diffie-Hellman exchange with a hybrid one that runs the classical elliptic-curve agreement alongside ML-KEM (FIPS 203) and derives the master key from both secrets, so the connection stays protected as long as either component remains unbroken. The exchange reuses the frames each protocol already sends and adds no extra round trip; an access point can advertise the hybrid mode alongside classical OWE, and a station configured to require it refuses to associate without a completed post-quantum exchange. Binding the advertised capabilities to the derived key is specified as a design extension and is not part of the prototype. We validate the design with a working implementation on hostapd and wpa_supplicant: both endpoints derive the same key in every measured connection, with the two smaller parameter sets each enlarged association frame fits in a single frame even under a conservative 1500-byte fragmentation threshold, and the added connection time and computation stay below half a millisecond. The measurements are obtained on OWE; the design carries over to FILS, whose frame budget is left for specific measurement. Of the three ML-KEM parameter sets, the interm",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-16",
-      "author": "Jesús R. Abascal, Ana I. Gómez, Domingo Gómez-Pérez",
-      "fetched_at": "2026-11-17T15:46:53+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.21500v1",
-      "title": "Exponential Quantum Memory Advantage for Late-Graph Smoothness and Spectral Estimation",
-      "url": "https://arxiv.org/abs/2611.21500v1",
-      "summary": "Graph signal processing tests how smoothly the decisions of next-generation massive sensor networks with $N$ nodes vary over their neighbour graph. Memory becomes the bottleneck when the neighbour graph arrives only after data erasure, a late-graph setting motivated by dispersed sensor networks and telemetry. We analyse three collection scenarios, reliable rounds, continuous broadcast and ordered capture, and test the Dirichlet energy $\\mathcal E_G=\\mathbf z^{\\mathsf T}\\mathbf L\\mathbf z/N$ of the fused decision map $\\mathbf z\\in\\{\\pm1\\}^N$, with late-graph Laplacian $\\mathbf L$, against two thresholds. Hidden Matching uses $O(\\log N)$ qubits on fused bits, but in reliable rounds and continuous broadcast, where nodes report $b$ sub-bits separately, a classical record buffer before it uses $O(N b)$ bits; classical methods need $Ω(\\sqrt N)$ bits in the worst case. The recently introduced Quantum Oracle Sketching builds quantum oracles from random data streams without storing them. We combine coherent loading of separately reported sub-bits, exact in reliable rounds and by Quantum Oracle Sketching in continuous broadcast, with nonlinear fusion and Hidden Matching readout. The register count $R$ does not grow with $N$, and the memory is $O(\\log N)$ logical qubits and classical bits, at fixed $b$, graph bounds, thresholds and error targets: an exponential memory advantage over every classical receiver and over Hidden Matching with that buffer. We prove unbiasedness in reliable rounds, preparation bounds in continuous broadcast, classical lower bounds and, for a planner-supplied multi-hop coefficient stream, spectral error bounds. Broadcast simulations match analytic averages at $N=1024$, without resolved bias growth up to $N=2^{20}$. Fault-tolerant hardware, gate rates and, ",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-16",
-      "author": "Burhan Gülbahar",
-      "fetched_at": "2026-11-17T15:46:53+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
     }
   ],
   "refresh": {
-    "sources_succeeded": 3,
+    "sources_succeeded": 4,
     "sources_total": 4,
     "new_items": 12
   }
