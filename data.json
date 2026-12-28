@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T05:42:52+00:00",
+  "updated_at": "2026-12-28T16:02:22+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -196,6 +196,19 @@
       "author": "Koliko Delamou, Arnaud Ahouandjinou, Manhougbé Probus A. F. Kiki, Adoté François-Xavier Ametepe",
       "fetched_at": "2026-12-21T14:45:19+00:00",
       "doi": "https://doi.org/10.11591/csit.v8i1.p120-133",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.18576/amis/210201",
+      "title": "Enhancing Learning Assessments with Generative AI: A GPT-4 Framework for Learning Outcomes-Driven Education",
+      "url": "https://doi.org/10.18576/amis/210201",
+      "summary": "The AIs rapid development is reshaping the education system through its astonishing capabilities, and the use of AI in learning assessment is a paradigm shift. This paper explores and discusses a system designed to help assess the learning outcomes of a program through the creation of questions and answers that are more specific to the course content and learning objectives. This system is based on a database that includes course materials, test banks, and syllabi, which are used by GPT-4 to create questions that relate to the pre-defined ,learning outcomes and evaluate student responses. The approach involves AI interacting with the database to pick out important data, construct questions covering the courses range of issues and depth, and use it to fine-tune the GPT-4. This aims to make the assessments complete and more aligned with the courses learning objectives. In addition, the systems capacity to offer immediate and contextualized feedback will help enhance the students learning experience and give meaningful feedback to the faculty. The paper explores the possibility of improving the effectiveness and relevance of the assessment process. This approach facilitates the development of more individualized and adaptive learning paths that contribute to better educational outcomes and equip students with the skills needed for the complexities of the present day. This approach has far-reaching applications beyond academic assessment. This technology moves schooling from memorization to critical thinking and tailored learning. This study is part of a bigger AI-education discussion. Generative AI can alter learning and assessment in the future.",
+      "source": "Applied Mathematics & Information Sciences",
+      "category": "research",
+      "date": "2027-03-01",
+      "author": "Sufian A. Badawi, Maen Takruri, Khouloud Salameh, Mohammad Al-Badawi et al.",
+      "fetched_at": "2026-12-28T16:02:18+00:00",
+      "doi": "https://doi.org/10.18576/amis/210201",
       "open_access": true
     },
     {
@@ -5866,24 +5879,11 @@
       "author": "Di Fang, Wook Yoon",
       "fetched_at": "2026-11-23T06:57:57+00:00",
       "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://doi.org/10.1038/s41534-026-01407-8",
-      "title": "Compilation-informed probabilistic logical-error cancellation",
-      "url": "https://doi.org/10.1038/s41534-026-01407-8",
-      "summary": "The potential of quantum computers to outperform classical ones in practically useful tasks remains challenging in the near term due to scaling limitations and high error rates of current quantum hardware. While quantum error correction (QEC) offers a clear path towards fault tolerance, overcoming the scalability issues will take time. Early applications will likely rely on QEC combined with quantum error mitigation (QEM). We introduce a QEM scheme against both compilation errors and logical-gate noise that is circuit-, QEC code-, and compiler-agnostic. The scheme builds on quasi-probability methods and uses information about the circuit’s gates’ compilations to attain an unbiased estimation of noiseless expectation values incurring a constant sample-complexity overhead. Moreover, it features maximal circuit size and code distance both independent of the target precision, in contrast to strategies based on QEC alone. We formulate the mitigation procedure as a linear program, demonstrate its efficacy through numerical simulations, and illustrate it for estimating the Jones polynomials of knots. Our method significantly reduces quantum resource requirements for high-precision estimations, offering a practical route towards fault-tolerant quantum computation with precision-independent overheads for fixed circuit size and code distance.",
-      "source": "npj Quantum Information",
-      "category": "research",
-      "date": "2026-11-19",
-      "author": "Giancarlo Camilo, Thiago O. Maciel, Allan Tosta, Abdulla Alhajri et al.",
-      "fetched_at": "2026-11-20T15:12:23+00:00",
-      "doi": "https://doi.org/10.1038/s41534-026-01407-8",
-      "open_access": true
     }
   ],
   "refresh": {
     "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 0
+    "new_items": 1
   }
 }
