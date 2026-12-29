@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T01:39:59+00:00",
+  "updated_at": "2026-12-29T14:48:42+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -209,6 +209,32 @@
       "author": "Sufian A. Badawi, Maen Takruri, Khouloud Salameh, Mohammad Al-Badawi et al.",
       "fetched_at": "2026-12-28T16:02:18+00:00",
       "doi": "https://doi.org/10.18576/amis/210201",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.14295/bjs.v6i3.944",
+      "title": "Physico-chemical properties analysis from the docking of some imidazole derivatives with the Ebola-viral matrix protein (VP40)",
+      "url": "https://doi.org/10.14295/bjs.v6i3.944",
+      "summary": "Ebola is a serious and often fatal viral disease; it is important to mention that some compounds, such as azaguanine-8, favipiravir, and galidesivir, have been used to control this clinical pathology; however, the results are very poor due to their limited effectiveness. This study aimed to determine the docking of imidazole derivatives (1-43) with the VP40 protein involved in the structure of the Ebola virus, using the 5B0V protein as a theoretical tool in the DockingServer program. In addition, imidazole, azagaubine-8, estradiol benzoate, favipiravir, galidesivir, clotrimazole, and L-tetrahydropalmatine were used as controls. The results showed differences in the docking of imidazole derivatives with amino acid residues involved in the 5B0V protein surface compared with the controls. Besides, the Ki values for compounds 23, 24, and 39 were lower compared with the controls. Other data indicate that the Ki values for imidazole derivatives 19 and 42 were lower than those of estradiol benzoate, favipiravir, galidesivir, L-tetrahydropalmatine, and imidazole. Besides, the Ki values for the compounds 3, 17, 19, 21, 34, and 37 were lower in comparison with L-tetrahydropalmatine and imidazole. Finally, the compound's Ki value for 13 was lower compared with imidazole; all this data suggests that compounds 3, 13, 17, 19, 21, 23, 24, 34, 37, 39, and 42 may have a good affinity for the 5B0V protein and could act as VP40 protein inhibitors.",
+      "source": "Brazilian Journal of Science",
+      "category": "research",
+      "date": "2027-03-01",
+      "author": "Magdalena Alvarez-Ramirez, Rosas‐Nexticapa Marcela, Enrique Bonilla-Zavaleta, Montserrat Alheli Melgarejo-Gutiérrez et al.",
+      "fetched_at": "2026-12-29T14:48:39+00:00",
+      "doi": "https://doi.org/10.14295/bjs.v6i3.944",
+      "open_access": true
+    },
+    {
+      "id": "https://doi.org/10.14295/bjs.v6i2.937",
+      "title": "Time-nonlocal modeling of khat addiction networks in Dire Dawa and Hararghe: Cultural persistence and economic feedback loops",
+      "url": "https://doi.org/10.14295/bjs.v6i2.937",
+      "summary": "Khat (Catha edulis) use in Ethiopia, particularly in the Dire Dawa and Hararghe regions, represents a major public health challenge driven by neuroadaptive dependence, social reinforcement, and economic vulnerability. This study develops an integrated mathematical model combining Caputo fractional derivatives, nonlocal social influence, and economic feedback to describe addiction dynamics. The model was calibrated using cessation data (N = 87), household expenditure records (N = 423), and occupational social networks (387 nodes, 1,842 edges). Results indicate that persistent memory prolongs relapse periods and sustains higher long-term abstinence than conventional models, while nonlocal social influence accelerates the spread of consumption norms. Economic analysis identifies a poverty trap when khat expenditure exceeds 20% of household income. Key social influencers include cafe owners, elders, and taxi drivers, highlighting their central role in community-level transmission. Simulation results show that early preventive interventions combined with targeted economic support are substantially more effective and cost-efficient than delayed strategies. These findings demonstrate that long-term khat addiction is maintained by the interaction of neurobiological memory, social contagion, and economic constraints, emphasizing the importance of early intervention, community engagement, and timely economic assistance to prevent progression into persistent addiction-poverty cycles.",
+      "source": "Brazilian Journal of Science",
+      "category": "research",
+      "date": "2027-02-01",
+      "author": "Belay Sitotaw Goshu",
+      "fetched_at": "2026-12-29T14:48:39+00:00",
+      "doi": "https://doi.org/10.14295/bjs.v6i2.937",
       "open_access": true
     },
     {
@@ -678,6 +704,150 @@
       "fetched_at": "2026-11-20T23:52:26+00:00",
       "doi": "https://doi.org/10.22266/ijies2026.1231.13",
       "open_access": true
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45393v1",
+      "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
+      "url": "https://arxiv.org/abs/2612.45393v1",
+      "summary": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) graph states of $2m$ qudits of prime dimension $p$, chosen so that the codewords of the associated $[[2m-1,1]]_p$ code are invariant under cyclic permutations, matching the symmetry of the tiling. We derive the necessary and sufficient condition for this symmetry and prove that no such AME graph states exist for $2m=4,8,10,12$. We find solutions for $2m=6$ for every prime $p$, and for $2m=14$ and $18$ for $p=5,7,11$. The latter yield codes on the $\\{13,4\\}$ and $\\{17,4\\}$ hyperbolic tilings, where the fraction varies only from $0.469$ to $0.546$ and from $0.475$ to $0.534$, respectively. The worst case value is closer to $0.5$ as compared to the HaPPY code and the difference between the best and worst case, which signifies the positional dependence of the boundary region, is also smaller. No-cloning requires the best and worst-case fractions to sum to more than 1. Our codes reach $1.016$ and $1.008$, hence satisfying it. Unlike the HaPPY code, both have a nonzero erasure threshold, with lower bounds of $1/70$ and $1/117$ and a failure probability that falls doubly exponentially with the number of layers.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Arjun D. Shettigar, Sourin Das",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45379v1",
+      "title": "Arbitrated quantum digital signature based on a secret sharing protocol",
+      "url": "https://arxiv.org/abs/2612.45379v1",
+      "summary": "In this work we propose a new quantum digital signature protocol based on the quantum secret sharing protocol and Grover's search. We describe the protocol in detail and analyze its security against disavowal and forgery attacks. Our analytical and numerical calculations show that the protocol is secure against both types of attacks for sufficiently long keys.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Hristo Tonchev, Petar Danev",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45378v1",
+      "title": "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials",
+      "url": "https://arxiv.org/abs/2612.45378v1",
+      "summary": "We constructed a new exactly solvable model of the non-relativistic quantum linear harmonic oscillator with a position-dependent mass $M(x) = m_{0}\\exp( - αx)$. For this model, we solved the Schrödinger equation in the absence and presence of a deformed external homogeneous field. It is shown that, in both cases, the wave functions of the bound states are expressed in terms of Laguerre polynomials, and the corresponding energy spectra are equidistant. It is also demonstrated that, in the limit $α\\rightarrow 0$ the wave functions and energy spectra reduce to the corresponding expressions for the linear harmonic oscillator with the constant mass $m_{0}$ in the absence and presence of an external homogeneous field. Furthermore, a new limit relation is presented, which allows for the reduction of Laguerre polynomials directly to Hermite polynomials with shifted argument.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Shakir M. Nagiyev, Rashid Hafizov, Sevda Suleymanova, Narmin Nasibova et al.",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45360v1",
+      "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
+      "url": "https://arxiv.org/abs/2612.45360v1",
+      "summary": "In simulating dissipative flows on a quantum computer, one may expend considerable effort suppressing dissipation in the processor only to reproduce it through unitary gates and postselection. We show how kinetic transport emerges naturally in a superconducting qubit, with the hardware itself supplying the required dissipation. Experiments on IBM Chicago, together with an analysis of the underlying Lindblad dynamics, reveal a family of discrete-velocity kinetic equations in which coherent rotations implement streaming and decoherence supplies the collisions. Remarkably, the coherence that survives each collision makes the resulting transport properties programmable. Measurements of shear-wave decay and momentum flux support a predicted variation in viscosity exceeding an order of magnitude at fixed hardware relaxation rates.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Xiantao Li",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45339v1",
+      "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
+      "url": "https://arxiv.org/abs/2612.45339v1",
+      "summary": "We study the problem of learning an unknown string $x\\in\\mathbb{F}_2^n$ from a stream of classical samples, each a random linear equation $a\\cdot x=b$ satisfied by $x$. We prove that a learner whose memory consists of at most $n^2/10$ qubits in total finds $x$ with exponentially small probability, even after observing $2^{cn}$ samples, for a constant $c>0$. Previously, such a quadratic lower bound on the memory was known only for classical memory, by a theorem of Raz (FOCS 2016, JACM 2019), and for classical-quantum hybrid memory with at most $δn$ qubits for a small constant $δ>0$, by a result of Liu, Raz and Zhan (STOC 2023). Our proof treats classical and quantum memory alike. It compares the learner with a simulated process in which the memory could have been prepared from a hidden system of at most $n/4$ linear equations satisfied by $x$. Before each sample, the simulated process forgets some of the equations and redraws $x$ among the solutions of the rest, in order to make room in the hidden system for the next sample. We show that the joint state of $x$ and the memory remains exponentially close in the two processes. Since in the simulated process the memory depends on $x$ only through the hidden system, and $x$ is uniform over at least $2^{3n/4}$ candidates conditioned on this system, the learner outputs $x$ with exponentially small probability.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Yassine Hamoudi, Frédéric Magniez, Thomas Vidick, Pei Wu",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45321v1",
+      "title": "The Maximum Purity Conjecture for Absolutely PPT States",
+      "url": "https://arxiv.org/abs/2612.45321v1",
+      "summary": "A bipartite state is absolutely PPT if every unitary conjugate has positive partial transpose. The maximum purity conjecture of Ahiable, Kothakonda, and Winter asserts that the maximum of $\\mathrm{Tr}(ρ^2)$ over all absolutely PPT states $ρ$ is attained at one of two prescribed spectra. We prove that for $2\\le m\\le n$ and $n>2$ the conjecture fails on $\\mathbb{C}^m\\otimes\\mathbb{C}^n$ if and only if $m\\ge10$ and \\[ \\min\\left\\{\\frac{262m-729}{5m},\\,28+\\frac{570}{m}\\right\\} \\le n\\le\\frac{m(m-2)(m+4)}{4(m-3)} . \\] For each such pair $(m,n)$, we construct an absolutely PPT state with three distinct eigenvalues and purity greater than that of either candidate. In all other cases, the maximizing spectrum is unique and every maximizer is absolutely separable.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Anh T. Tran",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45311v1",
+      "title": "Geometric Resummation, Coherent Krylov Return, and Non-Gaussian Correlations in a Gauge-Invariant Chiral-Current Ensemble",
+      "url": "https://arxiv.org/abs/2612.45311v1",
+      "summary": "We introduce a gauge-invariant return diagnostic for a one-dimensional random ensemble of chiral-current flavours. Repeated flavour-space transitions form an operator-valued geometric series which, after removal of the stationary mode, gives the connected resolvent \\(\\mathcal R_{\\rm c}=(I-P+Π)^{-1}-Π\\). For the power-law profile \\(w(r)=[1+(r/b)^{2α}]^{-1}\\), the integrated connected return stays bounded for \\(1/2 1\\). Direct diagonalization independently shows a flow from Gaussian-unitary level statistics and extended eigenvectors toward Poisson statistics and localization. A coherent Krylov resolvent detects loop phases discarded by the intensity kernel, and the time-averaged local quantum return gives the mean inverse participation ratio. We also relate the kernel's relaxation spectrum to a Markov reference for slow-drive Fisher information. For a weak, gauge-invariant density interaction, we derive an antisymmetrized orbital overlap tensor and show that its disjoint pair-transfer matrix elements set the initial slopes of the corresponding four-point Wick residuals. A four-mode benchmark separates phase-insensitive convolution non-Gaussianity from stabilizer purity in a fixed occupation frame. In the one-particle sector the ensemble-averaged stabilizer purity is \\(6\\E[I_2^2]-5\\E[I_4]\\). The second moment of the intensity resolvent starts to diverge at \\(α=3/4\\), within the extended regime.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Chen-Huan Wu",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45283v1",
+      "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
+      "url": "https://arxiv.org/abs/2612.45283v1",
+      "summary": "We present MonSobel, a quantum-assisted approach to edge detection that implements the Sobel operator with angle-encoded quantum circuits. This operator uses a smoothed finite difference to estimate the first-order spatial gradients of the image intensity in two orthogonal directions, and MonSobel computes either gradient for all pixels in an image region in parallel within a single circuit. The pipeline encodes six shifted copies of the input image onto parallel data qubits in a single angle-encoded QCrank circuit, and then performs Sobel weighted-summation arithmetic directly on the encoded pixel values. To accommodate the limited circuit depth of current noisy intermediate-scale quantum (NISQ) hardware, we partition larger images into small tiles, each processed by an independent circuit. We verify correctness via ideal statevector simulation and characterize practical performance on three IBM Heron quantum processing units (QPUs) (Marrakesh, Kingston, and Pittsburgh) across shot counts, Pauli twirling depths, and tile sizes. The reconstructed gradients of 2x2 tiles reach a residual standard deviation of ~0.05 with respect to the classical Sobel output on a gradient scale of [-1,1], compared with ~0.03 in ideal simulation. A 64x64 pixel test image reconstructed from 2x2 tiles achieves a structural similarity index measure (SSIM) of 0.82 and a peak signal-to-noise ratio (PSNR) of 24.4 dB with respect to the classical Sobel output, compared with 0.90 and 29.8 dB in ideal simulation. Although MonSobel does not yet outperform the classical operator, these results indicate a viable path toward whole-image quantum Sobel processing as fault-tolerant hardware matures.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Christian Mabasa Pestano, E. Wes Bethel, Jan Balewski, Talita Perciano",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45264v1",
+      "title": "Quantum thermometry, geometric quantum speed limits, and nonlinear qubits",
+      "url": "https://arxiv.org/abs/2612.45264v1",
+      "summary": "We investigate the interplay between thermometric precision and geometric quantum speed limits (QSLs) in single-qubit and two-qubit systems governed by Gross-Pitaevskii-type nonlinear dynamics. Using QSL velocities associated with the quantum Fisher information, Wigner-Yanase skew information, and Kubo-Mori-Bogoliubov metrics, together with the trace speed approach, we characterize the geometric response of the system to nonlinear interactions. For single-qubit equilibrium states, we identify a temperature-dependent crossover beyond which increasing the nonlinearity no longer improves thermometric precision. In coupled two-qubit systems with $XY$ interaction, the nonlinear strength, interaction anisotropy, energy-gap mismatch, and interrogation time jointly determine the thermometric performance and dynamical speed limits. Remarkably, enhanced thermometric sensitivity does not necessarily entail faster quantum evolution, revealing a nontrivial distinction between information acquisition and dynamical speed. Our results establish nonlinear interactions as tunable parameters for controlling quantum dynamics and thermometric performance, while highlighting geometric QSLs as a complementary tool for understanding the fundamental interplay between quantum evolution and parameter estimation.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Lucas Lucena da Silva, Diego Paiva Pires",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45257v1",
+      "title": "Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems",
+      "url": "https://arxiv.org/abs/2612.45257v1",
+      "summary": "Long-range interacting quantum systems provide a setting in which each spin can interact with many other spins across the system, leading to a nontrivial spatial distribution of quantum correlations and resources. Understanding these properties from measurements on the complete many-body state can be challenging, particularly for large systems. This motivates the question of whether partial access to a quantum state, through measurements on a small number of spins, can nevertheless provide useful information about its global properties. Here, we investigate this question in a one-dimensional long-range spin-$1/2$ XXZ model, focusing on quantum magic, or nonstabilizerness, and its relation to entanglement. We show that the stabilizer Rényi entropy (SRE) of a nearest-neighbor two-qubit reduced state retains characteristic features of the full-system SRE across different quantum phases. For more distant spin pairs, pairwise SRE can remain appreciable even when concurrence is strongly suppressed. We further find that SRE and concurrence respond differently to missing couplings, and their spatial patterns together provide information about the interaction network. We then study nonlocal magic across bipartitions using the nonlocal min-relative entropy. Unlike entanglement entropy, nonlocal magic exhibits a stronger dependence on the choice of bipartition, particularly in the XY and continuous-symmetry-breaking phases. Finally, following global quantum quenches, we find that entanglement can increase even when the SRE of a reduced subsystem decreases. Our results demonstrate the complementary information provided by entanglement and nonstabilizerness and the usefulness of partial access to many-body quantum states.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Arkaprava Sil, Rahul Chauhan, Prasant Mallik, Ayan Sahoo et al.",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45218v1",
+      "title": "Every pair of non-classical systems is entangleable: Barker's conjecture in infinite dimensions",
+      "url": "https://arxiv.org/abs/2612.45218v1",
+      "summary": "Understanding the physical and mathematical origins of entanglement is a fundamental problem in the foundations of quantum theory. We show that, within the framework of general probabilistic theories, any pair of non-classical systems admits entanglement, even in infinite dimensions. More precisely, for two Archimedean order unit spaces, the minimal and maximal tensor products coincide if and only if at least one of the two state spaces is a Choquet simplex. Mathematically, this statement is known as Barker's conjecture, which had previously been settled only in finite dimensions by Aubrun, Lami, Palazuelos and Plávala. We prove it in full generality. Moreover, entanglement can always be detected by an entangled effect and an entangled state, both of rank 3. Taking one of the systems to be a finite-dimensional quantum system, we also show that the minimal and maximal operator system structures (OMIN and OMAX) on an Archimedean order unit space coincide only when its state space is a Choquet simplex, which answers an open question in operator system theory. The proof rests on two ingredients: the non-additivity of the Riesz--Kantorovich formula when extended to general ordered vector spaces, and the existence of the nonlocal phenomenon of steering in a generalized form that allows post-selection.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Shun Umekawa, Koki Ono, Junxuan Wen",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45190v1",
+      "title": "Time-dependent Fock state probabilities of decaying particles in finite and infinite volumes",
+      "url": "https://arxiv.org/abs/2612.45190v1",
+      "summary": "In this article, we employ a recently developed density matrix formalism to study the decay $φ\\to \\varphi^2$ for two real scalar fields $φ$ and $\\varphi$ both in an infinite volume and in a finite volume with periodic boundary conditions (a ring). For simplicity, we restrict our discussion to $1+1$ dimensions. We derive the probabilities to observe the two-$\\varphi$-particle Fock state at time $t$ both in the infinite and finite volume scenarios. Subsequently, we find that the time-evolution of the infinite volume decay probabilities shows the behavior expected for early times, namely, Zeno phases, offsets from the golden rule lines, and decreasing oscillations. This demonstrates that the density matrix formalism can properly capture this early-time dynamics. Further, we show that there exists a time-dependent crossover scale for the ring's circumference beyond which the finite volume system behaves like the infinite volume case. This crossover scale is related to the Heisenberg time of the two daughter particles, and, for degenerate volumes, intersects the degeneracy lines at the times after which the finite-volume probabilities exceed those of the infinite volume.",
+      "source": "arXiv",
+      "category": "preprint",
+      "date": "2026-12-28",
+      "author": "Christian Käding",
+      "fetched_at": "2026-12-29T14:48:42+00:00",
+      "note": "Preprint; not necessarily peer reviewed."
     },
     {
       "id": "https://www.163.com/dy/article/LF5DM74M0512D3VJ.html",
@@ -5713,177 +5883,11 @@
       "date": "2026-11-22",
       "author": "",
       "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://www.lavozdegalicia.es/noticia/deza/lalin/2026/11/22/lalin-ultima-puesta-marcha-aula-estudio-24-horas/0003_202611D22C2992.htm",
-      "title": "Lalín ultima la puesta en marcha del aula de estudio 24 horas",
-      "url": "https://www.lavozdegalicia.es/noticia/deza/lalin/2026/11/22/lalin-ultima-puesta-marcha-aula-estudio-24-horas/0003_202611D22C2992.htm",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "lavozdegalicia.es",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://www.blic.rs/vesti/svet/tri-jeziva-fenomena-se-poklapaju-ove-zime-polarni-vrtlog-puca-evropi-prete-led-i-mraz/5nn93n1",
-      "title": "Tri jeziva fenomena se poklapaju ove zime : Polarni vrtlog puca , Evropi prete led i mraz",
-      "url": "https://www.blic.rs/vesti/svet/tri-jeziva-fenomena-se-poklapaju-ove-zime-polarni-vrtlog-puca-evropi-prete-led-i-mraz/5nn93n1",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "blic.rs",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27982v1",
-      "title": "Quantum Many-Body Scars from Operator Size",
-      "url": "https://arxiv.org/abs/2611.27982v1",
-      "summary": "We present a general construction of approximate many-body scar states in two copies of a system using a bilocal size interaction that couples one site to its partner on the other copy. For an uncoupled two-sided Hamiltonian whose terms have fixed size in an operator basis, we identify polynomially many Krylov basis states that it annihilates and that, in the thermodynamic limit, become concentrated on a single size sector. The size operator splits them into a tower of equally spaced levels that gives rise to coherent revivals characterized by collective oscillations of energy across the two copies. We provide a concrete realization of this construction in two copies of a general $q$-body nearest-neighbor spin chain, and the SYK model.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Debarghya Chakraborty, Dario Rosa",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27975v1",
-      "title": "Nonperturbative Bounds on the Ground-State Energy of Lattice QED",
-      "url": "https://arxiv.org/abs/2611.27975v1",
-      "summary": "We establish nonperturbative bounds on the ground-state energy of lattice quantum electrodynamics with naive fermions in Coulomb gauge, within the Gaussian photon approximation. Our central result is a spectral comparison theorem showing that, in the thermodynamic limit, the minimum fermionic energy density over all link configurations coincides with that of the trivial gauge configuration. The proof exploits a logarithmic determinant representation and dimensional reduction, without relying on reflection positivity, and applies to lattices of either parity. Combining this result with the positivity of the electromagnetic and Coulomb Hamiltonians, we derive an explicit lower bound on the interacting ground-state energy. Finite-lattice counterexamples show that the thermodynamic limit is essential.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Paweł Zin, Andrzej Veitia",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27972v1",
-      "title": "Localization of weakly integral objects in braided fusion categories",
-      "url": "https://arxiv.org/abs/2611.27972v1",
-      "summary": "An object $X$ of a braided fusion category is called weakly integral if $\\mathrm{FPdim}(X)^2$ is an integer. We prove that every nonzero weakly integral object admits a localization, that is, a Yang-Baxter operator $R$ on a finite-dimensional vector space $W$ such that, for every $n$, the algebra homomorphisms from the group algebra of the braid group $B_n$ to $\\mathrm{End}(W^{\\otimes n})$ and to $\\mathrm{End}(X^{\\otimes n})$, defined by $R$ and by the braiding, have the same kernel. The operator $R$ can be chosen unitary when the braided fusion category is unitary. This proves the 'if' direction of a conjecture of Rowell and Wang, motivated by topological quantum computation, which states that a simple object admits a localization if and only if it is weakly integral. For a simple weakly integral object of a unitary braided fusion category, the operator $R$ that we construct has an enhancement in the sense of Turaev, and the resulting knot invariant is the Reshetikhin-Turaev invariant of knots colored by $X$.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "César Galindo",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27942v1",
-      "title": "A Microwave-Photonics Formulation of the Rydberg-Atom Receiver",
-      "url": "https://arxiv.org/abs/2611.27942v1",
-      "summary": "The performance of Rydberg-atom receivers is seldom stated as a radio-frequency (RF) link budget. The receiver is shown to be an intensity-modulated direct-detection analog optical link whose modulator is the laser-driven vapor. The transmission of a warm vapor is derived in closed form by averaging the four-level response over atomic velocities. The conversion gain, noise figure, bandwidth, intercept points, and spurious-free dynamic range follow from this one function. For a weak probe the instantaneous bandwidth is half the width of the transparency window in two-photon detuning. The local-oscillator beat places the second-order intercept near twice the local-oscillator field, so the local oscillator sets the even-order linearity. For a rubidium transition at 17.04 GHz the closed forms agree with a velocity-resolved density-matrix model to 1% for the slope and the intercepts and to 10% for the bandwidth. They underestimate the group delay by a third. The response is tied to atomic constants, and the sensing volume escapes the Chu limit. However, the noise figure of a warm vapor rules it out as a general replacement for an antenna and low-noise amplifier.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "David Rosser",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27927v1",
-      "title": "Transpilation-Aware Multi-Vendor QPU Scheduling with Predicted Post-Transpilation Fidelity",
-      "url": "https://arxiv.org/abs/2611.27927v1",
-      "summary": "Cluster schedulers already choose nodes, GPUs and accelerators for submitted workloads, enforce quotas and spread load. QPUs from several vendors are now schedulable resources in the same clusters, yet the user still names the device, usually the one with the best average fidelity. For a given circuit that choice is often wrong: compiling onto each device's qubit connectivity adds gates, so a job can meet its required success probability on one device and miss it on another with similar error rates, and checking this exactly by compiling for every candidate is too slow for a scheduling decision. We let the scheduler choose the QPU in two stages. A training-free estimate predicts, in milliseconds and without compiling, the success probability on every candidate and filters out those that would miss the requirement; only the chosen device then compiles the circuit, re-checks it, and binds the job or rolls back. The estimate matches compiling every candidate at about 25x lower latency in simulation, ranks measured success on IBM hardware as well as the post-compilation estimate (Spearman rho = 0.95), reduces requirement violations from tens of jobs to a few, and avoids them under contention without piling jobs onto one device. Across vendors it works when error rates are comparable (IBM and IQM) and fails when published figures overstate a device.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Ana Paula Appel",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27914v1",
-      "title": "The moments and asymptotic spectral distribution of the Grassmannian ensemble",
-      "url": "https://arxiv.org/abs/2611.27914v1",
-      "summary": "In this paper, we study random density matrices constructed by taking partial traces of projections onto random subspaces of a bipartite Hilbert space $\\mathcal{H}_A \\otimes \\mathcal{H}_{B}$ distributed according to the pushforward measure of the action of the unitary group on the Grassmannian $\\text{Gr}_{n}(\\mathcal{H}_A \\otimes \\mathcal{H}_{B})$. This ensemble models a `typical' quantum subspace. All tracial moments of the density operator, as well as mixed tracial moments of reduced density operators, are computed explicitly using Weingarten calculus. There are several consequences of these results. In particular, we prove that the empirical spectral distribution of the density operator converges almost surely to a rescaled Marchenko-Pastur law. We also prove that this ensemble can be written as a sum of asymptotically free random density operators, leading to an alternative proof of the convergence of the spectral distribution. Finally, we compute the asymptotic expansion of the average entanglement entropy.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Aryan Gadhave, Asghar Ghorbanpour, Liam Hickey, Masoud Khalkhali et al.",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27909v1",
-      "title": "Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation",
-      "url": "https://arxiv.org/abs/2611.27909v1",
-      "summary": "Encrypted voice communication systems commonly protect call content but expose significant metadata, including the network identities of both parties, call timing, and traffic patterns. Simultaneously, advances in quantum computing threaten the asymmetric primitives underlying conventional key exchange, creating a harvest-now, decrypt-later risk for long-lived sensitive communications. Existing systems address at most one of these concerns: secure VoIP applications such as Signal and Wire rely on centralized infrastructure and classical cryptography, while anonymous communication tools built on the Tor network support only text messaging and lack post-quantum key encapsulation. This paper presents SAPEC (Secure Anonymous Peer Exchange Communicator), a peer-to-peer voice communication system that simultaneously addresses anonymity, decentralization, and quantum resistance. SAPEC routes all traffic exclusively through Tor hidden services, concealing the IP addresses of both parties, and augments the standard TLS handshake with a custom protocol layer that performs ML-KEM-1024 key establishment, a settle on AES-256 symmetrical keys and mutual Dilithium identity verification before any audio is transmitted. All audio is subsequently encrypted under AES-256. A removable Crypto Ignition Key prevents identity key material from being stored on the device. Empirical evaluation across 45 independently circuit-rebuilt test runs yielded a median one-way audio delay of 355 milliseconds and a median connection setup time of 7.61 seconds on same-region Tor circuits, demonstrating that interactive voice communication over onion routing is practically achievable.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Noah Zeinali Yazdi, Samuel Zeinali Yazdi",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27896v1",
-      "title": "Optimised 8th-Order Trotter-Suzuki Schemes for Quantum Simulation",
-      "url": "https://arxiv.org/abs/2611.27896v1",
-      "summary": "Simulating quantum dynamics in many-body systems is one of the most promising applications of quantum computers. Product formulas are a natural choice for this task, since they map directly onto quantum gates, and increasing their order $n$ could lead to reduced gate depths, provided the parameters are chosen efficiently. So far, schemes beyond $6^{\\textrm{th}}$ order have only been built as compositions of second-order schemes, while more general product formulas are known only up to $6^{\\textrm{th}}$ order. In this work, we extend our optimisation framework to order $n = 8$, and find both more efficient compositions and the first $8^{\\textrm{th}}$ order general schemes. Our formulas improve on the theoretical efficiency of the state-of-the-art schemes by Morales et al and we recommend two schemes explicitly. In simulations of the Heisenberg XZ chain one of our recommended schemes always outperforms those by Morales et al, though it is not always the same scheme that performs best. More generally, we observe that for Hamiltonians split into many non-commuting operators the uniformity of a Trotter decomposition becomes the main indicator of a scheme's performance. To assess the schemes' use on quantum hardware, we simulate noisy circuits with our new Qiskit plugin qiskit-omelyan. At current noise levels, the Leapfrog scheme remains the best choice, but as noise rates decrease toward fault tolerance, our recommended schemes become competitive.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Marko Maležič, Johann Ostmeyer",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27884v1",
-      "title": "Thermo-electric Response Bound on Fluctuations in Coherent Transport",
-      "url": "https://arxiv.org/abs/2611.27884v1",
-      "summary": "We establish an accessible lower bound on current noise in coherent electron transport, expressed in terms of responses to reservoir temperatures and chemical potentials. Derived within the Floquet-Nambu scattering formalism using a Cramér-Rao-type inequality, it holds for arbitrary linear combinations of charge and heat currents in normal terminals, including those of hybrid superconducting systems, under static or periodic driving. The bound is tight in experimentally relevant regimes, notably in quantum point contacts with static or oscillating voltages and normal-superconductor junctions, often providing stronger constraints than thermodynamic uncertainty relations. It can be evaluated via experimentally accessible response coefficients, without inferring entropy production or dynamical activity, and provides useful constraints on the precision of nanoscale thermal and quantum devices.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Gianmichele Blasi, Rosa López, Mykhailo Moskalets, Sungguen Ryu",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27873v1",
-      "title": "Quantum Dobrushin comparison and locality of fermionic equilibrium states",
-      "url": "https://arxiv.org/abs/2611.27873v1",
-      "summary": "We prove a quantum analogue of Dobrushin's comparison theorem for lattice fermions. As in the classical case, it is a tool for proving uniqueness of equilibrium states, decay of correlations, and stability of local expectations under distant perturbations. We apply it to fermions with weak many-body interactions added to a quadratic Hamiltonian, allowing pairing, spatial inhomogeneity and long-range interactions. If the quadratic Hamiltonian is gapped, there is a coupling strength below which the thermal equilibrium (KMS) state is unique at every positive temperature and its correlations decay uniformly in the temperature. Its local expectations converge to those of the unique gapped ground state exponentially fast in the inverse temperature. In the same regime, local perturbations perturb locally in a strong sense (strong LPPL): every equilibrium state of a system with a distant defect is locally close to the equilibrium state without the defect, however strong or extended the defect is. The same holds for finite-volume Gibbs states with arbitrary even boundary terms. Without a gap, uniqueness, decay of correlations and strong LPPL hold at each positive temperature for interactions below a coupling strength that depends on the temperature. At high temperature, they hold for general interactions.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Lennart Becker, Harman Preet Singh, Stefan Teufel",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27871v1",
-      "title": "World Models for Learning Quantum Many-Body Dynamics",
-      "url": "https://arxiv.org/abs/2611.27871v1",
-      "summary": "We propose using world models for learning Hamiltonians from measured dynamics of a quantum computer or simulator. Implicitly, the parameters of a Hamiltonian are encoded in how the measured few-body observables evolve. By using a joint-embedding predictive architecture (JEPA) to perform prediction in latent space, we show that the device Hamiltonian can be efficiently inferred from noisy measurements. We train a spatiotemporal encoder and predictor with approximately $2.7$ million trainable weights using a single objective, to predict the representation of the next window of measurements from the previous one. The network is thereby driven to retain the reproducible dynamics and discard shot noise. We recover the field and coupling maps of a two-dimensional Ising lattice in real and imaginary time, and the disorder map of a one-dimensional Heisenberg chain of $100$ sites. In every settings the encoder achieves lower error than a masked autoencoder and than the same encoder left untrained. It also outperforms the same regression head applied directly to time-averaged observables, by factors of $4.4$ to $30$. We establish latent prediction as a practical self-supervised objective for learning from measurements of quantum dynamics.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Yuan Wang, Oleksandr Kyriienko",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.27851v1",
-      "title": "Tackling Many-Body Coulomb Singularity by Randomization",
-      "url": "https://arxiv.org/abs/2611.27851v1",
-      "summary": "Many-body Coulomb dynamics is central to quantum chemistry and molecular simulation, yet the Coulomb singularity undermines both the standard error analysis and performance of product formulas. Even for the simple hydrogen ground state, the celebrated Trotter formulas converge more slowly than their nominal order, and going to higher order does not help. Randomization by itself does not resolve this. We show that conventional qDRIFT suffers the same loss of accuracy, and that for general initial states, the errors of both Trotter formulas and qDRIFT can decrease more slowly than any power of the number of time steps (logarithmically). To overcome these limitations, we introduce supersmoothing qDRIFT, a randomized product formula that turns a physical property of free particle propagation into an algorithmic resource. Our algorithm achieves an error bound that decreases linearly with the time step, uniformly over \\textit{all} initial states and without any smoothness or energy assumptions. Combined with spatial discretization analysis, the resulting end-to-end gate count improves on those of qubitization and high-order Trotter formulas applied directly to the discretized Hamiltonian, despite first-order convergence in time. This work demonstrates new ways of utilizing continuum dynamics to achieve algorithmic advantage.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-20",
-      "author": "Di Fang, Wook Yoon",
-      "fetched_at": "2026-11-23T06:57:57+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
     }
   ],
   "refresh": {
     "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 0
+    "new_items": 14
   }
 }
