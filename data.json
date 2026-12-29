@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T14:48:42+00:00",
+  "updated_at": "2026-12-29T23:19:53+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -704,6 +704,138 @@
       "fetched_at": "2026-11-20T23:52:26+00:00",
       "doi": "https://doi.org/10.22266/ijies2026.1231.13",
       "open_access": true
+    },
+    {
+      "id": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwcqs5284580.shtml",
+      "title": "施普林格 · 自然网站遭网络攻击后宕机数日",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwcqs5284580.shtml",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "finance.sina.com.cn",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://www.huxiu.com/article/4918032.html",
+      "title": "机器人出海的新关口 ： 从装柜发船 ， 到参数表和代码仓 - 虎嗅网",
+      "url": "https://www.huxiu.com/article/4918032.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "huxiu.com",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwcqq9437426.shtml",
+      "title": "打开 黑箱 ， 他们发现蛋白的另一重身份 _ 新浪科技 _ 新浪网",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwcqq9437426.shtml",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "finance.sina.com.cn",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://www.huxiu.com/article/4915875.html",
+      "title": "CEO亲自带队 、 科学家退场 ： 互联大厂的AI 组织战 - 虎嗅网",
+      "url": "https://www.huxiu.com/article/4915875.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "huxiu.com",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwcqs5284602.shtml",
+      "title": "小鼠研究锁定潮热神经机制",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwcqs5284602.shtml",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "finance.sina.com.cn",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://n.yam.com/Article/20261230828847",
+      "title": "Google證實耶誕節遭駭 兩款Gemini模型程式碼遭竊",
+      "url": "https://n.yam.com/Article/20261230828847",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "n.yam.com",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://www.odwyerpr.com/story/public/25814/2026-12-29/closing-pr-books-2026.html",
+      "title": "PR News | Closing the PR Books on 2026 - Tue ., Dec . 29 , 2026",
+      "url": "https://www.odwyerpr.com/story/public/25814/2026-12-29/closing-pr-books-2026.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "odwyerpr.com",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwcqs5284590.shtml",
+      "title": "第十八届中国生物产业大会在广州召开",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwcqs5284590.shtml",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "finance.sina.com.cn",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/29/u-s-strikes-on-cuba-send-ripples-abroad-and-the-science-of-keeping-crime-down-21",
+      "title": "U . S . strikes on Cuba send ripples abroad . And , the science of keeping crime down – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/29/u-s-strikes-on-cuba-send-ripples-abroad-and-the-science-of-keeping-crime-down-21/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "ghanamma.com",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://newsroomamerica.com/?before=134155",
+      "title": "Latest Dispatches",
+      "url": "https://newsroomamerica.com/?before=134155",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "newsroomamerica.com",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://www.in.gr/2026/12/29/go-fun/apo-tin-arxaia-kina-mexri-simera-pos-ta-pyrotexnimata-eginan-to-apolyto-symvolo-tis-protoxronias",
+      "title": "Από την αρχαία Κίνα μέχρι σήμερα : Πώς τα πυροτεχνήματα έγιναν το απόλυτο σύμβολο της Πρωτοχρονιάς",
+      "url": "https://www.in.gr/2026/12/29/go-fun/apo-tin-arxaia-kina-mexri-simera-pos-ta-pyrotexnimata-eginan-to-apolyto-symvolo-tis-protoxronias/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "in.gr",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
+    },
+    {
+      "id": "https://www.islamicinvitationturkey.com/ustad-bediuzzaman-1873-1960-gave-certain-news-that-in-the-future-islam-the-islamic-revolution-in-iran-and-the-truths-of-the-quran-would-prevail-2",
+      "title": "Ustad Bediuzzaman ( 1873 - 1960 ) gave certain news that in the future Islam , the Islamic Revolution in Iran and the truths of the Quran would prevail",
+      "url": "https://www.islamicinvitationturkey.com/ustad-bediuzzaman-1873-1960-gave-certain-news-that-in-the-future-islam-the-islamic-revolution-in-iran-and-the-truths-of-the-quran-would-prevail-2/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "islamicinvitationturkey.com",
+      "category": "news",
+      "date": "2026-12-29",
+      "author": "",
+      "fetched_at": "2026-12-29T23:19:49+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.45393v1",
@@ -5749,145 +5881,11 @@
       "author": "Germán Sierra",
       "fetched_at": "2026-11-24T09:24:20+00:00",
       "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.31114v1",
-      "title": "Resilience of Entangling Gates to Spatiotemporally Correlated Noise",
-      "url": "https://arxiv.org/abs/2611.31114v1",
-      "summary": "As quantum processors scale, spatially and temporally correlated noise is emerging as a limiting factor in the fidelity of multiqubit gates. Here we show that this makes the choice of entangling operation a first-order design decision: for two-qubit gates in semiconductor spin qubits, the CZ and $\\sqrt{\\mathrm{iSWAP}}$ gates exhibit a pronounced resilience to correlated noise relative to the SWAP gate, even though correlated fluctuations of the entangling interaction can degrade gate performance to a level comparable to that of local noise. We trace this hierarchy to the redistribution of noise-sensitive channels away from zero frequency and show it to hold for noise spectra dominated by low-frequency weight, including $1/f$ and Lorentzian. These results follow from a general expression, derived here, for the average gate infidelity under arbitrary spatiotemporal noise correlations, valid for generic multiqubit systems and system-environment coupling structures. The infidelity takes the form of a spectral overlap between the noise correlation matrix and a gate-dependent filter function, in which the coherent dynamics of the gate itself shapes the spectral window through which correlated fluctuations enter. The framework converts measured noise correlations into quantitative error budgets and provides a concrete design principle for selecting entangling operations in scalable quantum architectures.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-23",
-      "author": "Xinru Tang, Sander Driessen, Ji Zou, Stefano Bosco et al.",
-      "fetched_at": "2026-11-24T09:24:20+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.31000v1",
-      "title": "Quantum Approximation and Integration in Sobolev Spaces -- Low Smoothness",
-      "url": "https://arxiv.org/abs/2611.31000v1",
-      "summary": "We study the complexity of approximation and integration in Sobolev spaces in the quantum setting of information-based complexity theory (IBC). Previous results have been obtained under the assumption that the embedding condition holds. Here we drop this assumption and use a quantum version of a previously developed stochastic discretization technique.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-23",
-      "author": "Stefan Heinrich",
-      "fetched_at": "2026-11-24T09:24:20+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://www.diariosur.es/malaga-capital/flechas-ultimo-recurso-frenar-jabalies-malaga-capturas-20261112054508-nt.html",
-      "title": "Flechas como último recurso para frenar a los jabalíes en Málaga : 83 capturas en los dos últimos años",
-      "url": "https://www.diariosur.es/malaga-capital/flechas-ultimo-recurso-frenar-jabalies-malaga-capturas-20261112054508-nt.html",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "diariosur.es",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://kashmirreader.com/2026/11/22/google-gives-iit-kharagpur-5-mn-to-boost-advanced-ai-research-train-next-gen",
-      "title": "Google gives IIT Kharagpur $5 mn to boost advanced AI research , train next gen",
-      "url": "https://kashmirreader.com/2026/11/22/google-gives-iit-kharagpur-5-mn-to-boost-advanced-ai-research-train-next-gen/",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "kashmirreader.com",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://baochinhphu.vn/acit-20-nam-gop-phan-nang-cao-nang-luc-tu-chu-nganh-dien-viet-nam-102261122120310298.htm",
-      "title": "ACIT - 20 năm góp phần nâng cao năng lực tự chủ ngành điện Việt Nam",
-      "url": "https://baochinhphu.vn/acit-20-nam-gop-phan-nang-cao-nang-luc-tu-chu-nganh-dien-viet-nam-102261122120310298.htm",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "baochinhphu.vn",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://gda.com/detalle-de-la-noticia/?article=6236994",
-      "title": "El club de los científicos que dudan | GDA – Grupo de Diarios América",
-      "url": "https://gda.com/detalle-de-la-noticia/?article=6236994",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "gda.com",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://www.intelligencer.ca/press-releases/newsfile/frost-sullivan-released-the-2026-global-medical-robots-industry-development-blue-book",
-      "title": "Frost & Sullivan Released the 2026 Global Medical Robots Industry Development Blue Book",
-      "url": "https://www.intelligencer.ca/press-releases/newsfile/frost-sullivan-released-the-2026-global-medical-robots-industry-development-blue-book/",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "intelligencer.ca",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://www.jiji.com/jc/v8?id=2026korea70",
-      "title": "「 ハニートラップ 」 という名の心理戦◆フアン氏辞任騒動で考える 「 勝者は誰 」？【 礒﨑敦仁のコリア ・ ウオッチング 】： 時事ドットコム",
-      "url": "https://www.jiji.com/jc/v8?id=2026korea70",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "jiji.com",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://www.tj.gov.cn/sy/tjxw/202611/t20261122_7660563.html",
-      "title": "国家级生物制造大赛为何落子天津 _ 天津新闻 _ 天津政务网",
-      "url": "https://www.tj.gov.cn/sy/tjxw/202611/t20261122_7660563.html",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "tj.gov.cn",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://vietnam.vnanet.vn/spanish/tin-van/vietnam-y-azerbaiyan-acuerdan-prioridades-para-implementar-su-asociacion-estrategica-478500.html",
-      "title": "Vietnam y Azerbaiyán acuerdan prioridades para implementar su Asociación Estratégica",
-      "url": "https://vietnam.vnanet.vn/spanish/tin-van/vietnam-y-azerbaiyan-acuerdan-prioridades-para-implementar-su-asociacion-estrategica-478500.html",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "vietnam.vnanet.vn",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://kashmirreader.com/2026/11/22/india-has-shown-it-can-break-limits-unlock-possibilities-pm-modi",
-      "title": "India has shown it can break limits , unlock possibilities : PM Modi",
-      "url": "https://kashmirreader.com/2026/11/22/india-has-shown-it-can-break-limits-unlock-possibilities-pm-modi/",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "kashmirreader.com",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
-    },
-    {
-      "id": "https://www.latribunadealbacete.es/noticia/zf815e773-11a3-4fb3-b953cfac256fc962/202611/existe-una-importante-escasez-de-forenses",
-      "title": "« Existe una importante escasez de forenses » | Noticias La Tribuna de Albacete",
-      "url": "https://www.latribunadealbacete.es/noticia/zf815e773-11a3-4fb3-b953cfac256fc962/202611/existe-una-importante-escasez-de-forenses",
-      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
-      "source": "latribunadealbacete.es",
-      "category": "news",
-      "date": "2026-11-22",
-      "author": "",
-      "fetched_at": "2026-11-22T06:05:21+00:00"
     }
   ],
   "refresh": {
-    "sources_succeeded": 3,
+    "sources_succeeded": 4,
     "sources_total": 4,
-    "new_items": 14
+    "new_items": 12
   }
 }
