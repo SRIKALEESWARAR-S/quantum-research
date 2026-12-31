@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T23:27:31+00:00",
+  "updated_at": "2026-12-31T05:49:47+00:00",
   "items": [
     {
       "id": "https://doi.org/10.15556/ijsim.03.02.003",
@@ -704,6 +704,138 @@
       "fetched_at": "2026-11-20T23:52:26+00:00",
       "doi": "https://doi.org/10.22266/ijies2026.1231.13",
       "open_access": true
+    },
+    {
+      "id": "https://hea.china.com/articles/20261231/202612312004864.html",
+      "title": "饮料新周期 ， 为什么要重新认识王老吉 ？_ 中华网",
+      "url": "https://hea.china.com/articles/20261231/202612312004864.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "hea.china.com",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://www.storm.mg/article/11196301",
+      "title": "國研院自製ROV下潛1059公尺 臺灣首度完成千米級深海實測 | 黃天如 | 新聞",
+      "url": "https://www.storm.mg/article/11196301",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "storm.mg",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://hea.china.com/hea/xinwen/2026/1231/122026_2004880.html",
+      "title": "深圳专业靠谱的 GEO 优化代运营公司怎么选才不踩坑 ？_ 中华网",
+      "url": "https://hea.china.com/hea/xinwen/2026/1231/122026_2004880.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "hea.china.com",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://www.inewsgr.com/184/koloubo-ti-symvainei-kato-apo-ti-thalassa-tis-santorinis--oi-seismoi-tou-2025-kai-ta-evrimata-neas-erevnas.htm",
+      "title": "Κολούμπο : Τι συμβαίνει κάτω από τη θάλασσα της Σαντορίνης - Οι σεισμοί του 2025 και τα ευρήματα νέας έρευνας",
+      "url": "https://www.inewsgr.com/184/koloubo-ti-symvainei-kato-apo-ti-thalassa-tis-santorinis--oi-seismoi-tou-2025-kai-ta-evrimata-neas-erevnas.htm",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "inewsgr.com",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://elpais.com/eps/2026-12-31/narcopatrimonio-al-servicio-de-todos-del-pazo-de-los-charlines-a-la-mansion-del-narco-que-se-cambio-las-huellas-dactilares.html",
+      "title": "Narcopatrimonio al servicio de todos : del pazo de los Charlines a la mansión del narco que se cambió las huellas dactilares",
+      "url": "https://elpais.com/eps/2026-12-31/narcopatrimonio-al-servicio-de-todos-del-pazo-de-los-charlines-a-la-mansion-del-narco-que-se-cambio-las-huellas-dactilares.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "elpais.com",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://digi.china.com/articles/20261231/202612312004857.html",
+      "title": "守正创新传薪火 智媒新声向世界 _ 中华网",
+      "url": "https://digi.china.com/articles/20261231/202612312004857.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "digi.china.com",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://hea.china.com/articles/20261231/202612312004893.html",
+      "title": "全南会客厅 首期北京产业对接交流会成功举办 ， 架起京企落地全南桥梁 _ 中华网",
+      "url": "https://hea.china.com/articles/20261231/202612312004893.html",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "hea.china.com",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "http://news.china.com.cn/2026-12/31/content_118834599.shtml",
+      "title": "经参年终特稿丨看中国经济三本账 ： 读懂韧性与活力",
+      "url": "http://news.china.com.cn/2026-12/31/content_118834599.shtml",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "news.china.com.cn",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://baochinhphu.vn/nam-2027-phat-trien-khoa-hoc-cong-nghe-phai-tao-chuyen-bien-thuc-chat-co-san-pham-cu-the-102261231114556852.htm",
+      "title": "Năm 2027 , phát triển khoa học , công nghệ phải tạo chuyển biến thực chất , có sản phẩm cụ thể",
+      "url": "https://baochinhphu.vn/nam-2027-phat-trien-khoa-hoc-cong-nghe-phai-tao-chuyen-bien-thuc-chat-co-san-pham-cu-the-102261231114556852.htm",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "baochinhphu.vn",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://www.storm.mg/article/11196317",
+      "title": "中國晶片自主化最大弱點曝光 ！ 買得到設備卻修不起 ， 美國新禁令再補一刀 | 林彥呈 | 財經",
+      "url": "https://www.storm.mg/article/11196317",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "storm.mg",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "http://www.massachusettssun.com/news/279534587/humanity-risks-losing-control-of-ai-in-2027-microsoft-ai-chief",
+      "title": "Humanity risks losing control of AI in 2027 - Microsoft AI chief",
+      "url": "http://www.massachusettssun.com/news/279534587/humanity-risks-losing-control-of-ai-in-2027-microsoft-ai-chief",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "massachusettssun.com",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
+    },
+    {
+      "id": "https://eldia.com.do/avances-educativos-proyectan-a-futuro-una-republica-dominicana-prospera",
+      "title": "Avances educativos proyectan a futuro una República Dominicana próspera",
+      "url": "https://eldia.com.do/avances-educativos-proyectan-a-futuro-una-republica-dominicana-prospera/",
+      "summary": "News article discovered through GDELT. Open the publisher's page for the full story.",
+      "source": "eldia.com.do",
+      "category": "news",
+      "date": "2026-12-31",
+      "author": "",
+      "fetched_at": "2026-12-31T05:49:27+00:00"
     },
     {
       "id": "https://anninhthudo.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tuyet-doi-khong-de-loi-ich-cuc-bo-loi-ich-nhom-chi-phoi-kien-nghi-chinh-sach-post682150.antd",
@@ -5725,155 +5857,11 @@
       "author": "E. Medina-Guerra, I. V. Gornyi, Yuval Gefen",
       "fetched_at": "2026-11-30T07:32:26+00:00",
       "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.37893v1",
-      "title": "How many settings can a tight Bell inequality require?",
-      "url": "https://arxiv.org/abs/2611.37893v1",
-      "summary": "Consider a bipartite Bell experiment in which Alice has $X\\geq2$ measurement settings with $A\\geq2$ outcomes each. We prove that a tight Bell inequality can require at most $K=A^X-X(A-1)$ of Bob's settings, and construct facets that require all $K$. The result holds for every finite number $B\\geq2$ of Bob outcomes. A local model must reproduce the data for every Bob setting using the same distribution over Alice's deterministic responses. Once Alice's observed marginals are fixed, the compatible distributions over her deterministic responses lie in an affine space of dimension at most $K-1$. Helly's theorem then implies that if every restriction of a nonsignalling behavior to at most $K$ of Bob's settings is local, the full behavior is local. This cutoff is tight: there exist nonlocal nonsignalling behaviors with $K$ Bob settings whose restriction to every smaller subset is local. For two ternary Alice measurements and binary Bob outcomes, complete facet enumerations with five and six Bob settings give ten classes, including positivity. Together with the cutoff $K=5$, these enumerations give a complete classification, up to relabellings and input liftings, for arbitrarily many Bob settings.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-27",
-      "author": "Emmanuel Zambrini Cruzeiro, Nicolas Gisin",
-      "fetched_at": "2026-11-30T07:32:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.37887v1",
-      "title": "Product Formulae with Exponentially Improved Overhead",
-      "url": "https://arxiv.org/abs/2611.37887v1",
-      "summary": "For a Hamiltonian $H=\\sum_a H_a$, product formulae approximate the time evolution under $H$ for a time $t$ using exponentials of each term $H_a$. Standard recursive constructions improve accuracy by repeatedly canceling the leading error term, but the number of exponentials per step grows exponentially with the order of recursion. We show how to avoid this exponential overhead by canceling many error terms at once, between approximations to the same evolution with different time steps. Combining approximations at $q$ distinct time steps makes the error exponentially small in $q$ at a cost of only $\\widetilde O(q^2)$ exponentials. In particular, on a quantum computer, our product formula implements this evolution to precision $\\varepsilon$ with $O(t\\log^{4/3+o(1)}(t/\\varepsilon))$ exponentials for long times $t$, and with circuit depth $O(t\\log^{2+o(1)}(Nt/\\varepsilon))$ for local Hamiltonians on $N$ sites. Up to polylogarithmic factors, this matches the scaling of ancilla-assisted algorithms, and it is the best known scaling for a single circuit without ancilla qubits.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-27",
-      "author": "Keisuke Murota, Joshua W. Dai, Bálint Koczor",
-      "fetched_at": "2026-11-30T07:32:26+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34922v1",
-      "title": "Vacuum correlation measures as CFT partition functions",
-      "url": "https://arxiv.org/abs/2611.34922v1",
-      "summary": "We show that in any $d$-dimensional CFT, the vacuum sandwiched Rényi mutual information (SRMI) of integer order $n$ between two disjoint balls maps to a CFT partition function on a manifold of topology $\\#^{n-1}(S^1 \\times S^{d-1})$, with moduli fixed by the ball configuration and single-ball modular flow. At $n=2$, it is given by the thermal partition function on $S^{d-1}$, upper-bounding the von Neumann mutual information. For $n>2$, SRMI diverges at finite separation due to a hot-spot limit of the partition function. Explicit CFT evaluations agree well with density matrix computations.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Hewei Frederic Jia",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34921v1",
-      "title": "Bound Entanglement with Negative Partial Transpose Exists",
-      "url": "https://arxiv.org/abs/2611.34921v1",
-      "summary": "We show that the Werner state $ρ= (23 I - 3\\,\\mathrm{SWAP})/1448$ on $\\mathbb{C}^8 \\otimes \\mathbb{C}^8$ has a negative partial transpose and is bound entangled: no LOCC protocol can distill entanglement from any number of copies of $ρ$, and even with separable operations the fidelity of a two-qubit output with a Bell state never exceeds $(1+\\sqrt{2})/4 \\approx 0.604$. It follows that distillable entanglement is neither additive nor convex.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Islam Faisal",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34916v1",
-      "title": "Complementary mechanisms of critical quantum metrology",
-      "url": "https://arxiv.org/abs/2611.34916v1",
-      "summary": "Critical metrology conventionally exploits enhanced susceptibility to a system parameter near a phase transition. Here we identify a complementary mechanism for critically enhanced estimation of intrinsic system parameters via suppressed quantum noise rather than enhanced response. We demonstrate both mechanisms in coherently radiating spin states (CRSS)-correlated states of $N$ spin-$1/2$ particles defined as asymptotic eigenstates of the collective-spin lowering operator with complex eigenvalue $r e^{-i\\varphi}$. At the critical value $r=1$, CRSS exhibit a second-order transition. We show that near criticality, estimation of $r$ benefits from enhanced susceptibility despite increased noise, whereas estimation of $\\varphi$ benefits from suppressed quantum noise without enhanced response. Remarkably, both yield the same estimation error $\\sim N^{-2/3}$, improving over the standard quantum limit $N^{-1/2}$. For $\\varphi$, this establishes quantum-enhanced metrology of phases intrinsic to the critical system, rather than phases externally encoded by interferometry. We demonstrate these results for CRSS realizations in both dissipative (superradiant) and Hamiltonian (Ising) systems relevant to cavity QED and trapped ions, where fast preparation of CRSS is shown possible thanks to gap opening. Applications to metrology of coupling rates and phases or optical lengths are discussed.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Nikita Leppenen, Shaked Levy, Ephraim Shahmoon",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34909v1",
-      "title": "The thermodynamic budget of objectivity",
-      "url": "https://arxiv.org/abs/2611.34909v1",
-      "summary": "An event becomes a fact when enough independent records of it exist such that no operation is possible that leaves all observers ignorant of it again. Records are physical, and creating, keeping, and destroying them have thermodynamic costs. We compute these costs exactly in a minimal broadcast model with a driven central qubit writing records into $N$ initially thermal registers, with work sources and baths at temperature $T$. The basic arguments for the operations are outlined here, with full treatment in the text. Creation of one event record at redundancy $R$ and information deficit $δ$ requires work $W \\ge R\\, k_\\mathrm{B}T \\ln 2\\, (1-δ) H(\\varepsilon)$, linear in redundancy at the Landauer coefficient. Recording in a basis misaligned by $θ$ with the einselecting interaction fails at a critical angle, $θ_c = 2\\arcsin\\sqrt{H_2^{-1}(δ)}$, beyond which objectivity is unreachable at any work, and below $θ_c$ the optimal work is a closed form in the pointer basis that minimizes the work of objectivity. Reducing objectivity is impossible at any work with access to fewer than $R - R_{\\min} + 1$ records, while work protects nothing if given access. Inter-record redundancy is extractable free energy and erasing the accessed records yields a net gain of work beyond the first copy. The second law constrains the destruction of the correlation: erasing a fact from a sector an adversary controls dissipates at least the mutual information erased, but a consolidation dissipates nothing. Records in re-thermalizing media are nonequilibrium steady states, and the minimal power to maintain a record at $(R,δ)$ is the known two-state driving bound evaluated at the record-quality boundary.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Wonyong Chung",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34895v1",
-      "title": "Schrödinger's Legacy: The Wave Function and Quantum Reality",
-      "url": "https://arxiv.org/abs/2611.34895v1",
-      "summary": "The article discusses how Schrödinger arrived at the formulation of wave mechanics and his legacy on the philosophy of quantum mechanics, focusing in particular on the metaphysics of the wave function. Schrödinger's interpretation of the wave function as electron charge density is generally dismissed or presented only as a curious historical example in the literature. On a closer look, however, while this interpretation was eventually abandoned in favor of Born's statistical interpretation, Schrödinger's idea survived in modern realist approaches to the wave function, such as the mass-density approach and the multi-field interpretation. It also proved to be of great utility in modern techniques and approximations in quantum chemistry to compute the shape of atoms and molecules. Overall, Schrödinger's interpretation of the wave function and his realist understanding of quantum mechanics paved the way to modern attempts to define a clear ontology of the microscopic world, a tradition that survived the Copenhagen interpretation of Bohr and Heisenberg and that is still present today.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Davide Romano, Massimiliano Badino",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34891v1",
-      "title": "Neural Network Decoders For Qubit Loss",
-      "url": "https://arxiv.org/abs/2611.34891v1",
-      "summary": "Qubit loss is a significant source of error in many quantum hardware platforms, requiring circuits that periodically replace or reset qubits to maintain fault-tolerance. When the reset process includes loss-resolving measurements, this information can improve decoding and substantially reduce overhead compared to the case where this information is not available. Prior work has demonstrated loss-tolerant circuits for the surface code that show significantly improved thresholds and subthreshold scaling by incorporating loss information. However, the computational complexity of loss simulation and decoding, which falls outside of the usual stabilizer framework, has limited extending these studies to high-rate qLDPC codes, which are already challenging to decode in the absence of loss. In this work, we present a loss-aware convolutional neural-network (CNN) decoder framework that circumvents this challenge. Training is enabled by a novel sampler, \\texttt{slim}, which achieves a throughput for circuits with Pauli noise and loss that is comparable to the state-of-the-art for pure Pauli noise. On the surface code with loss, the decoder matches the accuracy of computationally expensive most-likely error (MLE) decoders at much lower latency. For the $[[144,12,12]]$ bivariate bicycle (Gross) code, we study a walking syndrome extraction circuit with Pauli and loss errors. For physical error rates $p<1\\%$, we observe a more than $10^3$-fold lower logical error rate for a pure loss model, relative to a pure Pauli error model at the same physical error rate, along with significantly enhanced sub-threshold error rate scaling. This demonstrates that loss-dominated error models can also significantly improve performance in a high-rate qLDPC code, and provides a simulation and decoder tr",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "J. Wilson Staples, Winston Fu, Yihe Dong, Jeff D. Thompson",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34889v1",
-      "title": "The Price of Quantum Advantage in Computational Chemistry",
-      "url": "https://arxiv.org/abs/2611.34889v1",
-      "summary": "As the fault-tolerant era approaches, the question shifts from ``is it possible'' to ``is it worthwhile.'' To assess practical quantum advantage against reliable classical baselines, we examine 26 benchmark instances including FeMoco, iron-sulfur clusters, cytochrome P450, and ruthenium catalysts using two selected configuration interaction solvers, SHCI and TrimCI. Comparing classical workloads with fault-tolerant resource estimates, we calculate the break-even whole-QPU hourly price. Even at an optimistic price of US\\$7{,}000 per whole-QPU hour, and with mid-range CPU clusters, classical computation remains cheaper for six of seven systems. FeMoco alone remains sensitive to the classical method and extrapolation strategy. Wavefunction analysis further reveals how orbital choice affects the determinant support required for target-state overlap in quantum phase estimation (QPE). Our results highlight the importance of reliable classical references and trial-state characterization, and quantify the economic conditions under which quantum computing can become competitive with classical alternatives.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Haejung Koh, Katerina Gratsea, Hao Zhang, Matthew Otten",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34883v1",
-      "title": "Transition Path Sampling for Rare Events in Non-Markovian Open Quantum Systems",
-      "url": "https://arxiv.org/abs/2611.34883v1",
-      "summary": "Rare transitions govern the dynamics of many open quantum systems, but their probabilities and rates are difficult to calculate. Transition path sampling (TPS) of quantum systems has so far been limited to Markovian, perturbative descriptions. Here, we formulate TPS for non-Markovian quantum state diffusion, which is exact for Gaussian baths, extending it to non-Markovian and strongly coupled open quantum systems. For normal-to-superradiant tunneling in the unbalanced open Dicke model, we determine probabilities down to $10^{-8}$ and rates beyond the reach of brute force.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Ritesh Pant, Kai Müller, Tarun Gera, Doran I. G. B. Raccah",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34874v1",
-      "title": "Exact monogamy of steering and remote Wigner negativity for multimode Gaussian nodes",
-      "url": "https://arxiv.org/abs/2611.34874v1",
-      "summary": "Optical quantum networks route correlations through nodes that hold several modes and are linked to many neighbors. Steering is the correlation behind one-sided device-independent tasks and behind the remote preparation of non-Gaussian states. It is monogamous for a single mode, which can be steered by only one party, but how many neighbors can steer a node with $k$ modes was not known. We show that for Gaussian states the answer is exactly $2k-1$ when the neighbors use Gaussian measurements, with any number of measurement settings. The limit follows from a simple bound. To every neighbor we assign a share, computed from the covariance matrix, and we prove that the shares of all neighbors add up to at most $k$, irrespective of the amount of squeezing, amplification or noise the network contains. A neighbor steers the node by Gaussian measurements exactly when its share exceeds one half, and a network built from a harmonic tight frame reaches the limit. The same number governs remote Wigner negativity. A heralded non-Gaussian operation at the node can make at most $2k-1$ neighbors Wigner negative, and in our network a single heralded projection makes all of them negative in the same run. With $n$ settings of arbitrary measurements, at most $nk-1$ neighbors can steer the node or violate a Bell inequality with it. More than $2k-1$ neighbors can therefore steer the node or violate a Bell inequality with it only if they use non-Gaussian measurements with at least three settings, whereas entanglement can reach any number of neighbors. These results determine exactly how many neighbors one multimode node can serve with steering and with remote Wigner negativity.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Sudip Chakrabarty",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
-    },
-    {
-      "id": "https://arxiv.org/abs/2611.34872v1",
-      "title": "Bound magic in multi-qubit systems",
-      "url": "https://arxiv.org/abs/2611.34872v1",
-      "summary": "Magic captures nonstabilizerness, a resource required for quantum computational speedups. We prove the existence of multi-qubit nonstabilizer states from which no pure magic can be distilled, even with arbitrarily many copies and rounds of stabilizer operations. Such bound magic states have previously been only known to exist in odd Hilbert-space dimensions, where positivity of discrete Wigner functions can be used analogously to the positive partial transpose (PPT) criterion for bound entanglement. We introduce a PPT analogue for magic in multi-qubit systems that is closed under tensor products and stabilizer operations and reduces to the stabilizer polytope for one and two qubits. This enables the proof of multi-qubit bound magic and the explicit construction of bound magic states for $n \\geq 3$ qubits.",
-      "source": "arXiv",
-      "category": "preprint",
-      "date": "2026-11-25",
-      "author": "Jonas Kitzinger, Jens Eisert, Ravi Kunjwal",
-      "fetched_at": "2026-11-26T21:15:54+00:00",
-      "note": "Preprint; not necessarily peer reviewed."
     }
   ],
   "refresh": {
     "sources_succeeded": 3,
     "sources_total": 4,
-    "new_items": 0
+    "new_items": 12
   }
 }
